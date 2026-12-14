@@ -65,7 +65,7 @@ public class MiniTcpReceiver {
                     if (pkt.getSeqNum() < expectedSenderSeq && lastControlResponse != null) {
                         MiniTcpPacket dupAck = new MiniTcpPacket(
                                 receiverIsn,
-                                ackForFin,
+                                lastControlAck,
                                 Flags.ACK,
                                 65535,
                                 new byte[0]
@@ -77,7 +77,7 @@ public class MiniTcpReceiver {
                     this.lastControlAck = ackForFin;
                     MiniTcpPacket finAck = new MiniTcpPacket(
                             receiverIsn,
-                            ackForFin,
+                            lastControlAck,
                             Flags.FIN | Flags.ACK,
                             65535,
                             new byte[0]
@@ -92,10 +92,10 @@ public class MiniTcpReceiver {
                     if (!connectionEstablished) {
                         connectionEstablished = true;
                         this.receiverIsn = (receiverIsn + 1) & 0xFFFFFFFFL;
-                    } else if (pkt.getAckNum() == lastControlAck && lastControlResponse != null) {
+                    } else if (pkt.getAckNum() == lastControlAck) {
                         MiniTcpPacket ackReply = new MiniTcpPacket(
                                 receiverIsn,
-                                expectedSenderSeq,
+                                lastControlAck,
                                 Flags.ACK,
                                 65535,
                                 new byte[0]
