@@ -1,6 +1,7 @@
 package receiver;
 
 import channel.ChannelSimulator;
+import conn.ReceiverHandshake;
 import packet.ChecksumUtil;
 import packet.Flags;
 import packet.MiniTcpPacket;
@@ -8,102 +9,74 @@ import packet.MiniTcpPacket;
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;
 import java.net.SocketAddress;
+import java.net.SocketException;
 import java.util.Arrays;
-import java.util.Random;
 
+/** Stage 1+2: UDP listener, integrity checks, and receiver handshake. */
 public class MiniTcpReceiver {
     private final int listenPort;
     private final ChannelSimulator channel;
-    private final Random random = new Random();
-
-    private long receiverIsn;
-    private long expectedSenderSeq;
-    private long lastControlAck;
-    private byte[] lastControlResponse;
-    private boolean connectionEstablished;
+    private final ReceiverHandshake connection = new ReceiverHandshake();
+    private volatile boolean running = true;
+    private volatile DatagramSocket socket;
+    private volatile int boundPort = -1;
 
     public MiniTcpReceiver(int listenPort, ChannelSimulator channel) {
+        if (channel == null) throw new IllegalArgumentException("channel is required");
         this.listenPort = listenPort;
         this.channel = channel;
     }
 
+    public int getBoundPort() { return boundPort; }
+    public ReceiverHandshake.State getConnectionState() { return connection.getState(); }
+
     public void serveForever() throws Exception {
-        try (DatagramSocket socket = new DatagramSocket(listenPort)) {
-            byte[] buf = new byte[4096];
-            while (true) {
-                DatagramPacket dp = new DatagramPacket(buf, buf.length);
-                socket.receive(dp);
+        try (DatagramSocket udp = new DatagramSocket(listenPort)) {
+            socket = udp;
+            boundPort = udp.getLocalPort();
+            System.out.println("Mini-TCP Receiver ready on port " + boundPort + ".");
+            while (running) {
+                DatagramPacket dp = new DatagramPacket(new byte[65535], 65535);
+                try {
+                    udp.receive(dp);
+                } catch (SocketException e) {
+                    if (!running) break;
+                    throw e;
+                }
                 SocketAddress senderAddr = dp.getSocketAddress();
-                byte[] raw = Arrays.copyOf(dp.getData(), dp.getLength());
+                byte[] raw = Arrays.copyOfRange(dp.getData(), dp.getOffset(),
+                        dp.getOffset() + dp.getLength());
 
                 if (!ChecksumUtil.isValid(raw)) {
+                    System.out.println("[CKSUM_ERR] Invalid checksum or packet length; discarded");
                     continue;
                 }
-
-                MiniTcpPacket pkt = MiniTcpPacket.fromBytes(raw);
-
-                if (pkt.hasFlag(Flags.SYN) && !pkt.hasFlag(Flags.ACK)) {
-                    if (!connectionEstablished || pkt.getSeqNum() != expectedSenderSeq - 1) {
-                        this.receiverIsn = random.nextInt(1_000_000) & 0xFFFFFFFFL;
-                        this.expectedSenderSeq = (pkt.getSeqNum() + 1) & 0xFFFFFFFFL;
-                        this.lastControlAck = expectedSenderSeq;
+                try {
+                    MiniTcpPacket pkt = MiniTcpPacket.fromBytes(raw);
+                    byte[] answer = connection.onPacket(pkt, senderAddr);
+                    if (answer != null) {
+                        channel.sendAsync(udp, answer, senderAddr);
                     }
-                    MiniTcpPacket synAck = new MiniTcpPacket(
-                            receiverIsn,
-                            lastControlAck,
-                            Flags.SYN | Flags.ACK,
-                            65535,
-                            new byte[0]
-                    );
-                    lastControlResponse = synAck.toBytes();
-                    channel.sendAsync(socket, lastControlResponse, senderAddr);
-                    continue;
-                }
-
-                if (pkt.hasFlag(Flags.FIN)) {
-                    long ackForFin = (pkt.getSeqNum() + 1) & 0xFFFFFFFFL;
-                    if (pkt.getSeqNum() < expectedSenderSeq && lastControlResponse != null) {
-                        MiniTcpPacket dupAck = new MiniTcpPacket(
-                                receiverIsn,
-                                lastControlAck,
-                                Flags.ACK,
-                                65535,
-                                new byte[0]
-                        );
-                        channel.sendAsync(socket, dupAck.toBytes(), senderAddr);
-                        continue;
+                    if (pkt.hasFlag(Flags.DATA)) {
+                        // Deliberately no data ACK or file writing in stages 1 and 2.
+                        System.out.println("[RECV] DATA Seq #" + pkt.getSeqNum()
+                                + ", payload=" + pkt.getPayloadLen() + " bytes, checksum=OK"
+                                + " (data processing is stage 3)");
                     }
-                    this.expectedSenderSeq = ackForFin;
-                    this.lastControlAck = ackForFin;
-                    MiniTcpPacket finAck = new MiniTcpPacket(
-                            receiverIsn,
-                            lastControlAck,
-                            Flags.FIN | Flags.ACK,
-                            65535,
-                            new byte[0]
-                    );
-                    lastControlResponse = finAck.toBytes();
-                    channel.sendAsync(socket, lastControlResponse, senderAddr);
-                    connectionEstablished = false;
-                    continue;
-                }
-
-                if (pkt.hasFlag(Flags.ACK) && !pkt.hasFlag(Flags.DATA) && pkt.getPayloadLen() == 0) {
-                    if (!connectionEstablished) {
-                        connectionEstablished = true;
-                        this.receiverIsn = (receiverIsn + 1) & 0xFFFFFFFFL;
-                    } else if (pkt.getAckNum() == lastControlAck) {
-                        MiniTcpPacket ackReply = new MiniTcpPacket(
-                                receiverIsn,
-                                lastControlAck,
-                                Flags.ACK,
-                                65535,
-                                new byte[0]
-                        );
-                        channel.sendAsync(socket, ackReply.toBytes(), senderAddr);
-                    }
+                } catch (IllegalArgumentException malformed) {
+                    System.out.println("[INVALID_PACKET] " + malformed.getMessage());
                 }
             }
+        } finally {
+            socket = null;
+            channel.flushAndShutdown();
         }
+    }
+
+    /** For demos and tests; production receiver can remain running until terminated. */
+    public void stop() {
+        running = false;
+        DatagramSocket udp = socket;
+        if (udp != null) udp.close();
     }
 }

@@ -16,6 +16,7 @@ public class ChannelSimulator {
     private final Random random;
     private final ScheduledExecutorService scheduler;
     private final ConcurrentLinkedQueue<PendingDatagram> reorderHoldQueue;
+    private final LossCorruptionSimulator dataFaults;
 
     private static final class PendingDatagram {
         final byte[] data;
@@ -30,6 +31,13 @@ public class ChannelSimulator {
     }
 
     public ChannelSimulator(double delayProb, int delayMs, double reorderProb, Long seed) {
+        this(delayProb, delayMs, reorderProb, 0.0, 0.0, seed);
+    }
+
+    /** Backward-compatible extension: loss/corruption affect DATA packets only. */
+    public ChannelSimulator(double delayProb, int delayMs, double reorderProb,
+                            double lossProb, double corruptProb, Long seed) {
+        this.dataFaults = new LossCorruptionSimulator(lossProb, corruptProb, seed);
         this.delayProb = Math.max(0.0, Math.min(1.0, delayProb));
         this.delayMs = Math.max(0, delayMs);
         this.reorderProb = Math.max(0.0, Math.min(1.0, reorderProb));
@@ -39,7 +47,15 @@ public class ChannelSimulator {
     }
 
     public void sendAsync(DatagramSocket socket, byte[] payloadBytes, SocketAddress destination) {
-        byte[] copy = payloadBytes.clone();
+        LossCorruptionSimulator.Result fault = dataFaults.apply(payloadBytes);
+        if (fault.isDropped()) {
+            System.out.println("[LOSS] DATA datagram dropped by channel");
+            return;
+        }
+        if (fault.isCorrupted()) {
+            System.out.println("[CORRUPT] DATA bit flipped after checksum");
+        }
+        byte[] copy = fault.getBytes();
         long extraDelay = 0;
 
         if (delayMs > 0 && random.nextDouble() < delayProb) {
