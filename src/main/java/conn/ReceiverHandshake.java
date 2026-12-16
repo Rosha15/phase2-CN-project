@@ -6,11 +6,7 @@ import packet.MiniTcpPacket;
 import java.net.SocketAddress;
 import java.util.Random;
 
-/**
- * Person 2, stage 2: receiver side of three-way handshake.
- * Includes the minimum FIN/ACK coordination needed to interoperate with the Sender.
- * One active peer/session at a time; it does not yet implement file transfer.
- */
+
 public final class ReceiverHandshake {
     public enum State { LISTEN, SYN_RECEIVED, ESTABLISHED, FIN_ACK_SENT }
 
@@ -50,7 +46,7 @@ public final class ReceiverHandshake {
                 System.out.println("[CONN] SYN received; SYN-ACK sent");
                 return synAckBytes.clone();
             }
-            // A repeated SYN from this session must get precisely the same SYN-ACK.
+
             if (source.equals(peer) && packet.getSeqNum() == senderIsn) {
                 System.out.println("[CONN] Duplicate SYN; resending SYN-ACK");
                 return synAckBytes.clone();
@@ -69,7 +65,6 @@ public final class ReceiverHandshake {
             if (!validAck) return null;
             state = State.ESTABLISHED;
             System.out.println("[CONN] Final handshake ACK verified; ESTABLISHED");
-            // Some real senders can pipeline FIN after the final ACK.
             if (!packet.hasFlag(Flags.FIN)) return null;
         }
 

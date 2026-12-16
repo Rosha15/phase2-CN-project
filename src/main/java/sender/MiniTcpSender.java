@@ -18,6 +18,7 @@ public class MiniTcpSender {
     private final int maxRetries;
     private final int timeoutMs;
     private final Random random = new Random();
+    private final RttEstimator rttEstimator = new RttEstimator();
 
     private DatagramSocket socket;
     private ConnectionState state = ConnectionState.CLOSED;
@@ -82,10 +83,21 @@ public class MiniTcpSender {
         return false;
     }
 
-    /**
-     * Person 2, stage 2: FIN/ACK and TIME_WAIT on the sender side.
-     * Do not silently report successful closure when the receiver never replies.
-     */
+    public StopAndWaitTransferResult sendStopAndWait(byte[] fileBytes, int mss) throws Exception {
+        if (state != ConnectionState.ESTABLISHED) {
+            throw new IllegalStateException("Connection is not ESTABLISHED");
+        }
+        long startSeq = (currentSeq + 1) & 0xFFFFFFFFL;
+        StopAndWaitSender sender = new StopAndWaitSender(
+                socket, receiverAddress, channel, mss, maxRetries, rttEstimator
+        );
+        StopAndWaitTransferResult result = sender.sendFileStopAndWait(fileBytes, startSeq, expectedAck);
+        if (result.success) {
+            this.currentSeq = (startSeq + fileBytes.length) & 0xFFFFFFFFL;
+        }
+        return result;
+    }
+
     public void closeGracefully(long rtoMs) throws Exception {
         if (state != ConnectionState.ESTABLISHED) {
             state = ConnectionState.CLOSED;
@@ -134,7 +146,6 @@ public class MiniTcpSender {
                     } catch (SocketTimeoutException expired) {
                         break;
                     } catch (IllegalArgumentException malformed) {
-                        // Ignore unrelated or malformed datagrams and keep waiting.
                     }
                 }
             }
@@ -171,9 +182,7 @@ public class MiniTcpSender {
                         System.out.println("[CONN] Duplicate FIN; re-sent final ACK");
                     }
                 } catch (SocketTimeoutException ignored) {
-                    // TIME_WAIT expires based on an absolute deadline.
                 } catch (IllegalArgumentException malformed) {
-                    // Ignore invalid packets.
                 }
             }
             System.out.println("[CONN] CLOSED");
@@ -182,6 +191,10 @@ public class MiniTcpSender {
             channel.flushAndShutdown();
             if (socket != null && !socket.isClosed()) socket.close();
         }
+    }
+
+    public RttEstimator getRttEstimator() {
+        return rttEstimator;
     }
 
     public ConnectionState getState() {
