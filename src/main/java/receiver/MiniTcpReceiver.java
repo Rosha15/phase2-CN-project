@@ -12,7 +12,7 @@ import java.net.SocketAddress;
 import java.net.SocketException;
 import java.util.Arrays;
 
-/** Stage 1+2: UDP listener, integrity checks, and receiver handshake. */
+
 public class MiniTcpReceiver {
     private final int listenPort;
     private final ChannelSimulator channel;
@@ -58,7 +58,6 @@ public class MiniTcpReceiver {
                         channel.sendAsync(udp, answer, senderAddr);
                     }
                     if (pkt.hasFlag(Flags.DATA)) {
-                        // Deliberately no data ACK or file writing in stages 1 and 2.
                         System.out.println("[RECV] DATA Seq #" + pkt.getSeqNum()
                                 + ", payload=" + pkt.getPayloadLen() + " bytes, checksum=OK"
                                 + " (data processing is stage 3)");
@@ -73,7 +72,7 @@ public class MiniTcpReceiver {
         }
     }
 
-    /** For demos and tests; production receiver can remain running until terminated. */
+
     public void stop() {
         running = false;
         DatagramSocket udp = socket;

@@ -6,10 +6,7 @@ import packet.MiniTcpPacket;
 import java.util.Arrays;
 import java.util.Random;
 
-/**
- * Person 2, stage 1: inject loss/corruption into DATA datagrams only.
- * Corruption is applied to an already serialized (checksummed) datagram.
- */
+
 public final class LossCorruptionSimulator {
     public static final class Result {
         private final byte[] bytes;

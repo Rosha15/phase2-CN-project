@@ -40,7 +40,7 @@ public final class ChecksumUtil {
         if (wireBytes == null || wireBytes.length < MiniTcpPacket.HEADER_SIZE) {
             return false;
         }
-        // The encoded length must match exactly; otherwise trailing garbage could be accepted.
+
         int payloadLen = ((wireBytes[13] & 0xFF) << 8) | (wireBytes[14] & 0xFF);
         return wireBytes.length == MiniTcpPacket.HEADER_SIZE + payloadLen
                 && calculate16BitChecksum(wireBytes) == 0;
