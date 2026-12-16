@@ -1,5 +1,5 @@
 package sender;
-import java.*;
+
 public class RttEstimator {
     private static final double ALPHA = 0.125;
     private static final double BETA = 0.25;
