@@ -28,6 +28,15 @@ public final class ReceiverHandshake {
 
     public synchronized State getState() { return state; }
     public synchronized long getExpectedSenderSeq() { return nextSenderSeq; }
+    public synchronized long getReceiverSequence() { return increment(receiverIsn); }
+    public synchronized boolean isEstablishedPeer(SocketAddress source) {
+        return state == State.ESTABLISHED && source.equals(peer);
+    }
+    public synchronized void advanceData(long next) {
+        if (state != State.ESTABLISHED) throw new IllegalStateException("Not established");
+        nextSenderSeq = next & 0xFFFFFFFFL;
+    }
+    public synchronized void abandon() { reset(); }
 
     /** Returns an encoded control reply or null if no reply is appropriate. */
     public synchronized byte[] onPacket(MiniTcpPacket packet, SocketAddress source) {
@@ -68,8 +77,7 @@ public final class ReceiverHandshake {
             if (!packet.hasFlag(Flags.FIN)) return null;
         }
 
-        if (state == State.ESTABLISHED && packet.hasFlag(Flags.FIN)
-                && packet.hasFlag(Flags.ACK) && packet.getPayloadLen() == 0
+        if (state == State.ESTABLISHED && packet.getFlags() == (Flags.FIN | Flags.ACK) && packet.getPayloadLen() == 0
                 && packet.getSeqNum() == nextSenderSeq
                 && packet.getAckNum() == increment(receiverIsn)) {
             lastFinSeq = packet.getSeqNum();
@@ -82,7 +90,8 @@ public final class ReceiverHandshake {
         }
 
         if (state == State.FIN_ACK_SENT) {
-            if (packet.hasFlag(Flags.FIN) && packet.getSeqNum() == lastFinSeq) {
+            if (packet.getFlags() == (Flags.FIN | Flags.ACK) && packet.getPayloadLen() == 0
+                    && packet.getAckNum() == increment(receiverIsn) && packet.getSeqNum() == lastFinSeq) {
                 System.out.println("[CONN] Duplicate FIN; resending FIN-ACK");
                 return finAckBytes.clone();
             }
