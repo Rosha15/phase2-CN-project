@@ -81,6 +81,41 @@ public class MiniTcpSender {
         if (socket != null && !socket.isClosed()) socket.close();
         return false;
     }
+    public RenoSender.Result sendFileReno(
+            byte[] fileBytes,
+            int mss,
+            int maxWindowSegments,
+            double initialSsthreshSegments,
+            java.nio.file.Path csvOut,
+            java.nio.file.Path pngOut
+    ) throws Exception {
+        if (state != ConnectionState.ESTABLISHED) {
+            throw new IllegalStateException("Connection is not established");
+        }
+        RttEstimator estimator = new RttEstimator();
+        RenoState renoState = new RenoState(1.0, initialSsthreshSegments);
+        RenoSender rtx = new RenoSender(
+                socket,
+                receiverAddress,
+                channel,
+                mss,
+                maxWindowSegments,
+                maxRetries,
+                estimator,
+                renoState
+        );
+        RenoSender.Result result = rtx.sendFile(fileBytes, currentSeq, expectedAck);
+        if (result.success) {
+            currentSeq = (currentSeq + result.bytesSent) & 0xFFFFFFFFL;
+        }
+        if (csvOut != null) {
+            CwndPlotExporter.writeCsv(csvOut, result.cwndHistory);
+        }
+        if (pngOut != null) {
+            CwndPlotExporter.writePng(pngOut, result.cwndHistory);
+        }
+        return result;
+    }
 
     /**
      * Person 2, stage 2: FIN/ACK and TIME_WAIT on the sender side.
@@ -183,6 +218,41 @@ public class MiniTcpSender {
             if (socket != null && !socket.isClosed()) socket.close();
         }
     }
+
+    public GbnSender.Result sendFileGoBackN(
+            byte[] fileBytes,
+            int mss,
+            int windowSize
+    ) throws Exception {
+
+        if (state != ConnectionState.ESTABLISHED) {
+            throw new IllegalStateException("Connection is not established");
+        }
+
+        GbnSender sender = new GbnSender(
+                socket,
+                receiverAddress,
+                channel,
+                mss,
+                windowSize,
+                timeoutMs,
+                maxRetries
+        );
+
+        GbnSender.Result result = sender.sendFile(
+                fileBytes,
+                currentSeq,
+                expectedAck
+        );
+
+        if (result.success) {
+            currentSeq = sender.getNextSeqNum();
+        }
+
+        return result;
+    }
+
+
 
     public ConnectionState getState() {
         return state;
