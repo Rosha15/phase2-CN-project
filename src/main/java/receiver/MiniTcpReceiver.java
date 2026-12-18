@@ -12,23 +12,44 @@ import java.net.SocketAddress;
 import java.net.SocketException;
 import java.util.Arrays;
 
-/** Stage 1+2: UDP listener, integrity checks, and receiver handshake. */
 public class MiniTcpReceiver {
     private final int listenPort;
     private final ChannelSimulator channel;
+    private final int mss;
+    private final long advertisedWindow;
     private final ReceiverHandshake connection = new ReceiverHandshake();
+    private volatile GbnReceiverEngine gbnEngine;
     private volatile boolean running = true;
     private volatile DatagramSocket socket;
     private volatile int boundPort = -1;
 
     public MiniTcpReceiver(int listenPort, ChannelSimulator channel) {
+        this(listenPort, channel, 1000, 65535L);
+    }
+
+    public MiniTcpReceiver(int listenPort, ChannelSimulator channel, int mss, long advertisedWindow) {
         if (channel == null) throw new IllegalArgumentException("channel is required");
         this.listenPort = listenPort;
         this.channel = channel;
+        this.mss = mss > 0 ? mss : 1000;
+        this.advertisedWindow = advertisedWindow & 0xFFFFFFFFL;
     }
 
-    public int getBoundPort() { return boundPort; }
-    public ReceiverHandshake.State getConnectionState() { return connection.getState(); }
+    public void initGbnEngine(long initialSeqNum) {
+        this.gbnEngine = new GbnReceiverEngine(initialSeqNum, mss, advertisedWindow, channel);
+    }
+
+    public GbnReceiverEngine getGbnEngine() {
+        return gbnEngine;
+    }
+
+    public int getBoundPort() {
+        return boundPort;
+    }
+
+    public ReceiverHandshake.State getConnectionState() {
+        return connection.getState();
+    }
 
     public void serveForever() throws Exception {
         try (DatagramSocket udp = new DatagramSocket(listenPort)) {
@@ -53,15 +74,16 @@ public class MiniTcpReceiver {
                 }
                 try {
                     MiniTcpPacket pkt = MiniTcpPacket.fromBytes(raw);
+                    if (pkt.hasFlag(Flags.DATA)) {
+                        if (gbnEngine == null) {
+                            gbnEngine = new GbnReceiverEngine(pkt.getSeqNum(), mss, advertisedWindow, channel);
+                        }
+                        gbnEngine.handleDataSegment(pkt, udp, senderAddr);
+                        continue;
+                    }
                     byte[] answer = connection.onPacket(pkt, senderAddr);
                     if (answer != null) {
                         channel.sendAsync(udp, answer, senderAddr);
-                    }
-                    if (pkt.hasFlag(Flags.DATA)) {
-                        // Deliberately no data ACK or file writing in stages 1 and 2.
-                        System.out.println("[RECV] DATA Seq #" + pkt.getSeqNum()
-                                + ", payload=" + pkt.getPayloadLen() + " bytes, checksum=OK"
-                                + " (data processing is stage 3)");
                     }
                 } catch (IllegalArgumentException malformed) {
                     System.out.println("[INVALID_PACKET] " + malformed.getMessage());
@@ -73,7 +95,6 @@ public class MiniTcpReceiver {
         }
     }
 
-    /** For demos and tests; production receiver can remain running until terminated. */
     public void stop() {
         running = false;
         DatagramSocket udp = socket;

@@ -24,10 +24,13 @@ public class GbnReceiverState {
         this.reassembledFile = new ByteArrayOutputStream();
     }
 
-    public synchronized GbnReceiveOutcome onDataPacket(MiniTcpPacket packet) {
+    public synchronized GbnReceiveOutcome onDataPacket(
+            MiniTcpPacket packet
+    ) {
         if (packet == null || !packet.hasFlag(Flags.DATA)) {
             return new GbnReceiveOutcome(
-                    false, false, false, lastCumulativeAck, 0, -1L
+                    false, false, false,
+                    lastCumulativeAck, 0, -1L
             );
         }
 
@@ -37,7 +40,8 @@ public class GbnReceiverState {
 
         if (len == 0 || len > mss) {
             return new GbnReceiveOutcome(
-                    false, true, false, lastCumulativeAck, 0, seq
+                    false, false, false,
+                    lastCumulativeAck, 0, seq
             );
         }
 
@@ -53,8 +57,10 @@ public class GbnReceiverState {
             );
         }
 
-        long distance = (seq - expectedSeqNum) & 0xFFFFFFFFL;
-        boolean duplicate = distance >= 0x80000000L;
+        long distance = (expectedSeqNum - seq) & 0xFFFFFFFFL;
+
+        boolean duplicate = distance > 0
+                && distance < 0x80000000L;
 
         return new GbnReceiveOutcome(
                 false,

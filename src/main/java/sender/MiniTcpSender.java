@@ -184,6 +184,40 @@ public class MiniTcpSender {
         }
     }
 
+    public GbnSender.Result sendFileGoBackN(
+            byte[] fileBytes,
+            int mss,
+            int windowSize
+    ) throws Exception {
+
+        if (state != ConnectionState.ESTABLISHED) {
+            throw new IllegalStateException("Connection is not established");
+        }
+
+        GbnSender sender = new GbnSender(
+                socket,
+                receiverAddress,
+                channel,
+                mss,
+                windowSize,
+                timeoutMs,
+                maxRetries
+        );
+
+        GbnSender.Result result = sender.sendFile(
+                fileBytes,
+                currentSeq,
+                expectedAck
+        );
+
+        if (result.success) {
+            currentSeq = sender.getNextSeqNum();
+        }
+
+        return result;
+    }
+
+
     public ConnectionState getState() {
         return state;
     }
