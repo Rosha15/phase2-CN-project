@@ -5,11 +5,10 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
 import java.security.*;
 
-/** Shared stage-3 wire contract. Control messages use additional flag bits, not DATA. */
 public final class TransferProtocol {
     public static final int MSS = 1000;
     public static final int META = 0x10, END = 0x20;
-    public static final String RAW = "raw", STOP_AND_WAIT = "stop_and_wait";
+    public static final String RAW = "raw", STOP_AND_WAIT = "stop_and_wait", GBN = "gbn";
     private TransferProtocol() {}
     public static long add(long seq, long n) { return (seq + n) & 0xFFFFFFFFL; }
     public static long distance(long from, long to) { return (to - from) & 0xFFFFFFFFL; }
@@ -19,8 +18,8 @@ public final class TransferProtocol {
         public final long size;
         public final int returnDelayMs;
         public Metadata(String mode, String filename, long size, int returnDelayMs) {
-            if (!RAW.equals(mode) && !STOP_AND_WAIT.equals(mode)) throw new IllegalArgumentException("Unsupported stage-3 mode");
-            if (filename == null || filename.isEmpty() || filename.equals(".") || filename.equals("..") || filename.contains("/") || filename.contains("\\") || filename.contains(":" ) || filename.indexOf('\0') >= 0)
+            if (!RAW.equals(mode) && !STOP_AND_WAIT.equals(mode) && !GBN.equals(mode)) throw new IllegalArgumentException("Unsupported transfer mode");
+            if (filename == null || filename.isBlank() || filename.equals(".") || filename.equals("..") || filename.contains("/") || filename.contains("\\") || filename.contains(":" ) || filename.indexOf('\0') >= 0)
                 throw new IllegalArgumentException("Invalid base filename");
             if (filename.getBytes(StandardCharsets.UTF_8).length > 240 || size < 0 || chunks(size) >= 0xFFFFFFFEL || returnDelayMs < 0 || returnDelayMs > 60000)
                 throw new IllegalArgumentException("Invalid file size, name or delay (0..60000 ms)");
@@ -33,7 +32,7 @@ public final class TransferProtocol {
         public byte[] encode() throws IOException {
             ByteArrayOutputStream bytes = new ByteArrayOutputStream();
             try (DataOutputStream out = new DataOutputStream(bytes)) {
-                out.writeByte(1); out.writeByte(RAW.equals(mode) ? 0 : 1);
+                out.writeByte(1); out.writeByte(RAW.equals(mode) ? 0 : STOP_AND_WAIT.equals(mode) ? 1 : 2);
                 out.writeLong(size); out.writeInt(returnDelayMs); out.writeUTF(filename);
             }
             return bytes.toByteArray();
@@ -41,10 +40,10 @@ public final class TransferProtocol {
         public static Metadata decode(byte[] bytes) throws IOException {
             try (DataInputStream in = new DataInputStream(new ByteArrayInputStream(bytes))) {
                 int version = in.readUnsignedByte(), mode = in.readUnsignedByte();
-                if (version != 1 || mode > 1) throw new IOException("Invalid metadata version/mode");
+                if (version != 1 || mode > 2) throw new IOException("Invalid metadata version/mode");
                 long size = in.readLong(); int delay = in.readInt(); String name = in.readUTF();
                 if (in.available() != 0) throw new IOException("Trailing metadata bytes");
-                return new Metadata(mode == 0 ? RAW : STOP_AND_WAIT, name, size, delay);
+                return new Metadata(mode == 0 ? RAW : mode == 1 ? STOP_AND_WAIT : GBN, name, size, delay);
             }
         }
     }
