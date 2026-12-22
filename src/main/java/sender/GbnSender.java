@@ -117,12 +117,16 @@ public final class GbnSender {
     private void duplicateAck() {
         duplicateAcks++;
         if (duplicateAcks == 3 && !fastForBase) {
+            Segment baseSegment = outstanding.get(sendBase);
+            if (baseSegment == null) {
+                return;
+            }
             fastForBase = true;
             fastRetransmits++;
             congestion.onTripleDuplicateAck();
             history.record(Event.FAST_RTX, congestion);
             System.out.println("[FAST_RTX] 3 dup ACKs for Seq #" + wireSeq(sendBase));
-            transmit(sendBase, outstanding.get(sendBase), true);
+            transmit(sendBase, baseSegment, true);
         } else if (duplicateAcks > 3 && fastForBase) {
             congestion.onAdditionalDuplicateAck();
             history.record(Event.DUP_ACK, congestion);
@@ -130,14 +134,22 @@ public final class GbnSender {
     }
     private void timeout() throws SocketTimeoutException {
         if (sendBase == nextSeqNum) return;
-        timeouts++; stalledTimeouts++;
-        if (stalledTimeouts > MAX_STALLED_TIMEOUTS)
+        timeouts++;
+        stalledTimeouts++;
+        if (stalledTimeouts > MAX_STALLED_TIMEOUTS) {
             throw new SocketTimeoutException("GBN made no progress after " + MAX_STALLED_TIMEOUTS + " timeouts");
-        congestion.onTimeout(); rto.onTimeout();
+        }
+        congestion.onTimeout();
+        rto.onTimeout();
         history.record(Event.TIMEOUT, congestion);
         System.out.println("[TIMEOUT] Seq #" + wireSeq(sendBase) + "; resending outstanding window");
         duplicateAcks = 0;
-        for (long i = sendBase; i < nextSeqNum; i++) transmit(i, outstanding.get(i), true);
+        for (long i = sendBase; i < nextSeqNum; i++) {
+            Segment seg = outstanding.get(i);
+            if (seg != null) {
+                transmit(i, seg, true);
+            }
+        }
         restartTimer();
     }
 }
