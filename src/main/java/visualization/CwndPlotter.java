@@ -44,7 +44,9 @@ public final class CwndPlotter {
             for(int i=0;i<=5;i++){
                 int x=left+(right-left)*i/5;
                 g.setColor(new Color(225,230,237));g.drawLine(x,top,x,bottom);
-                g.setColor(Color.DARK_GRAY);g.drawString(String.format(Locale.ROOT,"%.2f",maxX*i/5000.0),x-14,bottom+23);
+                g.setColor(Color.DARK_GRAY);
+                double secondsAtTick = (maxX / 1000.0) * i / 5.0;
+                g.drawString(String.format(Locale.ROOT, "%.2f", secondsAtTick), x - 14, bottom + 23);
             }
             g.setColor(Color.DARK_GRAY);g.drawLine(left,top,left,bottom);g.drawLine(left,bottom,right,bottom);
             g.drawString("Time (seconds)",(left+right)/2-45,bottom+49);
