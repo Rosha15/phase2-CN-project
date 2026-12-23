@@ -16,6 +16,7 @@ public final class TransferProtocol {
     public static final class Metadata {
         public final String mode, filename;
         public final long size;
+
         public final int returnDelayMs;
         public Metadata(String mode, String filename, long size, int returnDelayMs) {
             if (!RAW.equals(mode) && !STOP_AND_WAIT.equals(mode) && !GBN.equals(mode)) throw new IllegalArgumentException("Unsupported transfer mode");
