@@ -1,57 +1,82 @@
+
 package packet;
 
 import java.nio.ByteBuffer;
 import java.util.Arrays;
 
 public class MiniTcpPacket {
-    public static final int HEADER_SIZE = 17;
 
-    private long seqNum;
-    private long ackNum;
-    private int flags;
-    private long window;
-    private int payloadLen;
+    public static final int HEADER_SIZE = 18;
+
+    private final long seqNum;
+    private final long ackNum;
+    private final int flags;
+    private final long window;
+    private final int payloadLen;
     private int checksum;
-    private byte[] payload;
+    private final byte[] payload;
 
-    public MiniTcpPacket(long seqNum, long ackNum, int flags, long window, byte[] payload) {
+    public MiniTcpPacket(
+            long seqNum,
+            long ackNum,
+            int flags,
+            long window,
+            byte[] payload
+    ) {
         this.seqNum = seqNum & 0xFFFFFFFFL;
         this.ackNum = ackNum & 0xFFFFFFFFL;
         this.flags = flags & 0xFF;
         this.window = window & 0xFFFFFFFFL;
-        this.payload = payload != null ? Arrays.copyOf(payload, payload.length) : new byte[0];
-        this.payloadLen = this.payload.length & 0xFFFF;
+        this.payload = payload == null
+                ? new byte[0]
+                : Arrays.copyOf(payload, payload.length);
+
+        if (this.payload.length > 65535) {
+            throw new IllegalArgumentException("Payload too large");
+        }
+
+        this.payloadLen = this.payload.length;
         this.checksum = 0;
     }
 
-    private MiniTcpPacket(long seqNum, long ackNum, int flags, long window, int payloadLen, int checksum, byte[] payload) {
+    private MiniTcpPacket(
+            long seqNum,
+            long ackNum,
+            int flags,
+            long window,
+            int payloadLen,
+            int checksum,
+            byte[] payload
+    ) {
         this.seqNum = seqNum & 0xFFFFFFFFL;
         this.ackNum = ackNum & 0xFFFFFFFFL;
         this.flags = flags & 0xFF;
         this.window = window & 0xFFFFFFFFL;
-        this.payloadLen = payloadLen & 0xFFFF;
-        this.checksum = checksum & 0xFFFF;
-        this.payload = payload != null ? payload : new byte[0];
+        this.payloadLen = payloadLen;
+        this.checksum = checksum;
+        this.payload = Arrays.copyOf(payload, payload.length);
     }
 
     public byte[] toBytes() {
-        int totalSize = HEADER_SIZE + payload.length;
-        ByteBuffer buffer = ByteBuffer.allocate(totalSize);
+        ByteBuffer buffer = ByteBuffer.allocate(
+                HEADER_SIZE + payloadLen
+        );
+
         buffer.putInt((int) seqNum);
         buffer.putInt((int) ackNum);
-        buffer.put((byte) (flags & 0xFF));
+        buffer.put((byte) flags);
         buffer.putInt((int) window);
-        buffer.putShort((short) (payloadLen & 0xFFFF));
+        buffer.putShort((short) payloadLen);
+        buffer.put((byte) 0);
         buffer.putShort((short) 0);
         buffer.put(payload);
 
         byte[] raw = buffer.array();
-        int computed = ChecksumUtil.calculate16BitChecksum(raw);
-        this.checksum = computed;
 
-        ByteBuffer finalBuf = ByteBuffer.wrap(raw);
-        finalBuf.position(15);
-        finalBuf.putShort((short) (computed & 0xFFFF));
+        checksum = ChecksumUtil.calculate16BitChecksum(raw);
+
+        ByteBuffer.wrap(raw).putShort(16, (short) checksum);
+
         return raw;
     }
 
@@ -59,20 +84,34 @@ public class MiniTcpPacket {
         if (data == null || data.length < HEADER_SIZE) {
             throw new IllegalArgumentException("Invalid packet length");
         }
+
         ByteBuffer buffer = ByteBuffer.wrap(data);
+
         long seq = buffer.getInt() & 0xFFFFFFFFL;
         long ack = buffer.getInt() & 0xFFFFFFFFL;
-        int flg = buffer.get() & 0xFF;
-        long win = buffer.getInt() & 0xFFFFFFFFL;
-        int pLen = buffer.getShort() & 0xFFFF;
-        int csum = buffer.getShort() & 0xFFFF;
+        int flags = buffer.get() & 0xFF;
+        long window = buffer.getInt() & 0xFFFFFFFFL;
+        int payloadLen = buffer.getShort() & 0xFFFF;
 
-        if (data.length < HEADER_SIZE + pLen) {
-            throw new IllegalArgumentException("Truncated payload");
+        buffer.get();
+        int checksum = buffer.getShort() & 0xFFFF;
+
+        if (data.length != HEADER_SIZE + payloadLen) {
+            throw new IllegalArgumentException("Invalid payload length");
         }
 
-        byte[] dataBytes = Arrays.copyOfRange(data, HEADER_SIZE, HEADER_SIZE + pLen);
-        return new MiniTcpPacket(seq, ack, flg, win, pLen, csum, dataBytes);
+        byte[] payload = new byte[payloadLen];
+        buffer.get(payload);
+
+        return new MiniTcpPacket(
+                seq,
+                ack,
+                flags,
+                window,
+                payloadLen,
+                checksum,
+                payload
+        );
     }
 
     public long getSeqNum() {
@@ -104,6 +143,6 @@ public class MiniTcpPacket {
     }
 
     public boolean hasFlag(int flagMask) {
-        return (this.flags & flagMask) == flagMask;
+        return (flags & flagMask) == flagMask;
     }
 }

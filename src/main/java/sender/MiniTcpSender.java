@@ -11,6 +11,10 @@ import java.net.DatagramSocket;
 import java.net.InetSocketAddress;
 import java.net.SocketTimeoutException;
 import java.util.Random;
+import java.util.Arrays;
+import java.io.*;
+import java.nio.file.*;
+import transfer.TransferProtocol;
 
 public class MiniTcpSender {
     private final InetSocketAddress receiverAddress;
@@ -24,6 +28,10 @@ public class MiniTcpSender {
     private long isn;
     private long currentSeq;
     private long expectedAck;
+    private TransferProtocol.Metadata transfer;
+    private long firstDataSeq;
+    private final TransferStatistics statistics = new TransferStatistics();
+    private int controlWaitMs() { return transfer == null ? timeoutMs : (int)Math.max(timeoutMs, 2L * transfer.returnDelayMs + 500); }
 
     public MiniTcpSender(String host, int port, ChannelSimulator channel, int maxRetries, int timeoutMs) {
         this.receiverAddress = new InetSocketAddress(host, port);
@@ -54,13 +62,15 @@ public class MiniTcpSender {
             try {
                 DatagramPacket dp = new DatagramPacket(recvBuf, recvBuf.length);
                 socket.receive(dp);
+                if (!receiverAddress.equals(dp.getSocketAddress())) continue;
                 byte[] pktData = java.util.Arrays.copyOf(dp.getData(), dp.getLength());
                 if (!ChecksumUtil.isValid(pktData)) {
                     continue;
                 }
                 MiniTcpPacket resp = MiniTcpPacket.fromBytes(pktData);
                 long expectedSynAck = (isn + 1) & 0xFFFFFFFFL;
-                if (resp.hasFlag(Flags.SYN) && resp.hasFlag(Flags.ACK) && resp.getAckNum() == expectedSynAck) {
+                if (resp.getFlags() == (Flags.SYN | Flags.ACK)
+                        && resp.getPayloadLen() == 0 && resp.getAckNum() == expectedSynAck) {
                     this.expectedAck = (resp.getSeqNum() + 1) & 0xFFFFFFFFL;
                     this.currentSeq = expectedSynAck;
 
@@ -71,102 +81,230 @@ public class MiniTcpSender {
                     return true;
                 }
             } catch (SocketTimeoutException ignored) {
+                statistics.timeout();
+                System.out.println("[CONN] SYN attempt " + attempt + "/" + maxRetries + " TIMEOUT");
             }
         }
 
         this.state = ConnectionState.CLOSED;
+        channel.flushAndShutdown();
+        if (socket != null && !socket.isClosed()) socket.close();
         return false;
     }
 
+    /**
+     * Person 2, stage 2: FIN/ACK and TIME_WAIT on the sender side.
+     * Do not silently report successful closure when the receiver never replies.
+     */
     public void closeGracefully(long rtoMs) throws Exception {
         if (state != ConnectionState.ESTABLISHED) {
             state = ConnectionState.CLOSED;
             return;
         }
+        if (rtoMs <= 0) throw new IllegalArgumentException("RTO must be positive");
 
-        MiniTcpPacket finPacket = new MiniTcpPacket(currentSeq, expectedAck, Flags.FIN | Flags.ACK, 65535, new byte[0]);
-        byte[] finBytes = finPacket.toBytes();
-        byte[] recvBuf = new byte[4096];
-        boolean gotFin = false;
+        long finSeq = currentSeq;
+        long ackOfFin = (finSeq + 1) & 0xFFFFFFFFL;
+        byte[] finBytes = new MiniTcpPacket(finSeq, expectedAck,
+                Flags.FIN | Flags.ACK, 65535, new byte[0]).toBytes();
+        boolean finAcknowledged = false;
+        boolean receivedPeerFin = false;
 
-        state = ConnectionState.FIN_WAIT_1;
-        for (int attempt = 1; attempt <= maxRetries; attempt++) {
-            channel.sendAsync(socket, finBytes, receiverAddress);
-            try {
-                DatagramPacket dp = new DatagramPacket(recvBuf, recvBuf.length);
-                socket.receive(dp);
-                byte[] pktData = java.util.Arrays.copyOf(dp.getData(), dp.getLength());
-                if (!ChecksumUtil.isValid(pktData)) {
-                    continue;
+        try {
+            state = ConnectionState.FIN_WAIT_1;
+            for (int attempt = 1; attempt <= maxRetries && !receivedPeerFin; attempt++) {
+                {
+                    channel.sendAsync(socket, finBytes, receiverAddress);
+                    System.out.println("[CONN] FIN sent (attempt " + attempt + "/" + maxRetries + ")");
                 }
-                MiniTcpPacket resp = MiniTcpPacket.fromBytes(pktData);
-                if (resp.hasFlag(Flags.ACK) && resp.hasFlag(Flags.FIN)) {
-                    this.expectedAck = (resp.getSeqNum() + 1) & 0xFFFFFFFFL;
-                    this.currentSeq = (currentSeq + 1) & 0xFFFFFFFFL;
-                    gotFin = true;
-                    break;
-                } else if (resp.hasFlag(Flags.ACK)) {
-                    this.currentSeq = (currentSeq + 1) & 0xFFFFFFFFL;
-                    state = ConnectionState.FIN_WAIT_2;
-                } else if (resp.hasFlag(Flags.FIN)) {
-                    this.expectedAck = (resp.getSeqNum() + 1) & 0xFFFFFFFFL;
-                    gotFin = true;
-                    break;
-                }
-            } catch (SocketTimeoutException ignored) {
-            }
-        }
+                long deadline = System.nanoTime() + controlWaitMs() * 1_000_000L;
+                while (System.nanoTime() < deadline && !receivedPeerFin) {
+                    int remainingMs = (int) Math.max(1L,
+                            (deadline - System.nanoTime() + 999_999L) / 1_000_000L);
+                    socket.setSoTimeout(remainingMs);
+                    try {
+                        DatagramPacket dp = new DatagramPacket(new byte[4096], 4096);
+                        socket.receive(dp);
+                        if (!receiverAddress.equals(dp.getSocketAddress())) continue;
+                        byte[] raw = java.util.Arrays.copyOfRange(dp.getData(), dp.getOffset(),
+                                dp.getOffset() + dp.getLength());
+                        if (!ChecksumUtil.isValid(raw)) continue;
+                        MiniTcpPacket response = MiniTcpPacket.fromBytes(raw);
+                        if (response.getPayloadLen() != 0) continue;
 
-        if (!gotFin && state == ConnectionState.FIN_WAIT_2) {
-            for (int attempt = 1; attempt <= maxRetries; attempt++) {
-                try {
-                    DatagramPacket dp = new DatagramPacket(recvBuf, recvBuf.length);
-                    socket.receive(dp);
-                    byte[] pktData = java.util.Arrays.copyOf(dp.getData(), dp.getLength());
-                    if (!ChecksumUtil.isValid(pktData)) {
-                        continue;
-                    }
-                    MiniTcpPacket resp = MiniTcpPacket.fromBytes(pktData);
-                    if (resp.hasFlag(Flags.FIN)) {
-                        this.expectedAck = (resp.getSeqNum() + 1) & 0xFFFFFFFFL;
-                        gotFin = true;
+                        if ((response.getFlags() == Flags.ACK || response.getFlags() == (Flags.FIN | Flags.ACK))
+                                && response.getAckNum() == ackOfFin && response.getSeqNum() == expectedAck) {
+                            finAcknowledged = true;
+                            state = ConnectionState.FIN_WAIT_2;
+                        }
+                        if (finAcknowledged && (response.getFlags() == Flags.FIN || response.getFlags() == (Flags.FIN | Flags.ACK))
+                                && response.getAckNum() == ackOfFin && response.getSeqNum() == expectedAck) {
+                            expectedAck = (response.getSeqNum() + 1) & 0xFFFFFFFFL;
+                            receivedPeerFin = true;
+                        }
+                    } catch (SocketTimeoutException expired) {
                         break;
+                    } catch (IllegalArgumentException malformed) {
+                        // Ignore unrelated or malformed datagrams and keep waiting.
+                    }
+                }
+                if (!receivedPeerFin) statistics.timeout();
+            }
+
+            if (!receivedPeerFin) {
+                throw new SocketTimeoutException("No valid FIN/ACK received after "
+                        + maxRetries + " attempts");
+            }
+
+            currentSeq = ackOfFin;
+            byte[] finalAck = new MiniTcpPacket(currentSeq, expectedAck,
+                    Flags.ACK, 65535, new byte[0]).toBytes();
+            channel.sendAsync(socket, finalAck, receiverAddress);
+            state = ConnectionState.TIME_WAIT;
+            System.out.println("[CONN] Final ACK sent; TIME_WAIT");
+
+            long timeWaitNanos = Math.max(Math.max(100L, 2 * rtoMs), transfer == null ? 0L : 2L * transfer.returnDelayMs + 100) * 1_000_000L;
+            long deadline = System.nanoTime() + timeWaitNanos;
+            while (System.nanoTime() < deadline) {
+                int remainingMs = (int) Math.max(1L,
+                        Math.min(50L, (deadline - System.nanoTime() + 999_999L) / 1_000_000L));
+                socket.setSoTimeout(remainingMs);
+                try {
+                    DatagramPacket dp = new DatagramPacket(new byte[4096], 4096);
+                    socket.receive(dp);
+                    if (!receiverAddress.equals(dp.getSocketAddress())) continue;
+                    byte[] raw = java.util.Arrays.copyOfRange(dp.getData(), dp.getOffset(),
+                            dp.getOffset() + dp.getLength());
+                    if (!ChecksumUtil.isValid(raw)) continue;
+                    MiniTcpPacket duplicate = MiniTcpPacket.fromBytes(raw);
+                    if ((duplicate.getFlags() == Flags.FIN || duplicate.getFlags() == (Flags.FIN | Flags.ACK))
+                            && duplicate.getPayloadLen() == 0 && duplicate.getAckNum() == ackOfFin && duplicate.getSeqNum() ==
+                            ((expectedAck - 1) & 0xFFFFFFFFL)) {
+                        channel.sendAsync(socket, finalAck, receiverAddress);
+                        System.out.println("[CONN] Duplicate FIN; re-sent final ACK");
                     }
                 } catch (SocketTimeoutException ignored) {
+                    // TIME_WAIT expires based on an absolute deadline.
+                } catch (IllegalArgumentException malformed) {
+                    // Ignore invalid packets.
                 }
             }
-        }
-
-        MiniTcpPacket finalAck = new MiniTcpPacket(currentSeq, expectedAck, Flags.ACK, 65535, new byte[0]);
-        byte[] finalAckBytes = finalAck.toBytes();
-        channel.sendAsync(socket, finalAckBytes, receiverAddress);
-
-        state = ConnectionState.TIME_WAIT;
-        long timeWaitMs = Math.max(100L, rtoMs * 2);
-        long deadline = System.currentTimeMillis() + timeWaitMs;
-        socket.setSoTimeout(50);
-        while (System.currentTimeMillis() < deadline) {
-            try {
-                DatagramPacket dp = new DatagramPacket(recvBuf, recvBuf.length);
-                socket.receive(dp);
-                byte[] pktData = java.util.Arrays.copyOf(dp.getData(), dp.getLength());
-                if (!ChecksumUtil.isValid(pktData)) {
-                    continue;
-                }
-                MiniTcpPacket dupPkt = MiniTcpPacket.fromBytes(pktData);
-                if (dupPkt.hasFlag(Flags.FIN)) {
-                    channel.sendAsync(socket, finalAckBytes, receiverAddress);
-                }
-            } catch (SocketTimeoutException ignored) {
-            }
-        }
-
-        state = ConnectionState.CLOSED;
-        channel.flushAndShutdown();
-        if (socket != null && !socket.isClosed()) {
-            socket.close();
+            System.out.println("[CONN] CLOSED");
+        } finally {
+            state = ConnectionState.CLOSED;
+            channel.flushAndShutdown();
+            if (socket != null && !socket.isClosed()) socket.close();
         }
     }
+
+    /** Person 2 stage 3: send metadata before any data; no sequence number consumed. */
+    public void beginFile(Path path, String mode, int returnDelayMs) throws Exception {
+        if (state != ConnectionState.ESTABLISHED || transfer != null) throw new IllegalStateException("No fresh established session");
+        if (!Files.isRegularFile(path) || !Files.isReadable(path)) throw new IOException("Unreadable file");
+        transfer = new TransferProtocol.Metadata(mode, path.getFileName().toString(), Files.size(path), returnDelayMs);
+        firstDataSeq = currentSeq;
+        exchangeControl(TransferProtocol.META, firstDataSeq, transfer.encode());
+    }
+    private MiniTcpPacket readValid(long deadline) throws IOException {
+        while (System.nanoTime() < deadline) {
+            socket.setSoTimeout((int)Math.max(1L,(deadline-System.nanoTime()+999_999L)/1_000_000L));
+            DatagramPacket p = new DatagramPacket(new byte[65535],65535);
+            try { socket.receive(p); } catch (SocketTimeoutException e) { return null; }
+            if (!receiverAddress.equals(p.getSocketAddress())) continue;
+            byte[] raw = Arrays.copyOfRange(p.getData(),p.getOffset(),p.getOffset()+p.getLength());
+            if (!ChecksumUtil.isValid(raw)) continue;
+            try { return MiniTcpPacket.fromBytes(raw); } catch (IllegalArgumentException ignored) { }
+        }
+        return null;
+    }
+    private MiniTcpPacket exchangeControl(int flags,long seq,byte[] payload) throws Exception {
+        byte[] bytes = new MiniTcpPacket(seq, expectedAck, flags, 65535, payload).toBytes();
+        for (int attempt=0;attempt<maxRetries;attempt++) {
+            channel.sendAsync(socket,bytes,receiverAddress);
+            long deadline=System.nanoTime()+controlWaitMs()*1_000_000L;
+            MiniTcpPacket reply;
+            while ((reply=readValid(deadline))!=null) {
+                if (reply.getFlags()==(flags|Flags.ACK) && reply.getSeqNum()==expectedAck && reply.getAckNum()==seq
+                        && (flags==TransferProtocol.META ? reply.getPayloadLen()==0 : reply.getPayloadLen()==40)) return reply;
+                if (reply.getFlags()==(Flags.SYN|Flags.ACK) && reply.getAckNum()==firstDataSeq && TransferProtocol.add(reply.getSeqNum(),1)==expectedAck)
+                    channel.sendAsync(socket,new MiniTcpPacket(firstDataSeq,expectedAck,Flags.ACK,65535,new byte[0]).toBytes(),receiverAddress);
+            }
+            statistics.timeout();
+            // Re-send the final handshake ACK as recovery if metadata followed it too quickly.
+            if(flags==TransferProtocol.META) channel.sendAsync(socket,new MiniTcpPacket(firstDataSeq,expectedAck,Flags.ACK,65535,new byte[0]).toBytes(),receiverAddress);
+        }
+        throw new SocketTimeoutException("No valid control reply: "+flags);
+    }
+    /** Common hook for the teammate's Stop-and-Wait sender: one DATA attempt, no retries here. */
+    public void sendDataOnce(long seq, byte[] payload) {
+        sendDataOnce(seq, payload, false);
+    }
+    /** Stage 6: callers indicate whether this is a DATA retransmission. */
+    public void sendDataOnce(long seq, byte[] payload, boolean retransmission) {
+        if (state!=ConnectionState.ESTABLISHED || transfer==null) throw new IllegalStateException("Transfer not started");
+        if(transfer.chunkLength(TransferProtocol.distance(firstDataSeq,seq))!=payload.length) throw new IllegalArgumentException("Invalid chunk length or sequence");
+        byte[] wire = new MiniTcpPacket(seq,expectedAck,Flags.DATA,65535,payload).toBytes();
+        statistics.dataAttempt(payload.length, retransmission);
+        channel.sendAsync(socket,wire,receiverAddress);
+    }
+    /** One wait with absolute timeout; returns null on timeout. No RTT/RTO algorithm here. */
+    public Long receiveDataAck(int waitMs) throws IOException {
+        if(waitMs<=0) throw new IllegalArgumentException("waitMs must be positive");
+        long deadline=System.nanoTime()+waitMs*1_000_000L;
+        MiniTcpPacket p;
+        while((p=readValid(deadline))!=null) {
+            if(p.getFlags()==Flags.ACK && p.getPayloadLen()==0 && p.getSeqNum()==expectedAck) return p.getAckNum();
+        }
+        return null;
+    }
+    public boolean advanceAfterAck(long ack) {
+        if(transfer==null || !TransferProtocol.STOP_AND_WAIT.equals(transfer.mode) || ack!=TransferProtocol.add(currentSeq,1) || TransferProtocol.distance(firstDataSeq,ack)>TransferProtocol.chunks(transfer.size)) return false;
+        currentSeq=ack; return true;
+    }
+    /** Person 2 stage 4: advance cumulatively, only within the sent GBN window. */
+    public boolean advanceGbnAck(long ack, long nextSeqNum) {
+        if (state != ConnectionState.ESTABLISHED || transfer == null
+                || !TransferProtocol.GBN.equals(transfer.mode)) return false;
+        long from = TransferProtocol.distance(firstDataSeq, currentSeq);
+        long to = TransferProtocol.distance(firstDataSeq, ack);
+        long sent = TransferProtocol.distance(firstDataSeq, nextSeqNum);
+        if (to <= from || to > sent || sent > TransferProtocol.chunks(transfer.size)) return false;
+        currentSeq = ack;
+        return true;
+    }
+
+    /** Finish metadata exchange, receive length + SHA-256, then caller closes with FIN. */
+    public TransferProtocol.Report finishFile() throws Exception {
+        if(transfer==null) throw new IllegalStateException("Transfer not started");
+        long end=TransferProtocol.add(firstDataSeq,TransferProtocol.chunks(transfer.size));
+        if(!TransferProtocol.RAW.equals(transfer.mode) && currentSeq!=end) throw new IllegalStateException("Not all DATA acknowledged");
+        statistics.startData(); // zero-byte files have no DATA attempt
+        if(!channel.awaitIdle(Math.max(3000,controlWaitMs()*2L))) throw new SocketTimeoutException("Channel did not drain");
+        TransferProtocol.Report report=TransferProtocol.Report.decode(exchangeControl(TransferProtocol.END,end,new byte[0]).getPayload());
+        statistics.finishData(); // timestamp immediately after END report, before FIN/TIME_WAIT
+        currentSeq=end; return report;
+    }
+    /** Raw sends each DATA chunk exactly once. Control messages may be retried. */
+    public TransferProtocol.Report sendRaw(Path path,int delayMs) throws Exception {
+        if(!Files.isRegularFile(path)||!Files.isReadable(path)) throw new IOException("Unreadable file");
+        try {
+            if(!connectThreeWayHandshake()) throw new SocketTimeoutException("Handshake failed");
+            beginFile(path,TransferProtocol.RAW,delayMs);
+            long seq=firstDataSeq;
+            try(InputStream in=Files.newInputStream(path)) {
+                byte[] chunk;
+                while((chunk=in.readNBytes(TransferProtocol.MSS)).length>0) {sendDataOnce(seq,chunk);seq=TransferProtocol.add(seq,1);}
+            }
+            TransferProtocol.Report report=finishFile();
+            closeGracefully(Math.max(100,2L*delayMs+100));
+            return report;
+        } finally { abort(); }
+    }
+    public TransferStatistics getStatistics() { return statistics; }
+    public void recordDataTimeout() { statistics.timeout(); }
+    public void recordFastRetransmit() { statistics.fastRetransmit(); }
+
+    public void abort() { state=ConnectionState.CLOSED; if(socket!=null) socket.close(); channel.flushAndShutdown(); }
 
     public ConnectionState getState() {
         return state;

@@ -1,0 +1,78 @@
+Stage 6 — Narin archive integration
+Environment: OpenJDK 21; UDP loopback; headless plotting.
+
+1. Automated suite: five smoke checks, two standalone manual tests, twelve Stage 6 tests.
+[OK] packet & checksum
+[OK] channel delay & reorder
+[OK] RTT estimator (EstRTT=42.5, RTO=123)
+[OK] GBN receiver state
+[OK] offline sender timeout (163 ms)
+Success: true
+Source bytes: 20000
+Received bytes: 20000
+File match: true
+[PASS] Level 4 E2E GBN: bytes=12345, packets=26, rtx=8, fastRtx=0
+[PASS] Parser: all three modes and quoted file paths
+[PASS] Reject missing file, directory, incomplete, extra and invalid mode
+[PASS] Reject malformed, out-of-range and nonfinite numeric arguments
+[PASS] Invalid input never starts transfer; full result block and exit
+[PASS] Raw complete loss: attempted bytes, zero goodput, MISMATCH, no RTO
+[PASS] GBN clean sample: exact full report, no retransmission, correct rates
+[PASS] GBN fast retransmit and timeout counters match actual DATA attempts
+[PASS] Stop-and-Wait partial final chunk retried: exact byte accounting
+[PASS] Stop-and-Wait corruption: end-to-end file integrity
+[PASS] Empty GBN file: zero data, finite zero rates, no RTT sample
+[PASS] Connection error without receiver: exact bounded SYN timeouts, next command works
+[PASS] Interactive loop: GBN, plot, invalid input, raw, exit
+PASS 12/12 stage 6 tests
+
+2. Separate CLI processes: original sample.bin, raw loss then clean GBN; SHA-256 of clean received file verified, PNG created, invalid input and exit verified.
+Mode: raw
+Status: OK
+Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time: 0.20 s
+Throughput: 2491.62 KiB/s | Goodput: 2214.24 KiB/s
+Final EstRTT: - | Final RTO: -
+Integrity: MISMATCH
+Mode: gbn
+Status: OK
+Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time: 0.31 s
+Throughput: 1600.16 KiB/s | Goodput: 1600.16 KiB/s
+Final EstRTT: 19.27 ms | Final RTO: 50.00 ms
+Integrity: MATCH
+Status: INVALID_INPUT
+Packets Sent: -
+Completion Time: -
+Throughput: - | Goodput: -
+Final EstRTT: - | Final RTO: -
+Integrity: -
+
+3. Default offline sender: five attempts, no receiver.
+Mini-TCP Sender ready.
+Enter command: [CONN] SYN attempt 1/5 TIMEOUT
+[CONN] SYN attempt 2/5 TIMEOUT
+[CONN] SYN attempt 3/5 TIMEOUT
+[CONN] SYN attempt 4/5 TIMEOUT
+[CONN] SYN attempt 5/5 TIMEOUT
+Mode: gbn
+Status: CONNECTION_ERROR
+File: sample.bin (512000 bytes)
+Packets Sent: 0 (Retransmissions: 0, FastRtx: 0, Timeouts: 5)
+Completion Time: 2.57 s
+Throughput: - | Goodput: -
+Final EstRTT: - | Final RTO: -
+Integrity: -
+[ERROR] Handshake failed
+Enter command: Bye.
+
+4. Benchmark: 17,007-byte subset of sample.bin; six scenario settings; PNG/CSV/summary generated. Random impairments may not occur in every short scenario. The dedicated corruption self-test forces that case.
+[clean         ] integrity=MATCH    pkts=  18 rtx=  0 to= 0 fastRtx= 0 elapsed=   290 ms
+[delay_only    ] integrity=MATCH    pkts=  18 rtx=  0 to= 0 fastRtx= 0 elapsed=   701 ms
+[loss_light    ] integrity=MATCH    pkts=  47 rtx= 29 to= 3 fastRtx= 4 elapsed=  1506 ms
+[corrupt_light ] integrity=MATCH    pkts=  18 rtx=  0 to= 0 fastRtx= 0 elapsed=   307 ms
+[reorder_heavy ] integrity=MATCH    pkts=  58 rtx= 40 to= 5 fastRtx= 5 elapsed=  6413 ms
+[stress_mix    ] integrity=MATCH    pkts=  46 rtx= 28 to= 4 fastRtx= 5 elapsed=  3985 ms
+Stage 6 summary: 6/6 scenarios MATCH
+
+These are Stage 6 integration/regression checks, not a claim that the entire formal T1-T10 delivery matrix or bonus requirements are complete. Windows/IntelliJ UI was not executed in this environment.
