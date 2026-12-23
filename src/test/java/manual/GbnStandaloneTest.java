@@ -5,7 +5,9 @@ import channel.ChannelSimulator;
 import packet.ChecksumUtil;
 import packet.MiniTcpPacket;
 import receiver.GbnReceiverEngine;
-import sender.GbnSender;
+import sender.RenoSender;
+import sender.RenoState;
+import sender.RttEstimator;
 
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;
@@ -52,8 +54,7 @@ public class GbnStandaloneTest {
 
         Thread receiverThread = new Thread(() -> {
             try {
-                while (receiver.getState().getTotalBytesWritten()
-                        < source.length) {
+                while (!Thread.currentThread().isInterrupted()) {
 
                     DatagramPacket datagram = new DatagramPacket(
                             new byte[65535], 65535
@@ -93,22 +94,24 @@ public class GbnStandaloneTest {
 
         DatagramSocket senderSocket = new DatagramSocket();
 
-        GbnSender sender = new GbnSender(
+        RenoSender sender = new RenoSender(
                 senderSocket,
                 receiverAddress,
                 channel,
                 mss,
                 windowSize,
-                300,
-                20
+                20,
+                new RttEstimator() { @Override public long getRtoMs() { return 300; } },
+                new RenoState(1.0, 16.0)
         );
 
         try {
-            GbnSender.Result result = sender.sendFile(
+            RenoSender.Result result = sender.sendFile(
                     source, initialSeq, 0
             );
 
-            receiverThread.join(5000);
+            receiverThread.interrupt();
+            receiverThread.join(2000);
 
             if (receiverError.get() != null) {
                 throw new RuntimeException(receiverError.get());
@@ -119,7 +122,7 @@ public class GbnStandaloneTest {
 
             boolean match = Arrays.equals(source, received);
 
-            System.out.println("\n========== GBN TEST RESULT ==========");
+            System.out.println("\n========== Standalone Reno/GBN receiver TEST RESULT ==========");
             System.out.println("Success: " + result.success);
             System.out.println("Source bytes: " + source.length);
             System.out.println("Received bytes: " + received.length);
@@ -132,7 +135,7 @@ public class GbnStandaloneTest {
             System.out.println("=====================================");
 
             if (!result.success || !match || receiverThread.isAlive()) {
-                throw new AssertionError("GBN test failed");
+                throw new AssertionError("Standalone Reno/GBN receiver test failed");
             }
 
         } finally {

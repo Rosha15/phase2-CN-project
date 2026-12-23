@@ -30,6 +30,7 @@ public class MiniTcpSender {
     private long expectedAck;
     private TransferProtocol.Metadata transfer;
     private long firstDataSeq;
+    private final TransferStatistics statistics = new TransferStatistics();
     private int controlWaitMs() { return transfer == null ? timeoutMs : (int)Math.max(timeoutMs, 2L * transfer.returnDelayMs + 500); }
 
     public MiniTcpSender(String host, int port, ChannelSimulator channel, int maxRetries, int timeoutMs) {
@@ -80,6 +81,8 @@ public class MiniTcpSender {
                     return true;
                 }
             } catch (SocketTimeoutException ignored) {
+                statistics.timeout();
+                System.out.println("[CONN] SYN attempt " + attempt + "/" + maxRetries + " TIMEOUT");
             }
         }
 
@@ -145,6 +148,7 @@ public class MiniTcpSender {
                         // Ignore unrelated or malformed datagrams and keep waiting.
                     }
                 }
+                if (!receivedPeerFin) statistics.timeout();
             }
 
             if (!receivedPeerFin) {
@@ -225,6 +229,7 @@ public class MiniTcpSender {
                 if (reply.getFlags()==(Flags.SYN|Flags.ACK) && reply.getAckNum()==firstDataSeq && TransferProtocol.add(reply.getSeqNum(),1)==expectedAck)
                     channel.sendAsync(socket,new MiniTcpPacket(firstDataSeq,expectedAck,Flags.ACK,65535,new byte[0]).toBytes(),receiverAddress);
             }
+            statistics.timeout();
             // Re-send the final handshake ACK as recovery if metadata followed it too quickly.
             if(flags==TransferProtocol.META) channel.sendAsync(socket,new MiniTcpPacket(firstDataSeq,expectedAck,Flags.ACK,65535,new byte[0]).toBytes(),receiverAddress);
         }
@@ -232,9 +237,15 @@ public class MiniTcpSender {
     }
     /** Common hook for the teammate's Stop-and-Wait sender: one DATA attempt, no retries here. */
     public void sendDataOnce(long seq, byte[] payload) {
+        sendDataOnce(seq, payload, false);
+    }
+    /** Stage 6: callers indicate whether this is a DATA retransmission. */
+    public void sendDataOnce(long seq, byte[] payload, boolean retransmission) {
         if (state!=ConnectionState.ESTABLISHED || transfer==null) throw new IllegalStateException("Transfer not started");
         if(transfer.chunkLength(TransferProtocol.distance(firstDataSeq,seq))!=payload.length) throw new IllegalArgumentException("Invalid chunk length or sequence");
-        channel.sendAsync(socket,new MiniTcpPacket(seq,expectedAck,Flags.DATA,65535,payload).toBytes(),receiverAddress);
+        byte[] wire = new MiniTcpPacket(seq,expectedAck,Flags.DATA,65535,payload).toBytes();
+        statistics.dataAttempt(payload.length, retransmission);
+        channel.sendAsync(socket,wire,receiverAddress);
     }
     /** One wait with absolute timeout; returns null on timeout. No RTT/RTO algorithm here. */
     public Long receiveDataAck(int waitMs) throws IOException {
@@ -267,8 +278,10 @@ public class MiniTcpSender {
         if(transfer==null) throw new IllegalStateException("Transfer not started");
         long end=TransferProtocol.add(firstDataSeq,TransferProtocol.chunks(transfer.size));
         if(!TransferProtocol.RAW.equals(transfer.mode) && currentSeq!=end) throw new IllegalStateException("Not all DATA acknowledged");
+        statistics.startData(); // zero-byte files have no DATA attempt
         if(!channel.awaitIdle(Math.max(3000,controlWaitMs()*2L))) throw new SocketTimeoutException("Channel did not drain");
         TransferProtocol.Report report=TransferProtocol.Report.decode(exchangeControl(TransferProtocol.END,end,new byte[0]).getPayload());
+        statistics.finishData(); // timestamp immediately after END report, before FIN/TIME_WAIT
         currentSeq=end; return report;
     }
     /** Raw sends each DATA chunk exactly once. Control messages may be retried. */
@@ -287,6 +300,10 @@ public class MiniTcpSender {
             return report;
         } finally { abort(); }
     }
+    public TransferStatistics getStatistics() { return statistics; }
+    public void recordDataTimeout() { statistics.timeout(); }
+    public void recordFastRetransmit() { statistics.fastRetransmit(); }
+
     public void abort() { state=ConnectionState.CLOSED; if(socket!=null) socket.close(); channel.flushAndShutdown(); }
 
     public ConnectionState getState() {

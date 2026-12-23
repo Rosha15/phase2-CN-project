@@ -5,7 +5,9 @@ import packet.ChecksumUtil;
 import packet.Flags;
 import packet.MiniTcpPacket;
 import receiver.GbnReceiverEngine;
-import sender.GbnSender;
+import sender.RenoSender;
+import sender.RenoState;
+import sender.RttEstimator;
 
 import java.net.DatagramPacket;
 import java.net.DatagramSocket;
@@ -57,8 +59,9 @@ public final class Level4EndToEndTest {
             rxThread.start();
 
             txSocket.setSoTimeout(150);
-            GbnSender sender = new GbnSender(txSocket, rxAddr, txChannel, mss, windowSize, 120, 25);
-            GbnSender.Result res = sender.sendFile(payload, initialSeq, 0L);
+            RenoSender sender = new RenoSender(txSocket, rxAddr, txChannel, mss, windowSize, 25,
+                    new RttEstimator() { @Override public long getRtoMs() { return 120; } }, new RenoState(1.0, 16.0));
+            RenoSender.Result res = sender.sendFile(payload, initialSeq, 0L);
 
             running.set(false);
             rxThread.join(2000);
@@ -72,7 +75,7 @@ public final class Level4EndToEndTest {
             if (!Arrays.equals(payload, received)) {
                 throw new AssertionError("Payload mismatch: expected=" + payload.length + " got=" + received.length);
             }
-            System.out.println("[PASS] Level 4 E2E GBN: bytes=" + received.length
+            System.out.println("[PASS] Level 4 E2E Reno/GBN receiver: bytes=" + received.length
                     + ", packets=" + res.packetsSent
                     + ", rtx=" + res.retransmissions
                     + ", fastRtx=" + res.fastRetransmits);

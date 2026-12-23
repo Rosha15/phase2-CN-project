@@ -5,7 +5,6 @@ import java.io.*;
 import java.nio.file.*;
 import java.util.*;
 
-/** Person 2 stage 3: write reliable chunks once; assemble raw chunks in sequence order. */
 public final class FileReceiver implements AutoCloseable {
     private final TransferProtocol.Metadata meta;
     private final Path temp, destination;
@@ -38,7 +37,6 @@ public final class FileReceiver implements AutoCloseable {
         }
         return true;
     }
-    /** Raw gaps are omitted, not filled with zero bytes. */
     public TransferProtocol.Report finish() throws IOException {
         if (finished) return report;
         if (!isRaw() && nextIndex != totalChunks()) throw new IOException("Reliable transfer incomplete");

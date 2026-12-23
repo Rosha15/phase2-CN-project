@@ -4,12 +4,6 @@ import channel.ChannelSimulator;
 import receiver.MiniTcpReceiver;
 import sender.MiniTcpSender;
 
-/**
- * Run in two terminals:
- *   java demo.Stage12Demo receiver 9000
- *   java demo.Stage12Demo sender 127.0.0.1 9000
- * This demo only validates connection management (stages 1 and 2).
- */
 public final class Stage12Demo {
     private Stage12Demo() {}
 
