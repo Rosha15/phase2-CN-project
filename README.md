@@ -40,11 +40,11 @@ LICENSE
 
 ## ۲. اجرای پروژه در IntelliJ
 
-1. ZIP را Extract کنید. پوشهٔ اصلی را با File → Open باز کنید (نه فقط src).
-2. در File → Project Structure → Project، SDK نصب‌شدهٔ JDK 21 را انتخاب کنید.
+
+1. در File → Project Structure → Project، SDK نصب‌شدهٔ JDK 21 را انتخاب کنید.
    اگر نصب نیست از Download JDK استفاده کنید. در Modules، مسیر `src/main/java`
    باید Sources و `src/test/java` باید Test Sources باشد.
-3. از Run → Edit Configurations دو Application بسازید:
+2. از Run → Edit Configurations دو Application بسازید:
 
 | تنظیم | Receiver | Sender |
 | --- | --- | --- |
@@ -54,9 +54,9 @@ LICENSE
 | Working directory | ریشهٔ پروژه (محل sample.bin) | ریشهٔ پروژه |
 | Module/JDK | ماژول پروژه / JDK 21 | ماژول پروژه / JDK 21 |
 
-4. اول Receiver را Run کنید و باز نگه دارید؛ سپس Sender را Run کنید.
+3. اول Receiver را Run کنید و باز نگه دارید؛ سپس Sender را Run کنید.
    پس از پیام `Enter command:` در کنسول Sender، فرمان‌های پایین را وارد کنید.
-5. هر فایل دریافتی با نام `recv_<filename>` در پوشهٔ خروجی Receiver ذخیره می‌شود.
+4. هر فایل دریافتی با نام `recv_<filename>` در پوشهٔ خروجی Receiver ذخیره می‌شود.
    انتقال مجدد همان نام، فایل قبلی را جایگزین می‌کند. در پایان Receiver را با Stop متوقف کنید.
 
 ## ۳. اجرا از ترمینال
