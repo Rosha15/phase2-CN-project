@@ -1,0 +1,25 @@
+Mini-TCP Sender ready.
+Enter command: [CONN] SYN attempt 1/5 TIMEOUT
+[CONN] SYN attempt 2/5 TIMEOUT
+[CONN] SYN attempt 3/5 TIMEOUT
+[CONN] SYN attempt 4/5 TIMEOUT
+[CONN] SYN attempt 5/5 TIMEOUT
+Mode: gbn
+Status: CONNECTION_ERROR
+File: sample.bin (512000 bytes)
+Packets Sent: 0 (Retransmissions: 0, FastRtx: 0, Timeouts: 5)
+Completion Time: 2.57 s
+Throughput: - | Goodput: -
+Final EstRTT: - | Final RTO: -
+Integrity: -
+[ERROR] Handshake failed
+Enter command: Mode: -
+Status: INVALID_INPUT
+File: missing.bin
+Packets Sent: -
+Completion Time: -
+Throughput: - | Goodput: -
+Final EstRTT: - | Final RTO: -
+Integrity: -
+[ERROR] Missing or unreadable file
+Enter command: Bye.

@@ -1,0 +1,62 @@
+Mini-TCP Sender ready.
+Enter command: [LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: raw
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 1)
+Completion Time: 0.97 s
+Throughput: 517.67 KiB/s | Goodput: 468.13 KiB/s
+Final EstRTT: - | Final RTO: -
+Integrity: MISMATCH
+Enter command: Bye.

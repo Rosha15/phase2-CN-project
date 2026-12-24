@@ -1,0 +1,56 @@
+flow exit 0 match True
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[FLOW] Receiver advertised rwnd = 993 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+Status: OK
+Packets Sent: 7 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time: 1.35 s
+Integrity: MATCH
+sr exit 0 match True
+Status: OK
+Packets Sent: 576 (Retransmissions: 64, FastRtx: 0, Timeouts: 64)
+Completion Time: 3.33 s
+Integrity: MATCH
+dashboard exit 0 match True
+Status: OK
+Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time: 0.82 s
+Integrity: MATCH
+Dashboard snapshot saved to dashboard.png
+compare exit 0 match True
+Reno -> Completion Time: 6.20 s | Goodput: 80.62 KiB/s | Retransmissions: 149 | Integrity: MATCH
+Status: OK
+Packets Sent: 661 (Retransmissions: 149, FastRtx: 17, Timeouts: 19)
+Completion Time: 6.20 s
+Integrity: MATCH
+Tahoe -> Completion Time: 5.65 s | Goodput: 88.50 KiB/s | Retransmissions: 137 | Integrity: MATCH
+Status: OK
+Packets Sent: 649 (Retransmissions: 137, FastRtx: 17, Timeouts: 19)
+Completion Time: 5.65 s
+Integrity: MATCH
+Comparison chart saved to tahoe_vs_reno.png
+Status: OK

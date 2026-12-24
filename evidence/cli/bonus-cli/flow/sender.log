@@ -1,0 +1,47 @@
+Mini-TCP Sender ready.
+Enter command: [ACK] Cumulative next Seq #868135
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868136
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868137
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868138
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868139
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868140
+[FLOW] Receiver advertised rwnd = 0 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[ACK] Cumulative next Seq #868141
+[FLOW] Receiver advertised rwnd = 993 -> pausing data transmission
+[FLOW] Sending Zero Window Probe...
+[FLOW] Sending Zero Window Probe...
+[FLOW] Receiver advertised rwnd = 1000 -> resuming transmission
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: gbn
+Status: OK
+File: sample.bin (6007 bytes)
+Packets Sent: 7 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)
+Completion Time: 1.35 s
+Throughput: 4.35 KiB/s | Goodput: 4.35 KiB/s
+Final EstRTT: 38.55 ms | Final RTO: 112.00 ms
+Integrity: MATCH
+Enter command: Bye.

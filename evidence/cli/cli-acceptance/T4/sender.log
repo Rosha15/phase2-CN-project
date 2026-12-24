@@ -1,0 +1,686 @@
+Mini-TCP Sender ready.
+Enter command: [ACK] Seq #845183 confirmed
+[ACK] Seq #845184 confirmed
+[ACK] Seq #845185 confirmed
+[ACK] Seq #845186 confirmed
+[ACK] Seq #845187 confirmed
+[ACK] Seq #845188 confirmed
+[ACK] Seq #845189 confirmed
+[ACK] Seq #845190 confirmed
+[ACK] Seq #845191 confirmed
+[ACK] Seq #845192 confirmed
+[ACK] Seq #845193 confirmed
+[ACK] Seq #845194 confirmed
+[ACK] Seq #845195 confirmed
+[ACK] Seq #845196 confirmed
+[ACK] Seq #845197 confirmed
+[ACK] Seq #845198 confirmed
+[ACK] Seq #845199 confirmed
+[ACK] Seq #845200 confirmed
+[ACK] Seq #845201 confirmed
+[ACK] Seq #845202 confirmed
+[ACK] Seq #845203 confirmed
+[ACK] Seq #845204 confirmed
+[ACK] Seq #845205 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845205 (RTO = 59 ms)
+[RETRANSMIT] Seq #845205
+[ACK] Seq #845206 confirmed
+[ACK] Seq #845207 confirmed
+[ACK] Seq #845208 confirmed
+[ACK] Seq #845209 confirmed
+[ACK] Seq #845210 confirmed
+[ACK] Seq #845211 confirmed
+[ACK] Seq #845212 confirmed
+[ACK] Seq #845213 confirmed
+[ACK] Seq #845214 confirmed
+[ACK] Seq #845215 confirmed
+[ACK] Seq #845216 confirmed
+[ACK] Seq #845217 confirmed
+[ACK] Seq #845218 confirmed
+[ACK] Seq #845219 confirmed
+[ACK] Seq #845220 confirmed
+[ACK] Seq #845221 confirmed
+[ACK] Seq #845222 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845222 (RTO = 50 ms)
+[RETRANSMIT] Seq #845222
+[ACK] Seq #845223 confirmed
+[ACK] Seq #845224 confirmed
+[ACK] Seq #845225 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845225 (RTO = 50 ms)
+[RETRANSMIT] Seq #845225
+[ACK] Seq #845226 confirmed
+[ACK] Seq #845227 confirmed
+[ACK] Seq #845228 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845228 (RTO = 50 ms)
+[RETRANSMIT] Seq #845228
+[ACK] Seq #845229 confirmed
+[ACK] Seq #845230 confirmed
+[ACK] Seq #845231 confirmed
+[ACK] Seq #845232 confirmed
+[ACK] Seq #845233 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845233 (RTO = 50 ms)
+[RETRANSMIT] Seq #845233
+[ACK] Seq #845234 confirmed
+[ACK] Seq #845235 confirmed
+[ACK] Seq #845236 confirmed
+[ACK] Seq #845237 confirmed
+[ACK] Seq #845238 confirmed
+[ACK] Seq #845239 confirmed
+[ACK] Seq #845240 confirmed
+[ACK] Seq #845241 confirmed
+[ACK] Seq #845242 confirmed
+[ACK] Seq #845243 confirmed
+[ACK] Seq #845244 confirmed
+[ACK] Seq #845245 confirmed
+[ACK] Seq #845246 confirmed
+[ACK] Seq #845247 confirmed
+[ACK] Seq #845248 confirmed
+[ACK] Seq #845249 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845249 (RTO = 50 ms)
+[RETRANSMIT] Seq #845249
+[ACK] Seq #845250 confirmed
+[ACK] Seq #845251 confirmed
+[ACK] Seq #845252 confirmed
+[ACK] Seq #845253 confirmed
+[ACK] Seq #845254 confirmed
+[ACK] Seq #845255 confirmed
+[ACK] Seq #845256 confirmed
+[ACK] Seq #845257 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845257 (RTO = 50 ms)
+[RETRANSMIT] Seq #845257
+[ACK] Seq #845258 confirmed
+[ACK] Seq #845259 confirmed
+[ACK] Seq #845260 confirmed
+[ACK] Seq #845261 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845261 (RTO = 50 ms)
+[RETRANSMIT] Seq #845261
+[ACK] Seq #845262 confirmed
+[ACK] Seq #845263 confirmed
+[ACK] Seq #845264 confirmed
+[ACK] Seq #845265 confirmed
+[ACK] Seq #845266 confirmed
+[ACK] Seq #845267 confirmed
+[ACK] Seq #845268 confirmed
+[ACK] Seq #845269 confirmed
+[ACK] Seq #845270 confirmed
+[ACK] Seq #845271 confirmed
+[ACK] Seq #845272 confirmed
+[ACK] Seq #845273 confirmed
+[ACK] Seq #845274 confirmed
+[ACK] Seq #845275 confirmed
+[ACK] Seq #845276 confirmed
+[ACK] Seq #845277 confirmed
+[ACK] Seq #845278 confirmed
+[ACK] Seq #845279 confirmed
+[ACK] Seq #845280 confirmed
+[ACK] Seq #845281 confirmed
+[ACK] Seq #845282 confirmed
+[ACK] Seq #845283 confirmed
+[ACK] Seq #845284 confirmed
+[ACK] Seq #845285 confirmed
+[ACK] Seq #845286 confirmed
+[ACK] Seq #845287 confirmed
+[ACK] Seq #845288 confirmed
+[ACK] Seq #845289 confirmed
+[ACK] Seq #845290 confirmed
+[ACK] Seq #845291 confirmed
+[ACK] Seq #845292 confirmed
+[ACK] Seq #845293 confirmed
+[ACK] Seq #845294 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845294 (RTO = 50 ms)
+[RETRANSMIT] Seq #845294
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845294 (RTO = 100 ms)
+[RETRANSMIT] Seq #845294
+[ACK] Seq #845295 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845295 (RTO = 50 ms)
+[RETRANSMIT] Seq #845295
+[ACK] Seq #845296 confirmed
+[ACK] Seq #845297 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845297 (RTO = 50 ms)
+[RETRANSMIT] Seq #845297
+[ACK] Seq #845298 confirmed
+[ACK] Seq #845299 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845299 (RTO = 50 ms)
+[RETRANSMIT] Seq #845299
+[ACK] Seq #845300 confirmed
+[ACK] Seq #845301 confirmed
+[ACK] Seq #845302 confirmed
+[ACK] Seq #845303 confirmed
+[ACK] Seq #845304 confirmed
+[ACK] Seq #845305 confirmed
+[ACK] Seq #845306 confirmed
+[ACK] Seq #845307 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845307 (RTO = 50 ms)
+[RETRANSMIT] Seq #845307
+[ACK] Seq #845308 confirmed
+[ACK] Seq #845309 confirmed
+[ACK] Seq #845310 confirmed
+[ACK] Seq #845311 confirmed
+[ACK] Seq #845312 confirmed
+[ACK] Seq #845313 confirmed
+[ACK] Seq #845314 confirmed
+[ACK] Seq #845315 confirmed
+[ACK] Seq #845316 confirmed
+[ACK] Seq #845317 confirmed
+[ACK] Seq #845318 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845318 (RTO = 50 ms)
+[RETRANSMIT] Seq #845318
+[ACK] Seq #845319 confirmed
+[ACK] Seq #845320 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845320 (RTO = 50 ms)
+[RETRANSMIT] Seq #845320
+[ACK] Seq #845321 confirmed
+[ACK] Seq #845322 confirmed
+[ACK] Seq #845323 confirmed
+[ACK] Seq #845324 confirmed
+[ACK] Seq #845325 confirmed
+[ACK] Seq #845326 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845326 (RTO = 50 ms)
+[RETRANSMIT] Seq #845326
+[ACK] Seq #845327 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845327 (RTO = 50 ms)
+[RETRANSMIT] Seq #845327
+[ACK] Seq #845328 confirmed
+[ACK] Seq #845329 confirmed
+[ACK] Seq #845330 confirmed
+[ACK] Seq #845331 confirmed
+[ACK] Seq #845332 confirmed
+[ACK] Seq #845333 confirmed
+[ACK] Seq #845334 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845334 (RTO = 50 ms)
+[RETRANSMIT] Seq #845334
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845334 (RTO = 100 ms)
+[RETRANSMIT] Seq #845334
+[ACK] Seq #845335 confirmed
+[ACK] Seq #845336 confirmed
+[ACK] Seq #845337 confirmed
+[ACK] Seq #845338 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845338 (RTO = 50 ms)
+[RETRANSMIT] Seq #845338
+[ACK] Seq #845339 confirmed
+[ACK] Seq #845340 confirmed
+[ACK] Seq #845341 confirmed
+[ACK] Seq #845342 confirmed
+[ACK] Seq #845343 confirmed
+[ACK] Seq #845344 confirmed
+[ACK] Seq #845345 confirmed
+[ACK] Seq #845346 confirmed
+[ACK] Seq #845347 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845347 (RTO = 50 ms)
+[RETRANSMIT] Seq #845347
+[ACK] Seq #845348 confirmed
+[ACK] Seq #845349 confirmed
+[ACK] Seq #845350 confirmed
+[ACK] Seq #845351 confirmed
+[ACK] Seq #845352 confirmed
+[ACK] Seq #845353 confirmed
+[ACK] Seq #845354 confirmed
+[ACK] Seq #845355 confirmed
+[ACK] Seq #845356 confirmed
+[ACK] Seq #845357 confirmed
+[ACK] Seq #845358 confirmed
+[ACK] Seq #845359 confirmed
+[ACK] Seq #845360 confirmed
+[ACK] Seq #845361 confirmed
+[ACK] Seq #845362 confirmed
+[ACK] Seq #845363 confirmed
+[ACK] Seq #845364 confirmed
+[ACK] Seq #845365 confirmed
+[ACK] Seq #845366 confirmed
+[ACK] Seq #845367 confirmed
+[ACK] Seq #845368 confirmed
+[ACK] Seq #845369 confirmed
+[ACK] Seq #845370 confirmed
+[ACK] Seq #845371 confirmed
+[ACK] Seq #845372 confirmed
+[ACK] Seq #845373 confirmed
+[ACK] Seq #845374 confirmed
+[ACK] Seq #845375 confirmed
+[ACK] Seq #845376 confirmed
+[ACK] Seq #845377 confirmed
+[ACK] Seq #845378 confirmed
+[ACK] Seq #845379 confirmed
+[ACK] Seq #845380 confirmed
+[ACK] Seq #845381 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845381 (RTO = 50 ms)
+[RETRANSMIT] Seq #845381
+[ACK] Seq #845382 confirmed
+[ACK] Seq #845383 confirmed
+[ACK] Seq #845384 confirmed
+[ACK] Seq #845385 confirmed
+[ACK] Seq #845386 confirmed
+[ACK] Seq #845387 confirmed
+[ACK] Seq #845388 confirmed
+[ACK] Seq #845389 confirmed
+[ACK] Seq #845390 confirmed
+[ACK] Seq #845391 confirmed
+[ACK] Seq #845392 confirmed
+[ACK] Seq #845393 confirmed
+[ACK] Seq #845394 confirmed
+[ACK] Seq #845395 confirmed
+[ACK] Seq #845396 confirmed
+[ACK] Seq #845397 confirmed
+[ACK] Seq #845398 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845398 (RTO = 50 ms)
+[RETRANSMIT] Seq #845398
+[ACK] Seq #845399 confirmed
+[ACK] Seq #845400 confirmed
+[ACK] Seq #845401 confirmed
+[ACK] Seq #845402 confirmed
+[ACK] Seq #845403 confirmed
+[ACK] Seq #845404 confirmed
+[ACK] Seq #845405 confirmed
+[ACK] Seq #845406 confirmed
+[ACK] Seq #845407 confirmed
+[ACK] Seq #845408 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845408 (RTO = 50 ms)
+[RETRANSMIT] Seq #845408
+[ACK] Seq #845409 confirmed
+[ACK] Seq #845410 confirmed
+[ACK] Seq #845411 confirmed
+[ACK] Seq #845412 confirmed
+[ACK] Seq #845413 confirmed
+[ACK] Seq #845414 confirmed
+[ACK] Seq #845415 confirmed
+[ACK] Seq #845416 confirmed
+[ACK] Seq #845417 confirmed
+[ACK] Seq #845418 confirmed
+[ACK] Seq #845419 confirmed
+[ACK] Seq #845420 confirmed
+[ACK] Seq #845421 confirmed
+[ACK] Seq #845422 confirmed
+[ACK] Seq #845423 confirmed
+[ACK] Seq #845424 confirmed
+[ACK] Seq #845425 confirmed
+[ACK] Seq #845426 confirmed
+[ACK] Seq #845427 confirmed
+[ACK] Seq #845428 confirmed
+[ACK] Seq #845429 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845429 (RTO = 50 ms)
+[RETRANSMIT] Seq #845429
+[ACK] Seq #845430 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845430 (RTO = 50 ms)
+[RETRANSMIT] Seq #845430
+[ACK] Seq #845431 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845431 (RTO = 50 ms)
+[RETRANSMIT] Seq #845431
+[ACK] Seq #845432 confirmed
+[ACK] Seq #845433 confirmed
+[ACK] Seq #845434 confirmed
+[ACK] Seq #845435 confirmed
+[ACK] Seq #845436 confirmed
+[ACK] Seq #845437 confirmed
+[ACK] Seq #845438 confirmed
+[ACK] Seq #845439 confirmed
+[ACK] Seq #845440 confirmed
+[ACK] Seq #845441 confirmed
+[ACK] Seq #845442 confirmed
+[ACK] Seq #845443 confirmed
+[ACK] Seq #845444 confirmed
+[ACK] Seq #845445 confirmed
+[ACK] Seq #845446 confirmed
+[ACK] Seq #845447 confirmed
+[ACK] Seq #845448 confirmed
+[ACK] Seq #845449 confirmed
+[ACK] Seq #845450 confirmed
+[ACK] Seq #845451 confirmed
+[ACK] Seq #845452 confirmed
+[ACK] Seq #845453 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845453 (RTO = 50 ms)
+[RETRANSMIT] Seq #845453
+[ACK] Seq #845454 confirmed
+[ACK] Seq #845455 confirmed
+[ACK] Seq #845456 confirmed
+[ACK] Seq #845457 confirmed
+[ACK] Seq #845458 confirmed
+[ACK] Seq #845459 confirmed
+[ACK] Seq #845460 confirmed
+[ACK] Seq #845461 confirmed
+[ACK] Seq #845462 confirmed
+[ACK] Seq #845463 confirmed
+[ACK] Seq #845464 confirmed
+[ACK] Seq #845465 confirmed
+[ACK] Seq #845466 confirmed
+[ACK] Seq #845467 confirmed
+[ACK] Seq #845468 confirmed
+[ACK] Seq #845469 confirmed
+[ACK] Seq #845470 confirmed
+[ACK] Seq #845471 confirmed
+[ACK] Seq #845472 confirmed
+[ACK] Seq #845473 confirmed
+[ACK] Seq #845474 confirmed
+[ACK] Seq #845475 confirmed
+[ACK] Seq #845476 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845476 (RTO = 50 ms)
+[RETRANSMIT] Seq #845476
+[ACK] Seq #845477 confirmed
+[ACK] Seq #845478 confirmed
+[ACK] Seq #845479 confirmed
+[ACK] Seq #845480 confirmed
+[ACK] Seq #845481 confirmed
+[ACK] Seq #845482 confirmed
+[ACK] Seq #845483 confirmed
+[ACK] Seq #845484 confirmed
+[ACK] Seq #845485 confirmed
+[ACK] Seq #845486 confirmed
+[ACK] Seq #845487 confirmed
+[ACK] Seq #845488 confirmed
+[ACK] Seq #845489 confirmed
+[ACK] Seq #845490 confirmed
+[ACK] Seq #845491 confirmed
+[ACK] Seq #845492 confirmed
+[ACK] Seq #845493 confirmed
+[ACK] Seq #845494 confirmed
+[ACK] Seq #845495 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845495 (RTO = 50 ms)
+[RETRANSMIT] Seq #845495
+[ACK] Seq #845496 confirmed
+[ACK] Seq #845497 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845497 (RTO = 50 ms)
+[RETRANSMIT] Seq #845497
+[ACK] Seq #845498 confirmed
+[ACK] Seq #845499 confirmed
+[ACK] Seq #845500 confirmed
+[ACK] Seq #845501 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845501 (RTO = 50 ms)
+[RETRANSMIT] Seq #845501
+[ACK] Seq #845502 confirmed
+[ACK] Seq #845503 confirmed
+[ACK] Seq #845504 confirmed
+[ACK] Seq #845505 confirmed
+[ACK] Seq #845506 confirmed
+[ACK] Seq #845507 confirmed
+[ACK] Seq #845508 confirmed
+[ACK] Seq #845509 confirmed
+[ACK] Seq #845510 confirmed
+[ACK] Seq #845511 confirmed
+[ACK] Seq #845512 confirmed
+[ACK] Seq #845513 confirmed
+[ACK] Seq #845514 confirmed
+[ACK] Seq #845515 confirmed
+[ACK] Seq #845516 confirmed
+[ACK] Seq #845517 confirmed
+[ACK] Seq #845518 confirmed
+[ACK] Seq #845519 confirmed
+[ACK] Seq #845520 confirmed
+[ACK] Seq #845521 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845521 (RTO = 50 ms)
+[RETRANSMIT] Seq #845521
+[ACK] Seq #845522 confirmed
+[ACK] Seq #845523 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845523 (RTO = 50 ms)
+[RETRANSMIT] Seq #845523
+[ACK] Seq #845524 confirmed
+[ACK] Seq #845525 confirmed
+[ACK] Seq #845526 confirmed
+[ACK] Seq #845527 confirmed
+[ACK] Seq #845528 confirmed
+[ACK] Seq #845529 confirmed
+[ACK] Seq #845530 confirmed
+[ACK] Seq #845531 confirmed
+[ACK] Seq #845532 confirmed
+[ACK] Seq #845533 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845533 (RTO = 50 ms)
+[RETRANSMIT] Seq #845533
+[ACK] Seq #845534 confirmed
+[ACK] Seq #845535 confirmed
+[ACK] Seq #845536 confirmed
+[ACK] Seq #845537 confirmed
+[ACK] Seq #845538 confirmed
+[ACK] Seq #845539 confirmed
+[ACK] Seq #845540 confirmed
+[ACK] Seq #845541 confirmed
+[ACK] Seq #845542 confirmed
+[ACK] Seq #845543 confirmed
+[ACK] Seq #845544 confirmed
+[ACK] Seq #845545 confirmed
+[ACK] Seq #845546 confirmed
+[ACK] Seq #845547 confirmed
+[ACK] Seq #845548 confirmed
+[ACK] Seq #845549 confirmed
+[ACK] Seq #845550 confirmed
+[ACK] Seq #845551 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845551 (RTO = 50 ms)
+[RETRANSMIT] Seq #845551
+[ACK] Seq #845552 confirmed
+[ACK] Seq #845553 confirmed
+[ACK] Seq #845554 confirmed
+[ACK] Seq #845555 confirmed
+[ACK] Seq #845556 confirmed
+[ACK] Seq #845557 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845557 (RTO = 50 ms)
+[RETRANSMIT] Seq #845557
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845557 (RTO = 100 ms)
+[RETRANSMIT] Seq #845557
+[ACK] Seq #845558 confirmed
+[ACK] Seq #845559 confirmed
+[ACK] Seq #845560 confirmed
+[ACK] Seq #845561 confirmed
+[ACK] Seq #845562 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845562 (RTO = 50 ms)
+[RETRANSMIT] Seq #845562
+[ACK] Seq #845563 confirmed
+[ACK] Seq #845564 confirmed
+[ACK] Seq #845565 confirmed
+[ACK] Seq #845566 confirmed
+[ACK] Seq #845567 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845567 (RTO = 50 ms)
+[RETRANSMIT] Seq #845567
+[ACK] Seq #845568 confirmed
+[ACK] Seq #845569 confirmed
+[ACK] Seq #845570 confirmed
+[ACK] Seq #845571 confirmed
+[ACK] Seq #845572 confirmed
+[ACK] Seq #845573 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845573 (RTO = 50 ms)
+[RETRANSMIT] Seq #845573
+[ACK] Seq #845574 confirmed
+[ACK] Seq #845575 confirmed
+[ACK] Seq #845576 confirmed
+[ACK] Seq #845577 confirmed
+[ACK] Seq #845578 confirmed
+[ACK] Seq #845579 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845579 (RTO = 50 ms)
+[RETRANSMIT] Seq #845579
+[ACK] Seq #845580 confirmed
+[ACK] Seq #845581 confirmed
+[ACK] Seq #845582 confirmed
+[ACK] Seq #845583 confirmed
+[ACK] Seq #845584 confirmed
+[ACK] Seq #845585 confirmed
+[ACK] Seq #845586 confirmed
+[ACK] Seq #845587 confirmed
+[ACK] Seq #845588 confirmed
+[ACK] Seq #845589 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845589 (RTO = 50 ms)
+[RETRANSMIT] Seq #845589
+[ACK] Seq #845590 confirmed
+[ACK] Seq #845591 confirmed
+[ACK] Seq #845592 confirmed
+[ACK] Seq #845593 confirmed
+[ACK] Seq #845594 confirmed
+[ACK] Seq #845595 confirmed
+[ACK] Seq #845596 confirmed
+[ACK] Seq #845597 confirmed
+[ACK] Seq #845598 confirmed
+[ACK] Seq #845599 confirmed
+[ACK] Seq #845600 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845600 (RTO = 50 ms)
+[RETRANSMIT] Seq #845600
+[ACK] Seq #845601 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845601 (RTO = 50 ms)
+[RETRANSMIT] Seq #845601
+[ACK] Seq #845602 confirmed
+[ACK] Seq #845603 confirmed
+[ACK] Seq #845604 confirmed
+[ACK] Seq #845605 confirmed
+[ACK] Seq #845606 confirmed
+[ACK] Seq #845607 confirmed
+[ACK] Seq #845608 confirmed
+[ACK] Seq #845609 confirmed
+[ACK] Seq #845610 confirmed
+[ACK] Seq #845611 confirmed
+[ACK] Seq #845612 confirmed
+[ACK] Seq #845613 confirmed
+[ACK] Seq #845614 confirmed
+[ACK] Seq #845615 confirmed
+[ACK] Seq #845616 confirmed
+[ACK] Seq #845617 confirmed
+[ACK] Seq #845618 confirmed
+[ACK] Seq #845619 confirmed
+[TIMEOUT] Seq #845619 (RTO = 50 ms)
+[RETRANSMIT] Seq #845619
+[ACK] Seq #845620 confirmed
+[ACK] Seq #845621 confirmed
+[ACK] Seq #845622 confirmed
+[ACK] Seq #845623 confirmed
+[ACK] Seq #845624 confirmed
+[ACK] Seq #845625 confirmed
+[ACK] Seq #845626 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845626 (RTO = 50 ms)
+[RETRANSMIT] Seq #845626
+[ACK] Seq #845627 confirmed
+[ACK] Seq #845628 confirmed
+[ACK] Seq #845629 confirmed
+[ACK] Seq #845630 confirmed
+[ACK] Seq #845631 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845631 (RTO = 50 ms)
+[RETRANSMIT] Seq #845631
+[ACK] Seq #845632 confirmed
+[ACK] Seq #845633 confirmed
+[ACK] Seq #845634 confirmed
+[ACK] Seq #845635 confirmed
+[ACK] Seq #845636 confirmed
+[ACK] Seq #845637 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845637 (RTO = 50 ms)
+[RETRANSMIT] Seq #845637
+[ACK] Seq #845638 confirmed
+[ACK] Seq #845639 confirmed
+[ACK] Seq #845640 confirmed
+[ACK] Seq #845641 confirmed
+[ACK] Seq #845642 confirmed
+[ACK] Seq #845643 confirmed
+[ACK] Seq #845644 confirmed
+[ACK] Seq #845645 confirmed
+[ACK] Seq #845646 confirmed
+[ACK] Seq #845647 confirmed
+[ACK] Seq #845648 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845648 (RTO = 50 ms)
+[RETRANSMIT] Seq #845648
+[ACK] Seq #845649 confirmed
+[ACK] Seq #845650 confirmed
+[ACK] Seq #845651 confirmed
+[ACK] Seq #845652 confirmed
+[ACK] Seq #845653 confirmed
+[ACK] Seq #845654 confirmed
+[ACK] Seq #845655 confirmed
+[ACK] Seq #845656 confirmed
+[ACK] Seq #845657 confirmed
+[ACK] Seq #845658 confirmed
+[ACK] Seq #845659 confirmed
+[ACK] Seq #845660 confirmed
+[ACK] Seq #845661 confirmed
+[ACK] Seq #845662 confirmed
+[ACK] Seq #845663 confirmed
+[ACK] Seq #845664 confirmed
+[ACK] Seq #845665 confirmed
+[ACK] Seq #845666 confirmed
+[ACK] Seq #845667 confirmed
+[ACK] Seq #845668 confirmed
+[ACK] Seq #845669 confirmed
+[ACK] Seq #845670 confirmed
+[ACK] Seq #845671 confirmed
+[ACK] Seq #845672 confirmed
+[ACK] Seq #845673 confirmed
+[ACK] Seq #845674 confirmed
+[ACK] Seq #845675 confirmed
+[ACK] Seq #845676 confirmed
+[ACK] Seq #845677 confirmed
+[ACK] Seq #845678 confirmed
+[ACK] Seq #845679 confirmed
+[ACK] Seq #845680 confirmed
+[ACK] Seq #845681 confirmed
+[ACK] Seq #845682 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845682 (RTO = 50 ms)
+[RETRANSMIT] Seq #845682
+[ACK] Seq #845683 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845683 (RTO = 50 ms)
+[RETRANSMIT] Seq #845683
+[ACK] Seq #845684 confirmed
+[ACK] Seq #845685 confirmed
+[ACK] Seq #845686 confirmed
+[ACK] Seq #845687 confirmed
+[ACK] Seq #845688 confirmed
+[ACK] Seq #845689 confirmed
+[CORRUPT] DATA bit flipped after checksum
+[TIMEOUT] Seq #845689 (RTO = 50 ms)
+[RETRANSMIT] Seq #845689
+[ACK] Seq #845690 confirmed
+[ACK] Seq #845691 confirmed
+[ACK] Seq #845692 confirmed
+[ACK] Seq #845693 confirmed
+[ACK] Seq #845694 confirmed
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: stop_and_wait
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 566 (Retransmissions: 54, FastRtx: 0, Timeouts: 54)
+Completion Time: 15.41 s
+Throughput: 35.87 KiB/s | Goodput: 32.45 KiB/s
+Final EstRTT: 22.49 ms | Final RTO: 50.00 ms
+Integrity: MATCH
+Enter command: Bye.

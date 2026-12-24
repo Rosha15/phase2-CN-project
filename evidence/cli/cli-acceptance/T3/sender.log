@@ -1,0 +1,702 @@
+Mini-TCP Sender ready.
+Enter command: [ACK] Seq #890410 confirmed
+[ACK] Seq #890411 confirmed
+[ACK] Seq #890412 confirmed
+[ACK] Seq #890413 confirmed
+[ACK] Seq #890414 confirmed
+[ACK] Seq #890415 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890415 (RTO = 154 ms)
+[RETRANSMIT] Seq #890415
+[ACK] Seq #890416 confirmed
+[ACK] Seq #890417 confirmed
+[ACK] Seq #890418 confirmed
+[ACK] Seq #890419 confirmed
+[ACK] Seq #890420 confirmed
+[ACK] Seq #890421 confirmed
+[ACK] Seq #890422 confirmed
+[ACK] Seq #890423 confirmed
+[ACK] Seq #890424 confirmed
+[ACK] Seq #890425 confirmed
+[ACK] Seq #890426 confirmed
+[ACK] Seq #890427 confirmed
+[ACK] Seq #890428 confirmed
+[ACK] Seq #890429 confirmed
+[ACK] Seq #890430 confirmed
+[ACK] Seq #890431 confirmed
+[ACK] Seq #890432 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890432 (RTO = 52 ms)
+[RETRANSMIT] Seq #890432
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890432 (RTO = 104 ms)
+[RETRANSMIT] Seq #890432
+[ACK] Seq #890433 confirmed
+[ACK] Seq #890434 confirmed
+[ACK] Seq #890435 confirmed
+[ACK] Seq #890436 confirmed
+[ACK] Seq #890437 confirmed
+[ACK] Seq #890438 confirmed
+[ACK] Seq #890439 confirmed
+[ACK] Seq #890440 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890440 (RTO = 50 ms)
+[RETRANSMIT] Seq #890440
+[ACK] Seq #890441 confirmed
+[ACK] Seq #890442 confirmed
+[ACK] Seq #890443 confirmed
+[ACK] Seq #890444 confirmed
+[ACK] Seq #890445 confirmed
+[ACK] Seq #890446 confirmed
+[ACK] Seq #890447 confirmed
+[ACK] Seq #890448 confirmed
+[ACK] Seq #890449 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890449 (RTO = 50 ms)
+[RETRANSMIT] Seq #890449
+[ACK] Seq #890450 confirmed
+[ACK] Seq #890451 confirmed
+[ACK] Seq #890452 confirmed
+[ACK] Seq #890453 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890453 (RTO = 50 ms)
+[RETRANSMIT] Seq #890453
+[ACK] Seq #890454 confirmed
+[ACK] Seq #890455 confirmed
+[ACK] Seq #890456 confirmed
+[ACK] Seq #890457 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890457 (RTO = 64 ms)
+[RETRANSMIT] Seq #890457
+[ACK] Seq #890458 confirmed
+[ACK] Seq #890459 confirmed
+[ACK] Seq #890460 confirmed
+[ACK] Seq #890461 confirmed
+[ACK] Seq #890462 confirmed
+[ACK] Seq #890463 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890463 (RTO = 50 ms)
+[RETRANSMIT] Seq #890463
+[ACK] Seq #890464 confirmed
+[ACK] Seq #890465 confirmed
+[ACK] Seq #890466 confirmed
+[ACK] Seq #890467 confirmed
+[ACK] Seq #890468 confirmed
+[ACK] Seq #890469 confirmed
+[ACK] Seq #890470 confirmed
+[ACK] Seq #890471 confirmed
+[ACK] Seq #890472 confirmed
+[ACK] Seq #890473 confirmed
+[ACK] Seq #890474 confirmed
+[ACK] Seq #890475 confirmed
+[ACK] Seq #890476 confirmed
+[ACK] Seq #890477 confirmed
+[ACK] Seq #890478 confirmed
+[ACK] Seq #890479 confirmed
+[ACK] Seq #890480 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890480 (RTO = 50 ms)
+[RETRANSMIT] Seq #890480
+[ACK] Seq #890481 confirmed
+[ACK] Seq #890482 confirmed
+[ACK] Seq #890483 confirmed
+[ACK] Seq #890484 confirmed
+[ACK] Seq #890485 confirmed
+[ACK] Seq #890486 confirmed
+[ACK] Seq #890487 confirmed
+[ACK] Seq #890488 confirmed
+[ACK] Seq #890489 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890489 (RTO = 50 ms)
+[RETRANSMIT] Seq #890489
+[ACK] Seq #890490 confirmed
+[ACK] Seq #890491 confirmed
+[ACK] Seq #890492 confirmed
+[ACK] Seq #890493 confirmed
+[ACK] Seq #890494 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890494 (RTO = 50 ms)
+[RETRANSMIT] Seq #890494
+[ACK] Seq #890495 confirmed
+[ACK] Seq #890496 confirmed
+[ACK] Seq #890497 confirmed
+[ACK] Seq #890498 confirmed
+[ACK] Seq #890499 confirmed
+[ACK] Seq #890500 confirmed
+[ACK] Seq #890501 confirmed
+[ACK] Seq #890502 confirmed
+[ACK] Seq #890503 confirmed
+[ACK] Seq #890504 confirmed
+[ACK] Seq #890505 confirmed
+[ACK] Seq #890506 confirmed
+[ACK] Seq #890507 confirmed
+[ACK] Seq #890508 confirmed
+[ACK] Seq #890509 confirmed
+[ACK] Seq #890510 confirmed
+[ACK] Seq #890511 confirmed
+[ACK] Seq #890512 confirmed
+[ACK] Seq #890513 confirmed
+[ACK] Seq #890514 confirmed
+[ACK] Seq #890515 confirmed
+[ACK] Seq #890516 confirmed
+[ACK] Seq #890517 confirmed
+[ACK] Seq #890518 confirmed
+[ACK] Seq #890519 confirmed
+[ACK] Seq #890520 confirmed
+[ACK] Seq #890521 confirmed
+[ACK] Seq #890522 confirmed
+[ACK] Seq #890523 confirmed
+[ACK] Seq #890524 confirmed
+[ACK] Seq #890525 confirmed
+[ACK] Seq #890526 confirmed
+[ACK] Seq #890527 confirmed
+[ACK] Seq #890528 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890528 (RTO = 50 ms)
+[RETRANSMIT] Seq #890528
+[ACK] Seq #890529 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890529 (RTO = 50 ms)
+[RETRANSMIT] Seq #890529
+[ACK] Seq #890530 confirmed
+[ACK] Seq #890531 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890531 (RTO = 50 ms)
+[RETRANSMIT] Seq #890531
+[ACK] Seq #890532 confirmed
+[ACK] Seq #890533 confirmed
+[ACK] Seq #890534 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890534 (RTO = 50 ms)
+[RETRANSMIT] Seq #890534
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890534 (RTO = 100 ms)
+[RETRANSMIT] Seq #890534
+[ACK] Seq #890535 confirmed
+[ACK] Seq #890536 confirmed
+[ACK] Seq #890537 confirmed
+[ACK] Seq #890538 confirmed
+[ACK] Seq #890539 confirmed
+[ACK] Seq #890540 confirmed
+[ACK] Seq #890541 confirmed
+[ACK] Seq #890542 confirmed
+[ACK] Seq #890543 confirmed
+[ACK] Seq #890544 confirmed
+[ACK] Seq #890545 confirmed
+[ACK] Seq #890546 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890546 (RTO = 50 ms)
+[RETRANSMIT] Seq #890546
+[ACK] Seq #890547 confirmed
+[ACK] Seq #890548 confirmed
+[ACK] Seq #890549 confirmed
+[ACK] Seq #890550 confirmed
+[ACK] Seq #890551 confirmed
+[ACK] Seq #890552 confirmed
+[ACK] Seq #890553 confirmed
+[ACK] Seq #890554 confirmed
+[ACK] Seq #890555 confirmed
+[ACK] Seq #890556 confirmed
+[ACK] Seq #890557 confirmed
+[ACK] Seq #890558 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890558 (RTO = 50 ms)
+[RETRANSMIT] Seq #890558
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890558 (RTO = 100 ms)
+[RETRANSMIT] Seq #890558
+[ACK] Seq #890559 confirmed
+[ACK] Seq #890560 confirmed
+[ACK] Seq #890561 confirmed
+[ACK] Seq #890562 confirmed
+[ACK] Seq #890563 confirmed
+[ACK] Seq #890564 confirmed
+[ACK] Seq #890565 confirmed
+[ACK] Seq #890566 confirmed
+[ACK] Seq #890567 confirmed
+[ACK] Seq #890568 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890568 (RTO = 50 ms)
+[RETRANSMIT] Seq #890568
+[ACK] Seq #890569 confirmed
+[ACK] Seq #890570 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890570 (RTO = 50 ms)
+[RETRANSMIT] Seq #890570
+[ACK] Seq #890571 confirmed
+[ACK] Seq #890572 confirmed
+[ACK] Seq #890573 confirmed
+[ACK] Seq #890574 confirmed
+[ACK] Seq #890575 confirmed
+[ACK] Seq #890576 confirmed
+[ACK] Seq #890577 confirmed
+[ACK] Seq #890578 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890578 (RTO = 50 ms)
+[RETRANSMIT] Seq #890578
+[ACK] Seq #890579 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890579 (RTO = 50 ms)
+[RETRANSMIT] Seq #890579
+[ACK] Seq #890580 confirmed
+[ACK] Seq #890581 confirmed
+[ACK] Seq #890582 confirmed
+[ACK] Seq #890583 confirmed
+[ACK] Seq #890584 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890584 (RTO = 50 ms)
+[RETRANSMIT] Seq #890584
+[ACK] Seq #890585 confirmed
+[ACK] Seq #890586 confirmed
+[ACK] Seq #890587 confirmed
+[ACK] Seq #890588 confirmed
+[ACK] Seq #890589 confirmed
+[ACK] Seq #890590 confirmed
+[ACK] Seq #890591 confirmed
+[ACK] Seq #890592 confirmed
+[ACK] Seq #890593 confirmed
+[ACK] Seq #890594 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890594 (RTO = 50 ms)
+[RETRANSMIT] Seq #890594
+[ACK] Seq #890595 confirmed
+[ACK] Seq #890596 confirmed
+[ACK] Seq #890597 confirmed
+[ACK] Seq #890598 confirmed
+[ACK] Seq #890599 confirmed
+[ACK] Seq #890600 confirmed
+[ACK] Seq #890601 confirmed
+[ACK] Seq #890602 confirmed
+[ACK] Seq #890603 confirmed
+[ACK] Seq #890604 confirmed
+[ACK] Seq #890605 confirmed
+[ACK] Seq #890606 confirmed
+[ACK] Seq #890607 confirmed
+[ACK] Seq #890608 confirmed
+[ACK] Seq #890609 confirmed
+[ACK] Seq #890610 confirmed
+[ACK] Seq #890611 confirmed
+[ACK] Seq #890612 confirmed
+[ACK] Seq #890613 confirmed
+[ACK] Seq #890614 confirmed
+[ACK] Seq #890615 confirmed
+[ACK] Seq #890616 confirmed
+[ACK] Seq #890617 confirmed
+[ACK] Seq #890618 confirmed
+[ACK] Seq #890619 confirmed
+[ACK] Seq #890620 confirmed
+[ACK] Seq #890621 confirmed
+[ACK] Seq #890622 confirmed
+[ACK] Seq #890623 confirmed
+[ACK] Seq #890624 confirmed
+[ACK] Seq #890625 confirmed
+[ACK] Seq #890626 confirmed
+[ACK] Seq #890627 confirmed
+[ACK] Seq #890628 confirmed
+[ACK] Seq #890629 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890629 (RTO = 50 ms)
+[RETRANSMIT] Seq #890629
+[ACK] Seq #890630 confirmed
+[ACK] Seq #890631 confirmed
+[ACK] Seq #890632 confirmed
+[ACK] Seq #890633 confirmed
+[ACK] Seq #890634 confirmed
+[ACK] Seq #890635 confirmed
+[ACK] Seq #890636 confirmed
+[ACK] Seq #890637 confirmed
+[ACK] Seq #890638 confirmed
+[ACK] Seq #890639 confirmed
+[ACK] Seq #890640 confirmed
+[ACK] Seq #890641 confirmed
+[ACK] Seq #890642 confirmed
+[ACK] Seq #890643 confirmed
+[ACK] Seq #890644 confirmed
+[ACK] Seq #890645 confirmed
+[ACK] Seq #890646 confirmed
+[ACK] Seq #890647 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890647 (RTO = 50 ms)
+[RETRANSMIT] Seq #890647
+[ACK] Seq #890648 confirmed
+[ACK] Seq #890649 confirmed
+[ACK] Seq #890650 confirmed
+[ACK] Seq #890651 confirmed
+[ACK] Seq #890652 confirmed
+[ACK] Seq #890653 confirmed
+[ACK] Seq #890654 confirmed
+[ACK] Seq #890655 confirmed
+[ACK] Seq #890656 confirmed
+[ACK] Seq #890657 confirmed
+[ACK] Seq #890658 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890658 (RTO = 50 ms)
+[RETRANSMIT] Seq #890658
+[ACK] Seq #890659 confirmed
+[ACK] Seq #890660 confirmed
+[ACK] Seq #890661 confirmed
+[ACK] Seq #890662 confirmed
+[ACK] Seq #890663 confirmed
+[ACK] Seq #890664 confirmed
+[ACK] Seq #890665 confirmed
+[ACK] Seq #890666 confirmed
+[ACK] Seq #890667 confirmed
+[ACK] Seq #890668 confirmed
+[ACK] Seq #890669 confirmed
+[ACK] Seq #890670 confirmed
+[ACK] Seq #890671 confirmed
+[ACK] Seq #890672 confirmed
+[ACK] Seq #890673 confirmed
+[ACK] Seq #890674 confirmed
+[ACK] Seq #890675 confirmed
+[ACK] Seq #890676 confirmed
+[ACK] Seq #890677 confirmed
+[ACK] Seq #890678 confirmed
+[ACK] Seq #890679 confirmed
+[ACK] Seq #890680 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890680 (RTO = 50 ms)
+[RETRANSMIT] Seq #890680
+[ACK] Seq #890681 confirmed
+[ACK] Seq #890682 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890682 (RTO = 50 ms)
+[RETRANSMIT] Seq #890682
+[ACK] Seq #890683 confirmed
+[ACK] Seq #890684 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890684 (RTO = 50 ms)
+[RETRANSMIT] Seq #890684
+[ACK] Seq #890685 confirmed
+[ACK] Seq #890686 confirmed
+[ACK] Seq #890687 confirmed
+[ACK] Seq #890688 confirmed
+[ACK] Seq #890689 confirmed
+[ACK] Seq #890690 confirmed
+[ACK] Seq #890691 confirmed
+[ACK] Seq #890692 confirmed
+[ACK] Seq #890693 confirmed
+[ACK] Seq #890694 confirmed
+[ACK] Seq #890695 confirmed
+[ACK] Seq #890696 confirmed
+[ACK] Seq #890697 confirmed
+[ACK] Seq #890698 confirmed
+[ACK] Seq #890699 confirmed
+[ACK] Seq #890700 confirmed
+[ACK] Seq #890701 confirmed
+[ACK] Seq #890702 confirmed
+[TIMEOUT] Seq #890702 (RTO = 50 ms)
+[RETRANSMIT] Seq #890702
+[ACK] Seq #890703 confirmed
+[TIMEOUT] Seq #890703 (RTO = 50 ms)
+[RETRANSMIT] Seq #890703
+[ACK] Seq #890704 confirmed
+[ACK] Seq #890705 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890705 (RTO = 50 ms)
+[RETRANSMIT] Seq #890705
+[ACK] Seq #890706 confirmed
+[ACK] Seq #890707 confirmed
+[ACK] Seq #890708 confirmed
+[ACK] Seq #890709 confirmed
+[ACK] Seq #890710 confirmed
+[ACK] Seq #890711 confirmed
+[ACK] Seq #890712 confirmed
+[ACK] Seq #890713 confirmed
+[ACK] Seq #890714 confirmed
+[ACK] Seq #890715 confirmed
+[ACK] Seq #890716 confirmed
+[ACK] Seq #890717 confirmed
+[ACK] Seq #890718 confirmed
+[ACK] Seq #890719 confirmed
+[ACK] Seq #890720 confirmed
+[ACK] Seq #890721 confirmed
+[ACK] Seq #890722 confirmed
+[ACK] Seq #890723 confirmed
+[ACK] Seq #890724 confirmed
+[ACK] Seq #890725 confirmed
+[ACK] Seq #890726 confirmed
+[ACK] Seq #890727 confirmed
+[ACK] Seq #890728 confirmed
+[ACK] Seq #890729 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890729 (RTO = 50 ms)
+[RETRANSMIT] Seq #890729
+[ACK] Seq #890730 confirmed
+[ACK] Seq #890731 confirmed
+[ACK] Seq #890732 confirmed
+[ACK] Seq #890733 confirmed
+[ACK] Seq #890734 confirmed
+[ACK] Seq #890735 confirmed
+[ACK] Seq #890736 confirmed
+[ACK] Seq #890737 confirmed
+[ACK] Seq #890738 confirmed
+[ACK] Seq #890739 confirmed
+[ACK] Seq #890740 confirmed
+[ACK] Seq #890741 confirmed
+[ACK] Seq #890742 confirmed
+[ACK] Seq #890743 confirmed
+[ACK] Seq #890744 confirmed
+[ACK] Seq #890745 confirmed
+[ACK] Seq #890746 confirmed
+[ACK] Seq #890747 confirmed
+[ACK] Seq #890748 confirmed
+[ACK] Seq #890749 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890749 (RTO = 50 ms)
+[RETRANSMIT] Seq #890749
+[ACK] Seq #890750 confirmed
+[ACK] Seq #890751 confirmed
+[ACK] Seq #890752 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890752 (RTO = 50 ms)
+[RETRANSMIT] Seq #890752
+[ACK] Seq #890753 confirmed
+[ACK] Seq #890754 confirmed
+[ACK] Seq #890755 confirmed
+[ACK] Seq #890756 confirmed
+[ACK] Seq #890757 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890757 (RTO = 50 ms)
+[RETRANSMIT] Seq #890757
+[ACK] Seq #890758 confirmed
+[ACK] Seq #890759 confirmed
+[ACK] Seq #890760 confirmed
+[ACK] Seq #890761 confirmed
+[ACK] Seq #890762 confirmed
+[ACK] Seq #890763 confirmed
+[ACK] Seq #890764 confirmed
+[ACK] Seq #890765 confirmed
+[ACK] Seq #890766 confirmed
+[ACK] Seq #890767 confirmed
+[ACK] Seq #890768 confirmed
+[ACK] Seq #890769 confirmed
+[ACK] Seq #890770 confirmed
+[ACK] Seq #890771 confirmed
+[ACK] Seq #890772 confirmed
+[ACK] Seq #890773 confirmed
+[ACK] Seq #890774 confirmed
+[ACK] Seq #890775 confirmed
+[ACK] Seq #890776 confirmed
+[ACK] Seq #890777 confirmed
+[ACK] Seq #890778 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890778 (RTO = 50 ms)
+[RETRANSMIT] Seq #890778
+[ACK] Seq #890779 confirmed
+[ACK] Seq #890780 confirmed
+[ACK] Seq #890781 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890781 (RTO = 50 ms)
+[RETRANSMIT] Seq #890781
+[ACK] Seq #890782 confirmed
+[ACK] Seq #890783 confirmed
+[ACK] Seq #890784 confirmed
+[ACK] Seq #890785 confirmed
+[ACK] Seq #890786 confirmed
+[ACK] Seq #890787 confirmed
+[ACK] Seq #890788 confirmed
+[ACK] Seq #890789 confirmed
+[ACK] Seq #890790 confirmed
+[ACK] Seq #890791 confirmed
+[ACK] Seq #890792 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890792 (RTO = 50 ms)
+[RETRANSMIT] Seq #890792
+[ACK] Seq #890793 confirmed
+[ACK] Seq #890794 confirmed
+[ACK] Seq #890795 confirmed
+[ACK] Seq #890796 confirmed
+[ACK] Seq #890797 confirmed
+[ACK] Seq #890798 confirmed
+[ACK] Seq #890799 confirmed
+[ACK] Seq #890800 confirmed
+[ACK] Seq #890801 confirmed
+[ACK] Seq #890802 confirmed
+[ACK] Seq #890803 confirmed
+[ACK] Seq #890804 confirmed
+[ACK] Seq #890805 confirmed
+[ACK] Seq #890806 confirmed
+[ACK] Seq #890807 confirmed
+[ACK] Seq #890808 confirmed
+[ACK] Seq #890809 confirmed
+[ACK] Seq #890810 confirmed
+[ACK] Seq #890811 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890811 (RTO = 50 ms)
+[RETRANSMIT] Seq #890811
+[ACK] Seq #890812 confirmed
+[ACK] Seq #890813 confirmed
+[ACK] Seq #890814 confirmed
+[ACK] Seq #890815 confirmed
+[ACK] Seq #890816 confirmed
+[ACK] Seq #890817 confirmed
+[ACK] Seq #890818 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890818 (RTO = 50 ms)
+[RETRANSMIT] Seq #890818
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890818 (RTO = 100 ms)
+[RETRANSMIT] Seq #890818
+[ACK] Seq #890819 confirmed
+[ACK] Seq #890820 confirmed
+[ACK] Seq #890821 confirmed
+[ACK] Seq #890822 confirmed
+[ACK] Seq #890823 confirmed
+[ACK] Seq #890824 confirmed
+[ACK] Seq #890825 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890825 (RTO = 50 ms)
+[RETRANSMIT] Seq #890825
+[TIMEOUT] Seq #890825 (RTO = 100 ms)
+[RETRANSMIT] Seq #890825
+[ACK] Seq #890826 confirmed
+[ACK] Seq #890827 confirmed
+[ACK] Seq #890828 confirmed
+[ACK] Seq #890829 confirmed
+[ACK] Seq #890830 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890830 (RTO = 50 ms)
+[RETRANSMIT] Seq #890830
+[ACK] Seq #890831 confirmed
+[ACK] Seq #890832 confirmed
+[ACK] Seq #890833 confirmed
+[ACK] Seq #890834 confirmed
+[ACK] Seq #890835 confirmed
+[ACK] Seq #890836 confirmed
+[ACK] Seq #890837 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890837 (RTO = 50 ms)
+[RETRANSMIT] Seq #890837
+[ACK] Seq #890838 confirmed
+[ACK] Seq #890839 confirmed
+[ACK] Seq #890840 confirmed
+[ACK] Seq #890841 confirmed
+[ACK] Seq #890842 confirmed
+[ACK] Seq #890843 confirmed
+[ACK] Seq #890844 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890844 (RTO = 50 ms)
+[RETRANSMIT] Seq #890844
+[ACK] Seq #890845 confirmed
+[ACK] Seq #890846 confirmed
+[ACK] Seq #890847 confirmed
+[ACK] Seq #890848 confirmed
+[ACK] Seq #890849 confirmed
+[ACK] Seq #890850 confirmed
+[ACK] Seq #890851 confirmed
+[ACK] Seq #890852 confirmed
+[ACK] Seq #890853 confirmed
+[ACK] Seq #890854 confirmed
+[ACK] Seq #890855 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890855 (RTO = 50 ms)
+[RETRANSMIT] Seq #890855
+[ACK] Seq #890856 confirmed
+[ACK] Seq #890857 confirmed
+[ACK] Seq #890858 confirmed
+[ACK] Seq #890859 confirmed
+[ACK] Seq #890860 confirmed
+[ACK] Seq #890861 confirmed
+[ACK] Seq #890862 confirmed
+[ACK] Seq #890863 confirmed
+[ACK] Seq #890864 confirmed
+[ACK] Seq #890865 confirmed
+[ACK] Seq #890866 confirmed
+[ACK] Seq #890867 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890867 (RTO = 50 ms)
+[RETRANSMIT] Seq #890867
+[ACK] Seq #890868 confirmed
+[ACK] Seq #890869 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890869 (RTO = 50 ms)
+[RETRANSMIT] Seq #890869
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890869 (RTO = 100 ms)
+[RETRANSMIT] Seq #890869
+[ACK] Seq #890870 confirmed
+[ACK] Seq #890871 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890871 (RTO = 50 ms)
+[RETRANSMIT] Seq #890871
+[ACK] Seq #890872 confirmed
+[ACK] Seq #890873 confirmed
+[ACK] Seq #890874 confirmed
+[ACK] Seq #890875 confirmed
+[ACK] Seq #890876 confirmed
+[ACK] Seq #890877 confirmed
+[ACK] Seq #890878 confirmed
+[ACK] Seq #890879 confirmed
+[ACK] Seq #890880 confirmed
+[ACK] Seq #890881 confirmed
+[ACK] Seq #890882 confirmed
+[ACK] Seq #890883 confirmed
+[ACK] Seq #890884 confirmed
+[ACK] Seq #890885 confirmed
+[ACK] Seq #890886 confirmed
+[ACK] Seq #890887 confirmed
+[ACK] Seq #890888 confirmed
+[ACK] Seq #890889 confirmed
+[ACK] Seq #890890 confirmed
+[ACK] Seq #890891 confirmed
+[ACK] Seq #890892 confirmed
+[ACK] Seq #890893 confirmed
+[ACK] Seq #890894 confirmed
+[ACK] Seq #890895 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890895 (RTO = 50 ms)
+[RETRANSMIT] Seq #890895
+[ACK] Seq #890896 confirmed
+[ACK] Seq #890897 confirmed
+[ACK] Seq #890898 confirmed
+[ACK] Seq #890899 confirmed
+[ACK] Seq #890900 confirmed
+[ACK] Seq #890901 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890901 (RTO = 50 ms)
+[RETRANSMIT] Seq #890901
+[ACK] Seq #890902 confirmed
+[ACK] Seq #890903 confirmed
+[ACK] Seq #890904 confirmed
+[ACK] Seq #890905 confirmed
+[ACK] Seq #890906 confirmed
+[ACK] Seq #890907 confirmed
+[ACK] Seq #890908 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890908 (RTO = 50 ms)
+[RETRANSMIT] Seq #890908
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890908 (RTO = 100 ms)
+[RETRANSMIT] Seq #890908
+[ACK] Seq #890909 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890909 (RTO = 50 ms)
+[RETRANSMIT] Seq #890909
+[ACK] Seq #890910 confirmed
+[ACK] Seq #890911 confirmed
+[ACK] Seq #890912 confirmed
+[ACK] Seq #890913 confirmed
+[ACK] Seq #890914 confirmed
+[ACK] Seq #890915 confirmed
+[ACK] Seq #890916 confirmed
+[ACK] Seq #890917 confirmed
+[ACK] Seq #890918 confirmed
+[ACK] Seq #890919 confirmed
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #890919 (RTO = 50 ms)
+[RETRANSMIT] Seq #890919
+[ACK] Seq #890920 confirmed
+[ACK] Seq #890921 confirmed
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: stop_and_wait
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 572 (Retransmissions: 60, FastRtx: 0, Timeouts: 60)
+Completion Time: 15.96 s
+Throughput: 35.00 KiB/s | Goodput: 31.33 KiB/s
+Final EstRTT: 22.67 ms | Final RTO: 50.00 ms
+Integrity: MATCH
+Enter command: Bye.

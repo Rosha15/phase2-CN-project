@@ -1,0 +1,628 @@
+Mini-TCP Sender ready.
+Enter command: [LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772527
+[SR_ACK] Confirmed Seq #772528
+[SR_ACK] Confirmed Seq #772529
+[SR_ACK] Confirmed Seq #772530
+[SR_ACK] Confirmed Seq #772531
+[SR_ACK] Confirmed Seq #772532
+[SR_ACK] Confirmed Seq #772534
+[SR_ACK] Confirmed Seq #772535
+[SR_ACK] Confirmed Seq #772536
+[SR_ACK] Confirmed Seq #772537
+[SR_ACK] Confirmed Seq #772538
+[SR_ACK] Confirmed Seq #772539
+[SR_ACK] Confirmed Seq #772540
+[SR_ACK] Confirmed Seq #772541
+[SR_ACK] Confirmed Seq #772542
+[SR_ACK] Confirmed Seq #772543
+[SR_ACK] Confirmed Seq #772544
+[SR_ACK] Confirmed Seq #772545
+[SR_ACK] Confirmed Seq #772546
+[SR_ACK] Confirmed Seq #772547
+[SR_ACK] Confirmed Seq #772548
+[TIMEOUT] Seq #772533 -> [RETRANSMIT] Only Seq #772533
+[SR_ACK] Confirmed Seq #772533
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772549
+[SR_ACK] Confirmed Seq #772552
+[SR_ACK] Confirmed Seq #772553
+[SR_ACK] Confirmed Seq #772554
+[SR_ACK] Confirmed Seq #772555
+[SR_ACK] Confirmed Seq #772556
+[SR_ACK] Confirmed Seq #772557
+[SR_ACK] Confirmed Seq #772558
+[SR_ACK] Confirmed Seq #772559
+[SR_ACK] Confirmed Seq #772560
+[SR_ACK] Confirmed Seq #772561
+[SR_ACK] Confirmed Seq #772562
+[SR_ACK] Confirmed Seq #772563
+[SR_ACK] Confirmed Seq #772564
+[SR_ACK] Confirmed Seq #772565
+[TIMEOUT] Seq #772550 -> [RETRANSMIT] Only Seq #772550
+[TIMEOUT] Seq #772551 -> [RETRANSMIT] Only Seq #772551
+[SR_ACK] Confirmed Seq #772550
+[SR_ACK] Confirmed Seq #772551
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772566
+[SR_ACK] Confirmed Seq #772567
+[SR_ACK] Confirmed Seq #772568
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772569
+[SR_ACK] Confirmed Seq #772570
+[SR_ACK] Confirmed Seq #772571
+[SR_ACK] Confirmed Seq #772573
+[SR_ACK] Confirmed Seq #772574
+[SR_ACK] Confirmed Seq #772575
+[SR_ACK] Confirmed Seq #772576
+[SR_ACK] Confirmed Seq #772578
+[SR_ACK] Confirmed Seq #772579
+[SR_ACK] Confirmed Seq #772580
+[SR_ACK] Confirmed Seq #772581
+[SR_ACK] Confirmed Seq #772582
+[TIMEOUT] Seq #772572 -> [RETRANSMIT] Only Seq #772572
+[SR_ACK] Confirmed Seq #772583
+[SR_ACK] Confirmed Seq #772585
+[SR_ACK] Confirmed Seq #772586
+[SR_ACK] Confirmed Seq #772587
+[TIMEOUT] Seq #772577 -> [RETRANSMIT] Only Seq #772577
+[SR_ACK] Confirmed Seq #772572
+[TIMEOUT] Seq #772584 -> [RETRANSMIT] Only Seq #772584
+[SR_ACK] Confirmed Seq #772577
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772584
+[SR_ACK] Confirmed Seq #772588
+[SR_ACK] Confirmed Seq #772589
+[SR_ACK] Confirmed Seq #772590
+[SR_ACK] Confirmed Seq #772591
+[SR_ACK] Confirmed Seq #772592
+[SR_ACK] Confirmed Seq #772593
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772594
+[SR_ACK] Confirmed Seq #772595
+[SR_ACK] Confirmed Seq #772596
+[SR_ACK] Confirmed Seq #772597
+[SR_ACK] Confirmed Seq #772598
+[TIMEOUT] Seq #772599 -> [RETRANSMIT] Only Seq #772599
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772600
+[SR_ACK] Confirmed Seq #772601
+[SR_ACK] Confirmed Seq #772602
+[SR_ACK] Confirmed Seq #772603
+[SR_ACK] Confirmed Seq #772604
+[SR_ACK] Confirmed Seq #772605
+[SR_ACK] Confirmed Seq #772606
+[SR_ACK] Confirmed Seq #772607
+[SR_ACK] Confirmed Seq #772608
+[SR_ACK] Confirmed Seq #772610
+[SR_ACK] Confirmed Seq #772611
+[SR_ACK] Confirmed Seq #772612
+[SR_ACK] Confirmed Seq #772613
+[SR_ACK] Confirmed Seq #772614
+[TIMEOUT] Seq #772609 -> [RETRANSMIT] Only Seq #772609
+[SR_ACK] Confirmed Seq #772609
+[TIMEOUT] Seq #772599 -> [RETRANSMIT] Only Seq #772599
+[SR_ACK] Confirmed Seq #772599
+[SR_ACK] Confirmed Seq #772615
+[SR_ACK] Confirmed Seq #772616
+[SR_ACK] Confirmed Seq #772617
+[SR_ACK] Confirmed Seq #772618
+[SR_ACK] Confirmed Seq #772619
+[SR_ACK] Confirmed Seq #772620
+[SR_ACK] Confirmed Seq #772621
+[SR_ACK] Confirmed Seq #772622
+[SR_ACK] Confirmed Seq #772623
+[SR_ACK] Confirmed Seq #772624
+[SR_ACK] Confirmed Seq #772625
+[SR_ACK] Confirmed Seq #772626
+[SR_ACK] Confirmed Seq #772627
+[SR_ACK] Confirmed Seq #772628
+[SR_ACK] Confirmed Seq #772629
+[SR_ACK] Confirmed Seq #772630
+[SR_ACK] Confirmed Seq #772631
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772632
+[SR_ACK] Confirmed Seq #772633
+[SR_ACK] Confirmed Seq #772634
+[SR_ACK] Confirmed Seq #772635
+[SR_ACK] Confirmed Seq #772636
+[SR_ACK] Confirmed Seq #772637
+[SR_ACK] Confirmed Seq #772638
+[SR_ACK] Confirmed Seq #772639
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772640
+[SR_ACK] Confirmed Seq #772641
+[SR_ACK] Confirmed Seq #772642
+[SR_ACK] Confirmed Seq #772643
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772644
+[SR_ACK] Confirmed Seq #772645
+[SR_ACK] Confirmed Seq #772646
+[SR_ACK] Confirmed Seq #772648
+[SR_ACK] Confirmed Seq #772649
+[SR_ACK] Confirmed Seq #772650
+[SR_ACK] Confirmed Seq #772651
+[SR_ACK] Confirmed Seq #772652
+[SR_ACK] Confirmed Seq #772653
+[SR_ACK] Confirmed Seq #772654
+[SR_ACK] Confirmed Seq #772656
+[SR_ACK] Confirmed Seq #772657
+[SR_ACK] Confirmed Seq #772658
+[TIMEOUT] Seq #772647 -> [RETRANSMIT] Only Seq #772647
+[TIMEOUT] Seq #772655 -> [RETRANSMIT] Only Seq #772655
+[TIMEOUT] Seq #772659 -> [RETRANSMIT] Only Seq #772659
+[TIMEOUT] Seq #772660 -> [RETRANSMIT] Only Seq #772660
+[TIMEOUT] Seq #772661 -> [RETRANSMIT] Only Seq #772661
+[TIMEOUT] Seq #772662 -> [RETRANSMIT] Only Seq #772662
+[SR_ACK] Confirmed Seq #772660
+[SR_ACK] Confirmed Seq #772661
+[SR_ACK] Confirmed Seq #772662
+[SR_ACK] Confirmed Seq #772647
+[SR_ACK] Confirmed Seq #772655
+[SR_ACK] Confirmed Seq #772659
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772663
+[SR_ACK] Confirmed Seq #772664
+[SR_ACK] Confirmed Seq #772665
+[SR_ACK] Confirmed Seq #772666
+[SR_ACK] Confirmed Seq #772667
+[SR_ACK] Confirmed Seq #772668
+[SR_ACK] Confirmed Seq #772669
+[SR_ACK] Confirmed Seq #772670
+[SR_ACK] Confirmed Seq #772671
+[SR_ACK] Confirmed Seq #772672
+[SR_ACK] Confirmed Seq #772673
+[SR_ACK] Confirmed Seq #772674
+[SR_ACK] Confirmed Seq #772675
+[SR_ACK] Confirmed Seq #772677
+[SR_ACK] Confirmed Seq #772678
+[TIMEOUT] Seq #772676 -> [RETRANSMIT] Only Seq #772676
+[SR_ACK] Confirmed Seq #772679
+[SR_ACK] Confirmed Seq #772680
+[SR_ACK] Confirmed Seq #772681
+[SR_ACK] Confirmed Seq #772682
+[SR_ACK] Confirmed Seq #772683
+[SR_ACK] Confirmed Seq #772684
+[SR_ACK] Confirmed Seq #772685
+[SR_ACK] Confirmed Seq #772686
+[SR_ACK] Confirmed Seq #772687
+[SR_ACK] Confirmed Seq #772688
+[SR_ACK] Confirmed Seq #772689
+[SR_ACK] Confirmed Seq #772690
+[SR_ACK] Confirmed Seq #772691
+[SR_ACK] Confirmed Seq #772676
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772692
+[SR_ACK] Confirmed Seq #772693
+[SR_ACK] Confirmed Seq #772694
+[SR_ACK] Confirmed Seq #772695
+[SR_ACK] Confirmed Seq #772696
+[SR_ACK] Confirmed Seq #772698
+[SR_ACK] Confirmed Seq #772700
+[SR_ACK] Confirmed Seq #772701
+[SR_ACK] Confirmed Seq #772702
+[SR_ACK] Confirmed Seq #772703
+[SR_ACK] Confirmed Seq #772704
+[SR_ACK] Confirmed Seq #772705
+[SR_ACK] Confirmed Seq #772706
+[SR_ACK] Confirmed Seq #772707
+[TIMEOUT] Seq #772697 -> [RETRANSMIT] Only Seq #772697
+[TIMEOUT] Seq #772699 -> [RETRANSMIT] Only Seq #772699
+[SR_ACK] Confirmed Seq #772708
+[SR_ACK] Confirmed Seq #772709
+[SR_ACK] Confirmed Seq #772710
+[SR_ACK] Confirmed Seq #772711
+[SR_ACK] Confirmed Seq #772712
+[SR_ACK] Confirmed Seq #772697
+[SR_ACK] Confirmed Seq #772699
+[SR_ACK] Confirmed Seq #772713
+[SR_ACK] Confirmed Seq #772714
+[SR_ACK] Confirmed Seq #772715
+[SR_ACK] Confirmed Seq #772716
+[SR_ACK] Confirmed Seq #772717
+[SR_ACK] Confirmed Seq #772718
+[SR_ACK] Confirmed Seq #772719
+[SR_ACK] Confirmed Seq #772720
+[SR_ACK] Confirmed Seq #772721
+[SR_ACK] Confirmed Seq #772722
+[SR_ACK] Confirmed Seq #772723
+[SR_ACK] Confirmed Seq #772724
+[SR_ACK] Confirmed Seq #772725
+[SR_ACK] Confirmed Seq #772726
+[SR_ACK] Confirmed Seq #772727
+[TIMEOUT] Seq #772728 -> [RETRANSMIT] Only Seq #772728
+[SR_ACK] Confirmed Seq #772728
+[SR_ACK] Confirmed Seq #772729
+[SR_ACK] Confirmed Seq #772730
+[SR_ACK] Confirmed Seq #772731
+[SR_ACK] Confirmed Seq #772732
+[SR_ACK] Confirmed Seq #772733
+[SR_ACK] Confirmed Seq #772734
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772735
+[SR_ACK] Confirmed Seq #772736
+[SR_ACK] Confirmed Seq #772737
+[SR_ACK] Confirmed Seq #772738
+[SR_ACK] Confirmed Seq #772739
+[SR_ACK] Confirmed Seq #772740
+[SR_ACK] Confirmed Seq #772741
+[SR_ACK] Confirmed Seq #772742
+[SR_ACK] Confirmed Seq #772743
+[SR_ACK] Confirmed Seq #772744
+[SR_ACK] Confirmed Seq #772745
+[SR_ACK] Confirmed Seq #772746
+[SR_ACK] Confirmed Seq #772747
+[SR_ACK] Confirmed Seq #772748
+[SR_ACK] Confirmed Seq #772749
+[SR_ACK] Confirmed Seq #772751
+[SR_ACK] Confirmed Seq #772752
+[SR_ACK] Confirmed Seq #772753
+[SR_ACK] Confirmed Seq #772754
+[SR_ACK] Confirmed Seq #772755
+[SR_ACK] Confirmed Seq #772756
+[SR_ACK] Confirmed Seq #772757
+[SR_ACK] Confirmed Seq #772758
+[SR_ACK] Confirmed Seq #772759
+[SR_ACK] Confirmed Seq #772760
+[TIMEOUT] Seq #772750 -> [RETRANSMIT] Only Seq #772750
+[SR_ACK] Confirmed Seq #772761
+[SR_ACK] Confirmed Seq #772762
+[SR_ACK] Confirmed Seq #772763
+[SR_ACK] Confirmed Seq #772764
+[SR_ACK] Confirmed Seq #772765
+[SR_ACK] Confirmed Seq #772750
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772767
+[SR_ACK] Confirmed Seq #772768
+[SR_ACK] Confirmed Seq #772769
+[SR_ACK] Confirmed Seq #772770
+[SR_ACK] Confirmed Seq #772771
+[SR_ACK] Confirmed Seq #772772
+[SR_ACK] Confirmed Seq #772773
+[SR_ACK] Confirmed Seq #772774
+[SR_ACK] Confirmed Seq #772775
+[SR_ACK] Confirmed Seq #772776
+[SR_ACK] Confirmed Seq #772777
+[SR_ACK] Confirmed Seq #772779
+[SR_ACK] Confirmed Seq #772780
+[SR_ACK] Confirmed Seq #772781
+[TIMEOUT] Seq #772766 -> [RETRANSMIT] Only Seq #772766
+[TIMEOUT] Seq #772778 -> [RETRANSMIT] Only Seq #772778
+[SR_ACK] Confirmed Seq #772766
+[SR_ACK] Confirmed Seq #772778
+[SR_ACK] Confirmed Seq #772782
+[SR_ACK] Confirmed Seq #772783
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772784
+[SR_ACK] Confirmed Seq #772785
+[SR_ACK] Confirmed Seq #772786
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772787
+[SR_ACK] Confirmed Seq #772788
+[SR_ACK] Confirmed Seq #772789
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772790
+[SR_ACK] Confirmed Seq #772791
+[SR_ACK] Confirmed Seq #772792
+[SR_ACK] Confirmed Seq #772793
+[SR_ACK] Confirmed Seq #772794
+[SR_ACK] Confirmed Seq #772795
+[SR_ACK] Confirmed Seq #772796
+[SR_ACK] Confirmed Seq #772797
+[SR_ACK] Confirmed Seq #772798
+[SR_ACK] Confirmed Seq #772800
+[SR_ACK] Confirmed Seq #772801
+[SR_ACK] Confirmed Seq #772803
+[SR_ACK] Confirmed Seq #772804
+[SR_ACK] Confirmed Seq #772806
+[SR_ACK] Confirmed Seq #772807
+[SR_ACK] Confirmed Seq #772808
+[SR_ACK] Confirmed Seq #772809
+[SR_ACK] Confirmed Seq #772810
+[SR_ACK] Confirmed Seq #772811
+[SR_ACK] Confirmed Seq #772812
+[SR_ACK] Confirmed Seq #772813
+[TIMEOUT] Seq #772805 -> [RETRANSMIT] Only Seq #772805
+[TIMEOUT] Seq #772802 -> [RETRANSMIT] Only Seq #772802
+[TIMEOUT] Seq #772799 -> [RETRANSMIT] Only Seq #772799
+[SR_ACK] Confirmed Seq #772814
+[SR_ACK] Confirmed Seq #772805
+[SR_ACK] Confirmed Seq #772802
+[SR_ACK] Confirmed Seq #772799
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772815
+[SR_ACK] Confirmed Seq #772816
+[SR_ACK] Confirmed Seq #772817
+[SR_ACK] Confirmed Seq #772818
+[SR_ACK] Confirmed Seq #772819
+[SR_ACK] Confirmed Seq #772820
+[SR_ACK] Confirmed Seq #772821
+[SR_ACK] Confirmed Seq #772822
+[SR_ACK] Confirmed Seq #772823
+[SR_ACK] Confirmed Seq #772824
+[SR_ACK] Confirmed Seq #772825
+[SR_ACK] Confirmed Seq #772827
+[SR_ACK] Confirmed Seq #772828
+[SR_ACK] Confirmed Seq #772829
+[SR_ACK] Confirmed Seq #772830
+[TIMEOUT] Seq #772826 -> [RETRANSMIT] Only Seq #772826
+[SR_ACK] Confirmed Seq #772831
+[SR_ACK] Confirmed Seq #772832
+[SR_ACK] Confirmed Seq #772833
+[SR_ACK] Confirmed Seq #772834
+[SR_ACK] Confirmed Seq #772835
+[SR_ACK] Confirmed Seq #772836
+[SR_ACK] Confirmed Seq #772837
+[SR_ACK] Confirmed Seq #772838
+[SR_ACK] Confirmed Seq #772839
+[SR_ACK] Confirmed Seq #772840
+[SR_ACK] Confirmed Seq #772841
+[SR_ACK] Confirmed Seq #772826
+[SR_ACK] Confirmed Seq #772842
+[SR_ACK] Confirmed Seq #772843
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772844
+[SR_ACK] Confirmed Seq #772845
+[SR_ACK] Confirmed Seq #772846
+[SR_ACK] Confirmed Seq #772847
+[SR_ACK] Confirmed Seq #772848
+[SR_ACK] Confirmed Seq #772849
+[SR_ACK] Confirmed Seq #772850
+[SR_ACK] Confirmed Seq #772851
+[SR_ACK] Confirmed Seq #772852
+[SR_ACK] Confirmed Seq #772853
+[SR_ACK] Confirmed Seq #772854
+[SR_ACK] Confirmed Seq #772855
+[SR_ACK] Confirmed Seq #772856
+[SR_ACK] Confirmed Seq #772857
+[SR_ACK] Confirmed Seq #772858
+[SR_ACK] Confirmed Seq #772860
+[TIMEOUT] Seq #772859 -> [RETRANSMIT] Only Seq #772859
+[TIMEOUT] Seq #772861 -> [RETRANSMIT] Only Seq #772861
+[TIMEOUT] Seq #772862 -> [RETRANSMIT] Only Seq #772862
+[TIMEOUT] Seq #772863 -> [RETRANSMIT] Only Seq #772863
+[TIMEOUT] Seq #772864 -> [RETRANSMIT] Only Seq #772864
+[TIMEOUT] Seq #772865 -> [RETRANSMIT] Only Seq #772865
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #772866 -> [RETRANSMIT] Only Seq #772866
+[TIMEOUT] Seq #772867 -> [RETRANSMIT] Only Seq #772867
+[TIMEOUT] Seq #772868 -> [RETRANSMIT] Only Seq #772868
+[TIMEOUT] Seq #772869 -> [RETRANSMIT] Only Seq #772869
+[TIMEOUT] Seq #772870 -> [RETRANSMIT] Only Seq #772870
+[TIMEOUT] Seq #772871 -> [RETRANSMIT] Only Seq #772871
+[TIMEOUT] Seq #772872 -> [RETRANSMIT] Only Seq #772872
+[TIMEOUT] Seq #772873 -> [RETRANSMIT] Only Seq #772873
+[SR_ACK] Confirmed Seq #772861
+[SR_ACK] Confirmed Seq #772862
+[SR_ACK] Confirmed Seq #772863
+[SR_ACK] Confirmed Seq #772864
+[SR_ACK] Confirmed Seq #772865
+[SR_ACK] Confirmed Seq #772866
+[SR_ACK] Confirmed Seq #772867
+[SR_ACK] Confirmed Seq #772868
+[SR_ACK] Confirmed Seq #772869
+[SR_ACK] Confirmed Seq #772870
+[SR_ACK] Confirmed Seq #772871
+[SR_ACK] Confirmed Seq #772872
+[SR_ACK] Confirmed Seq #772873
+[SR_ACK] Confirmed Seq #772874
+[SR_ACK] Confirmed Seq #772859
+[SR_ACK] Confirmed Seq #772875
+[SR_ACK] Confirmed Seq #772876
+[SR_ACK] Confirmed Seq #772877
+[SR_ACK] Confirmed Seq #772878
+[SR_ACK] Confirmed Seq #772879
+[SR_ACK] Confirmed Seq #772880
+[SR_ACK] Confirmed Seq #772881
+[SR_ACK] Confirmed Seq #772882
+[SR_ACK] Confirmed Seq #772883
+[SR_ACK] Confirmed Seq #772884
+[SR_ACK] Confirmed Seq #772885
+[SR_ACK] Confirmed Seq #772886
+[SR_ACK] Confirmed Seq #772887
+[SR_ACK] Confirmed Seq #772888
+[SR_ACK] Confirmed Seq #772889
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772890
+[SR_ACK] Confirmed Seq #772891
+[SR_ACK] Confirmed Seq #772892
+[SR_ACK] Confirmed Seq #772893
+[SR_ACK] Confirmed Seq #772894
+[SR_ACK] Confirmed Seq #772895
+[SR_ACK] Confirmed Seq #772896
+[TIMEOUT] Seq #772897 -> [RETRANSMIT] Only Seq #772897
+[TIMEOUT] Seq #772898 -> [RETRANSMIT] Only Seq #772898
+[TIMEOUT] Seq #772899 -> [RETRANSMIT] Only Seq #772899
+[TIMEOUT] Seq #772900 -> [RETRANSMIT] Only Seq #772900
+[TIMEOUT] Seq #772901 -> [RETRANSMIT] Only Seq #772901
+[TIMEOUT] Seq #772902 -> [RETRANSMIT] Only Seq #772902
+[TIMEOUT] Seq #772903 -> [RETRANSMIT] Only Seq #772903
+[TIMEOUT] Seq #772904 -> [RETRANSMIT] Only Seq #772904
+[TIMEOUT] Seq #772905 -> [RETRANSMIT] Only Seq #772905
+[TIMEOUT] Seq #772906 -> [RETRANSMIT] Only Seq #772906
+[SR_ACK] Confirmed Seq #772897
+[SR_ACK] Confirmed Seq #772898
+[SR_ACK] Confirmed Seq #772899
+[SR_ACK] Confirmed Seq #772900
+[SR_ACK] Confirmed Seq #772901
+[SR_ACK] Confirmed Seq #772902
+[SR_ACK] Confirmed Seq #772903
+[SR_ACK] Confirmed Seq #772904
+[SR_ACK] Confirmed Seq #772906
+[SR_ACK] Confirmed Seq #772907
+[SR_ACK] Confirmed Seq #772908
+[SR_ACK] Confirmed Seq #772909
+[SR_ACK] Confirmed Seq #772910
+[SR_ACK] Confirmed Seq #772911
+[SR_ACK] Confirmed Seq #772912
+[SR_ACK] Confirmed Seq #772905
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772913
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772914
+[SR_ACK] Confirmed Seq #772915
+[SR_ACK] Confirmed Seq #772916
+[SR_ACK] Confirmed Seq #772917
+[SR_ACK] Confirmed Seq #772918
+[SR_ACK] Confirmed Seq #772919
+[SR_ACK] Confirmed Seq #772920
+[SR_ACK] Confirmed Seq #772921
+[SR_ACK] Confirmed Seq #772923
+[SR_ACK] Confirmed Seq #772924
+[SR_ACK] Confirmed Seq #772925
+[SR_ACK] Confirmed Seq #772926
+[SR_ACK] Confirmed Seq #772927
+[SR_ACK] Confirmed Seq #772928
+[SR_ACK] Confirmed Seq #772930
+[SR_ACK] Confirmed Seq #772931
+[SR_ACK] Confirmed Seq #772932
+[SR_ACK] Confirmed Seq #772933
+[SR_ACK] Confirmed Seq #772934
+[SR_ACK] Confirmed Seq #772935
+[SR_ACK] Confirmed Seq #772936
+[TIMEOUT] Seq #772922 -> [RETRANSMIT] Only Seq #772922
+[TIMEOUT] Seq #772929 -> [RETRANSMIT] Only Seq #772929
+[SR_ACK] Confirmed Seq #772937
+[SR_ACK] Confirmed Seq #772922
+[SR_ACK] Confirmed Seq #772929
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772938
+[SR_ACK] Confirmed Seq #772939
+[SR_ACK] Confirmed Seq #772940
+[SR_ACK] Confirmed Seq #772941
+[SR_ACK] Confirmed Seq #772942
+[SR_ACK] Confirmed Seq #772943
+[SR_ACK] Confirmed Seq #772944
+[SR_ACK] Confirmed Seq #772945
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772946
+[SR_ACK] Confirmed Seq #772947
+[SR_ACK] Confirmed Seq #772948
+[SR_ACK] Confirmed Seq #772949
+[SR_ACK] Confirmed Seq #772950
+[SR_ACK] Confirmed Seq #772951
+[SR_ACK] Confirmed Seq #772952
+[TIMEOUT] Seq #772953 -> [RETRANSMIT] Only Seq #772953
+[SR_ACK] Confirmed Seq #772954
+[SR_ACK] Confirmed Seq #772955
+[SR_ACK] Confirmed Seq #772956
+[SR_ACK] Confirmed Seq #772957
+[SR_ACK] Confirmed Seq #772958
+[SR_ACK] Confirmed Seq #772959
+[SR_ACK] Confirmed Seq #772960
+[SR_ACK] Confirmed Seq #772962
+[SR_ACK] Confirmed Seq #772963
+[SR_ACK] Confirmed Seq #772964
+[SR_ACK] Confirmed Seq #772965
+[SR_ACK] Confirmed Seq #772966
+[SR_ACK] Confirmed Seq #772967
+[SR_ACK] Confirmed Seq #772968
+[TIMEOUT] Seq #772961 -> [RETRANSMIT] Only Seq #772961
+[SR_ACK] Confirmed Seq #772953
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772961
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772969
+[SR_ACK] Confirmed Seq #772970
+[SR_ACK] Confirmed Seq #772971
+[SR_ACK] Confirmed Seq #772972
+[SR_ACK] Confirmed Seq #772974
+[TIMEOUT] Seq #772973 -> [RETRANSMIT] Only Seq #772973
+[TIMEOUT] Seq #772975 -> [RETRANSMIT] Only Seq #772975
+[TIMEOUT] Seq #772976 -> [RETRANSMIT] Only Seq #772976
+[SR_ACK] Confirmed Seq #772977
+[SR_ACK] Confirmed Seq #772978
+[SR_ACK] Confirmed Seq #772980
+[SR_ACK] Confirmed Seq #772981
+[SR_ACK] Confirmed Seq #772982
+[SR_ACK] Confirmed Seq #772983
+[SR_ACK] Confirmed Seq #772984
+[SR_ACK] Confirmed Seq #772985
+[SR_ACK] Confirmed Seq #772986
+[SR_ACK] Confirmed Seq #772987
+[SR_ACK] Confirmed Seq #772988
+[TIMEOUT] Seq #772979 -> [RETRANSMIT] Only Seq #772979
+[SR_ACK] Confirmed Seq #772973
+[SR_ACK] Confirmed Seq #772975
+[SR_ACK] Confirmed Seq #772976
+[SR_ACK] Confirmed Seq #772979
+[SR_ACK] Confirmed Seq #772989
+[SR_ACK] Confirmed Seq #772990
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772991
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #772992
+[SR_ACK] Confirmed Seq #772993
+[SR_ACK] Confirmed Seq #772994
+[SR_ACK] Confirmed Seq #772995
+[SR_ACK] Confirmed Seq #772996
+[SR_ACK] Confirmed Seq #772997
+[SR_ACK] Confirmed Seq #772998
+[SR_ACK] Confirmed Seq #772999
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #773000
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #773001
+[SR_ACK] Confirmed Seq #773002
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #773003
+[SR_ACK] Confirmed Seq #773004
+[SR_ACK] Confirmed Seq #773005
+[SR_ACK] Confirmed Seq #773008
+[SR_ACK] Confirmed Seq #773009
+[SR_ACK] Confirmed Seq #773010
+[TIMEOUT] Seq #773006 -> [RETRANSMIT] Only Seq #773006
+[TIMEOUT] Seq #773007 -> [RETRANSMIT] Only Seq #773007
+[SR_ACK] Confirmed Seq #773011
+[SR_ACK] Confirmed Seq #773012
+[SR_ACK] Confirmed Seq #773013
+[SR_ACK] Confirmed Seq #773014
+[SR_ACK] Confirmed Seq #773017
+[SR_ACK] Confirmed Seq #773019
+[SR_ACK] Confirmed Seq #773020
+[SR_ACK] Confirmed Seq #773021
+[TIMEOUT] Seq #773015 -> [RETRANSMIT] Only Seq #773015
+[TIMEOUT] Seq #773016 -> [RETRANSMIT] Only Seq #773016
+[TIMEOUT] Seq #773018 -> [RETRANSMIT] Only Seq #773018
+[SR_ACK] Confirmed Seq #773006
+[SR_ACK] Confirmed Seq #773007
+[LOSS] DATA datagram dropped by channel
+[SR_ACK] Confirmed Seq #773015
+[SR_ACK] Confirmed Seq #773016
+[SR_ACK] Confirmed Seq #773018
+[SR_ACK] Confirmed Seq #773022
+[SR_ACK] Confirmed Seq #773023
+[SR_ACK] Confirmed Seq #773024
+[SR_ACK] Confirmed Seq #773025
+[SR_ACK] Confirmed Seq #773026
+[SR_ACK] Confirmed Seq #773027
+[SR_ACK] Confirmed Seq #773028
+[SR_ACK] Confirmed Seq #773030
+[TIMEOUT] Seq #773029 -> [RETRANSMIT] Only Seq #773029
+[SR_ACK] Confirmed Seq #773031
+[SR_ACK] Confirmed Seq #773032
+[SR_ACK] Confirmed Seq #773033
+[SR_ACK] Confirmed Seq #773034
+[SR_ACK] Confirmed Seq #773035
+[SR_ACK] Confirmed Seq #773036
+[SR_ACK] Confirmed Seq #773037
+[SR_ACK] Confirmed Seq #773038
+[SR_ACK] Confirmed Seq #773029
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: sr
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 576 (Retransmissions: 64, FastRtx: 0, Timeouts: 64)
+Completion Time: 3.33 s
+Throughput: 168.91 KiB/s | Goodput: 150.15 KiB/s
+Final EstRTT: 42.27 ms | Final RTO: 60.00 ms
+Integrity: MATCH
+Enter command: Bye.

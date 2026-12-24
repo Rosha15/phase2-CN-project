@@ -1,0 +1,13 @@
+Mini-TCP Receiver ready on port 40324.
+[CONN] SYN received; SYN-ACK sent
+[CONN] Final handshake ACK verified; ESTABLISHED
+[RECV] Seq #868134 (1000 bytes)
+[RECV] Seq #868135 (1000 bytes)
+[RECV] Seq #868136 (1000 bytes)
+[RECV] Seq #868137 (1000 bytes)
+[RECV] Seq #868138 (1000 bytes)
+[RECV] Seq #868139 (1000 bytes)
+[RECV] Seq #868140 (7 bytes)
+Saved recv_sample.bin (6007 bytes).
+[CONN] FIN received; sending FIN-ACK
+[CONN] Final close ACK verified; LISTEN

@@ -1,0 +1,830 @@
+Mini-TCP Sender ready.
+Enter command: [ACK] Cumulative next Seq #891059
+[ACK] Cumulative next Seq #891060
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891061
+[ACK] Cumulative next Seq #891062
+[ACK] Cumulative next Seq #891063
+[FAST_RTX] 3 dup ACKs for Seq #891063
+[RETRANSMIT] Seq #891063
+[ACK] Cumulative next Seq #891064
+[TIMEOUT] Seq #891064; resending outstanding window
+[RETRANSMIT] Seq #891064
+[RETRANSMIT] Seq #891065
+[RETRANSMIT] Seq #891066
+[RETRANSMIT] Seq #891067
+[RETRANSMIT] Seq #891068
+[ACK] Cumulative next Seq #891065
+[ACK] Cumulative next Seq #891066
+[ACK] Cumulative next Seq #891067
+[ACK] Cumulative next Seq #891068
+[ACK] Cumulative next Seq #891069
+[ACK] Cumulative next Seq #891070
+[ACK] Cumulative next Seq #891071
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891072
+[ACK] Cumulative next Seq #891073
+[ACK] Cumulative next Seq #891074
+[ACK] Cumulative next Seq #891075
+[FAST_RTX] 3 dup ACKs for Seq #891075
+[RETRANSMIT] Seq #891075
+[ACK] Cumulative next Seq #891076
+[TIMEOUT] Seq #891076; resending outstanding window
+[RETRANSMIT] Seq #891076
+[RETRANSMIT] Seq #891077
+[RETRANSMIT] Seq #891078
+[ACK] Cumulative next Seq #891077
+[ACK] Cumulative next Seq #891078
+[ACK] Cumulative next Seq #891079
+[ACK] Cumulative next Seq #891080
+[ACK] Cumulative next Seq #891081
+[ACK] Cumulative next Seq #891082
+[ACK] Cumulative next Seq #891083
+[ACK] Cumulative next Seq #891084
+[ACK] Cumulative next Seq #891085
+[ACK] Cumulative next Seq #891086
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891087
+[ACK] Cumulative next Seq #891088
+[ACK] Cumulative next Seq #891089
+[ACK] Cumulative next Seq #891090
+[REORDER] DATA held for bounded reordering
+[FAST_RTX] 3 dup ACKs for Seq #891090
+[RETRANSMIT] Seq #891090
+[ACK] Cumulative next Seq #891091
+[TIMEOUT] Seq #891091; resending outstanding window
+[RETRANSMIT] Seq #891091
+[RETRANSMIT] Seq #891092
+[RETRANSMIT] Seq #891093
+[RETRANSMIT] Seq #891094
+[ACK] Cumulative next Seq #891092
+[ACK] Cumulative next Seq #891093
+[ACK] Cumulative next Seq #891094
+[ACK] Cumulative next Seq #891095
+[ACK] Cumulative next Seq #891096
+[ACK] Cumulative next Seq #891097
+[ACK] Cumulative next Seq #891098
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891099
+[ACK] Cumulative next Seq #891100
+[ACK] Cumulative next Seq #891101
+[FAST_RTX] 3 dup ACKs for Seq #891101
+[RETRANSMIT] Seq #891101
+[TIMEOUT] Seq #891101; resending outstanding window
+[RETRANSMIT] Seq #891101
+[RETRANSMIT] Seq #891102
+[RETRANSMIT] Seq #891103
+[RETRANSMIT] Seq #891104
+[ACK] Cumulative next Seq #891102
+[ACK] Cumulative next Seq #891103
+[ACK] Cumulative next Seq #891104
+[ACK] Cumulative next Seq #891105
+[ACK] Cumulative next Seq #891106
+[ACK] Cumulative next Seq #891107
+[ACK] Cumulative next Seq #891108
+[ACK] Cumulative next Seq #891109
+[ACK] Cumulative next Seq #891110
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891111
+[ACK] Cumulative next Seq #891112
+[ACK] Cumulative next Seq #891113
+[FAST_RTX] 3 dup ACKs for Seq #891113
+[RETRANSMIT] Seq #891113
+[ACK] Cumulative next Seq #891114
+[TIMEOUT] Seq #891114; resending outstanding window
+[RETRANSMIT] Seq #891114
+[RETRANSMIT] Seq #891115
+[RETRANSMIT] Seq #891116
+[RETRANSMIT] Seq #891117
+[ACK] Cumulative next Seq #891115
+[ACK] Cumulative next Seq #891116
+[ACK] Cumulative next Seq #891117
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891118
+[ACK] Cumulative next Seq #891119
+[TIMEOUT] Seq #891119; resending outstanding window
+[RETRANSMIT] Seq #891119
+[RETRANSMIT] Seq #891120
+[RETRANSMIT] Seq #891121
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891120
+[ACK] Cumulative next Seq #891121
+[ACK] Cumulative next Seq #891122
+[ACK] Cumulative next Seq #891123
+[ACK] Cumulative next Seq #891124
+[ACK] Cumulative next Seq #891125
+[ACK] Cumulative next Seq #891126
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891127
+[ACK] Cumulative next Seq #891128
+[ACK] Cumulative next Seq #891129
+[ACK] Cumulative next Seq #891130
+[ACK] Cumulative next Seq #891131
+[ACK] Cumulative next Seq #891132
+[ACK] Cumulative next Seq #891133
+[ACK] Cumulative next Seq #891134
+[ACK] Cumulative next Seq #891135
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891136
+[ACK] Cumulative next Seq #891137
+[ACK] Cumulative next Seq #891138
+[ACK] Cumulative next Seq #891139
+[FAST_RTX] 3 dup ACKs for Seq #891139
+[RETRANSMIT] Seq #891139
+[ACK] Cumulative next Seq #891140
+[TIMEOUT] Seq #891140; resending outstanding window
+[RETRANSMIT] Seq #891140
+[RETRANSMIT] Seq #891141
+[RETRANSMIT] Seq #891142
+[RETRANSMIT] Seq #891143
+[RETRANSMIT] Seq #891144
+[ACK] Cumulative next Seq #891141
+[ACK] Cumulative next Seq #891142
+[ACK] Cumulative next Seq #891143
+[ACK] Cumulative next Seq #891144
+[ACK] Cumulative next Seq #891145
+[ACK] Cumulative next Seq #891146
+[ACK] Cumulative next Seq #891147
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891148
+[ACK] Cumulative next Seq #891149
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891150
+[ACK] Cumulative next Seq #891151
+[FAST_RTX] 3 dup ACKs for Seq #891151
+[RETRANSMIT] Seq #891151
+[REORDER] DATA held for bounded reordering
+[TIMEOUT] Seq #891151; resending outstanding window
+[RETRANSMIT] Seq #891151
+[RETRANSMIT] Seq #891152
+[RETRANSMIT] Seq #891153
+[RETRANSMIT] Seq #891154
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891152
+[ACK] Cumulative next Seq #891153
+[ACK] Cumulative next Seq #891154
+[ACK] Cumulative next Seq #891155
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891156
+[ACK] Cumulative next Seq #891157
+[FAST_RTX] 3 dup ACKs for Seq #891157
+[RETRANSMIT] Seq #891157
+[ACK] Cumulative next Seq #891158
+[TIMEOUT] Seq #891158; resending outstanding window
+[RETRANSMIT] Seq #891158
+[RETRANSMIT] Seq #891159
+[RETRANSMIT] Seq #891160
+[ACK] Cumulative next Seq #891159
+[ACK] Cumulative next Seq #891160
+[ACK] Cumulative next Seq #891161
+[ACK] Cumulative next Seq #891162
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891163
+[ACK] Cumulative next Seq #891164
+[TIMEOUT] Seq #891164; resending outstanding window
+[RETRANSMIT] Seq #891164
+[RETRANSMIT] Seq #891165
+[RETRANSMIT] Seq #891166
+[ACK] Cumulative next Seq #891165
+[ACK] Cumulative next Seq #891166
+[ACK] Cumulative next Seq #891167
+[ACK] Cumulative next Seq #891168
+[ACK] Cumulative next Seq #891169
+[ACK] Cumulative next Seq #891170
+[ACK] Cumulative next Seq #891171
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891172
+[ACK] Cumulative next Seq #891173
+[ACK] Cumulative next Seq #891174
+[REORDER] DATA held for bounded reordering
+[TIMEOUT] Seq #891174; resending outstanding window
+[RETRANSMIT] Seq #891174
+[RETRANSMIT] Seq #891175
+[RETRANSMIT] Seq #891176
+[RETRANSMIT] Seq #891177
+[ACK] Cumulative next Seq #891175
+[ACK] Cumulative next Seq #891176
+[ACK] Cumulative next Seq #891177
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891178
+[ACK] Cumulative next Seq #891179
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891180
+[FAST_RTX] 3 dup ACKs for Seq #891180
+[RETRANSMIT] Seq #891180
+[REORDER] DATA held for bounded reordering
+[TIMEOUT] Seq #891180; resending outstanding window
+[RETRANSMIT] Seq #891180
+[RETRANSMIT] Seq #891181
+[RETRANSMIT] Seq #891182
+[RETRANSMIT] Seq #891183
+[ACK] Cumulative next Seq #891181
+[ACK] Cumulative next Seq #891182
+[ACK] Cumulative next Seq #891183
+[ACK] Cumulative next Seq #891184
+[ACK] Cumulative next Seq #891185
+[ACK] Cumulative next Seq #891186
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891187
+[ACK] Cumulative next Seq #891188
+[ACK] Cumulative next Seq #891189
+[ACK] Cumulative next Seq #891190
+[FAST_RTX] 3 dup ACKs for Seq #891190
+[RETRANSMIT] Seq #891190
+[REORDER] DATA held for bounded reordering
+[TIMEOUT] Seq #891190; resending outstanding window
+[RETRANSMIT] Seq #891190
+[RETRANSMIT] Seq #891191
+[RETRANSMIT] Seq #891192
+[RETRANSMIT] Seq #891193
+[RETRANSMIT] Seq #891194
+[ACK] Cumulative next Seq #891191
+[ACK] Cumulative next Seq #891192
+[ACK] Cumulative next Seq #891193
+[ACK] Cumulative next Seq #891194
+[ACK] Cumulative next Seq #891195
+[ACK] Cumulative next Seq #891196
+[ACK] Cumulative next Seq #891197
+[ACK] Cumulative next Seq #891198
+[ACK] Cumulative next Seq #891199
+[ACK] Cumulative next Seq #891200
+[ACK] Cumulative next Seq #891201
+[ACK] Cumulative next Seq #891202
+[ACK] Cumulative next Seq #891203
+[ACK] Cumulative next Seq #891204
+[ACK] Cumulative next Seq #891205
+[ACK] Cumulative next Seq #891206
+[ACK] Cumulative next Seq #891207
+[ACK] Cumulative next Seq #891208
+[ACK] Cumulative next Seq #891209
+[ACK] Cumulative next Seq #891210
+[ACK] Cumulative next Seq #891211
+[ACK] Cumulative next Seq #891212
+[ACK] Cumulative next Seq #891213
+[ACK] Cumulative next Seq #891214
+[ACK] Cumulative next Seq #891215
+[ACK] Cumulative next Seq #891216
+[ACK] Cumulative next Seq #891217
+[ACK] Cumulative next Seq #891218
+[ACK] Cumulative next Seq #891219
+[ACK] Cumulative next Seq #891220
+[ACK] Cumulative next Seq #891221
+[ACK] Cumulative next Seq #891222
+[ACK] Cumulative next Seq #891223
+[ACK] Cumulative next Seq #891224
+[ACK] Cumulative next Seq #891225
+[ACK] Cumulative next Seq #891226
+[ACK] Cumulative next Seq #891227
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891228
+[ACK] Cumulative next Seq #891229
+[ACK] Cumulative next Seq #891230
+[ACK] Cumulative next Seq #891231
+[ACK] Cumulative next Seq #891232
+[ACK] Cumulative next Seq #891233
+[ACK] Cumulative next Seq #891234
+[ACK] Cumulative next Seq #891235
+[FAST_RTX] 3 dup ACKs for Seq #891235
+[RETRANSMIT] Seq #891235
+[ACK] Cumulative next Seq #891236
+[FAST_RTX] 3 dup ACKs for Seq #891236
+[RETRANSMIT] Seq #891236
+[ACK] Cumulative next Seq #891237
+[TIMEOUT] Seq #891237; resending outstanding window
+[RETRANSMIT] Seq #891237
+[RETRANSMIT] Seq #891238
+[RETRANSMIT] Seq #891239
+[RETRANSMIT] Seq #891240
+[RETRANSMIT] Seq #891241
+[RETRANSMIT] Seq #891242
+[RETRANSMIT] Seq #891243
+[RETRANSMIT] Seq #891244
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891238
+[ACK] Cumulative next Seq #891239
+[ACK] Cumulative next Seq #891240
+[ACK] Cumulative next Seq #891241
+[ACK] Cumulative next Seq #891242
+[ACK] Cumulative next Seq #891243
+[ACK] Cumulative next Seq #891244
+[ACK] Cumulative next Seq #891245
+[ACK] Cumulative next Seq #891246
+[ACK] Cumulative next Seq #891247
+[ACK] Cumulative next Seq #891248
+[ACK] Cumulative next Seq #891249
+[ACK] Cumulative next Seq #891250
+[ACK] Cumulative next Seq #891251
+[ACK] Cumulative next Seq #891252
+[ACK] Cumulative next Seq #891253
+[ACK] Cumulative next Seq #891254
+[ACK] Cumulative next Seq #891255
+[ACK] Cumulative next Seq #891256
+[ACK] Cumulative next Seq #891257
+[ACK] Cumulative next Seq #891258
+[ACK] Cumulative next Seq #891259
+[ACK] Cumulative next Seq #891260
+[ACK] Cumulative next Seq #891261
+[ACK] Cumulative next Seq #891262
+[ACK] Cumulative next Seq #891263
+[ACK] Cumulative next Seq #891264
+[ACK] Cumulative next Seq #891265
+[ACK] Cumulative next Seq #891266
+[ACK] Cumulative next Seq #891267
+[ACK] Cumulative next Seq #891268
+[ACK] Cumulative next Seq #891269
+[ACK] Cumulative next Seq #891270
+[ACK] Cumulative next Seq #891271
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891272
+[ACK] Cumulative next Seq #891273
+[ACK] Cumulative next Seq #891274
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891275
+[ACK] Cumulative next Seq #891276
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891277
+[ACK] Cumulative next Seq #891278
+[ACK] Cumulative next Seq #891279
+[FAST_RTX] 3 dup ACKs for Seq #891279
+[RETRANSMIT] Seq #891279
+[ACK] Cumulative next Seq #891280
+[TIMEOUT] Seq #891280; resending outstanding window
+[RETRANSMIT] Seq #891280
+[RETRANSMIT] Seq #891281
+[RETRANSMIT] Seq #891282
+[RETRANSMIT] Seq #891283
+[RETRANSMIT] Seq #891284
+[RETRANSMIT] Seq #891285
+[RETRANSMIT] Seq #891286
+[RETRANSMIT] Seq #891287
+[ACK] Cumulative next Seq #891281
+[ACK] Cumulative next Seq #891282
+[ACK] Cumulative next Seq #891283
+[ACK] Cumulative next Seq #891284
+[ACK] Cumulative next Seq #891285
+[ACK] Cumulative next Seq #891286
+[ACK] Cumulative next Seq #891287
+[ACK] Cumulative next Seq #891288
+[ACK] Cumulative next Seq #891289
+[ACK] Cumulative next Seq #891290
+[ACK] Cumulative next Seq #891291
+[ACK] Cumulative next Seq #891292
+[ACK] Cumulative next Seq #891293
+[ACK] Cumulative next Seq #891294
+[ACK] Cumulative next Seq #891295
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891296
+[ACK] Cumulative next Seq #891297
+[ACK] Cumulative next Seq #891298
+[ACK] Cumulative next Seq #891299
+[FAST_RTX] 3 dup ACKs for Seq #891299
+[RETRANSMIT] Seq #891299
+[ACK] Cumulative next Seq #891300
+[FAST_RTX] 3 dup ACKs for Seq #891300
+[RETRANSMIT] Seq #891300
+[ACK] Cumulative next Seq #891301
+[TIMEOUT] Seq #891301; resending outstanding window
+[RETRANSMIT] Seq #891301
+[RETRANSMIT] Seq #891302
+[RETRANSMIT] Seq #891303
+[RETRANSMIT] Seq #891304
+[ACK] Cumulative next Seq #891302
+[ACK] Cumulative next Seq #891303
+[ACK] Cumulative next Seq #891304
+[ACK] Cumulative next Seq #891305
+[ACK] Cumulative next Seq #891306
+[ACK] Cumulative next Seq #891307
+[ACK] Cumulative next Seq #891308
+[ACK] Cumulative next Seq #891309
+[ACK] Cumulative next Seq #891310
+[ACK] Cumulative next Seq #891311
+[ACK] Cumulative next Seq #891312
+[ACK] Cumulative next Seq #891313
+[ACK] Cumulative next Seq #891314
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891315
+[ACK] Cumulative next Seq #891316
+[ACK] Cumulative next Seq #891317
+[ACK] Cumulative next Seq #891318
+[FAST_RTX] 3 dup ACKs for Seq #891318
+[RETRANSMIT] Seq #891318
+[ACK] Cumulative next Seq #891319
+[TIMEOUT] Seq #891319; resending outstanding window
+[RETRANSMIT] Seq #891319
+[RETRANSMIT] Seq #891320
+[RETRANSMIT] Seq #891321
+[RETRANSMIT] Seq #891322
+[RETRANSMIT] Seq #891323
+[ACK] Cumulative next Seq #891320
+[ACK] Cumulative next Seq #891321
+[ACK] Cumulative next Seq #891322
+[ACK] Cumulative next Seq #891323
+[ACK] Cumulative next Seq #891324
+[ACK] Cumulative next Seq #891325
+[ACK] Cumulative next Seq #891326
+[ACK] Cumulative next Seq #891327
+[ACK] Cumulative next Seq #891328
+[ACK] Cumulative next Seq #891329
+[ACK] Cumulative next Seq #891330
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891331
+[ACK] Cumulative next Seq #891332
+[ACK] Cumulative next Seq #891333
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891334
+[FAST_RTX] 3 dup ACKs for Seq #891334
+[RETRANSMIT] Seq #891334
+[ACK] Cumulative next Seq #891335
+[TIMEOUT] Seq #891335; resending outstanding window
+[RETRANSMIT] Seq #891335
+[RETRANSMIT] Seq #891336
+[RETRANSMIT] Seq #891337
+[RETRANSMIT] Seq #891338
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891336
+[ACK] Cumulative next Seq #891337
+[ACK] Cumulative next Seq #891338
+[ACK] Cumulative next Seq #891339
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891340
+[ACK] Cumulative next Seq #891341
+[TIMEOUT] Seq #891341; resending outstanding window
+[RETRANSMIT] Seq #891341
+[RETRANSMIT] Seq #891342
+[RETRANSMIT] Seq #891343
+[ACK] Cumulative next Seq #891342
+[ACK] Cumulative next Seq #891343
+[ACK] Cumulative next Seq #891344
+[ACK] Cumulative next Seq #891345
+[ACK] Cumulative next Seq #891346
+[ACK] Cumulative next Seq #891347
+[ACK] Cumulative next Seq #891348
+[ACK] Cumulative next Seq #891349
+[ACK] Cumulative next Seq #891350
+[ACK] Cumulative next Seq #891351
+[ACK] Cumulative next Seq #891352
+[ACK] Cumulative next Seq #891353
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891354
+[ACK] Cumulative next Seq #891355
+[ACK] Cumulative next Seq #891356
+[ACK] Cumulative next Seq #891357
+[ACK] Cumulative next Seq #891358
+[ACK] Cumulative next Seq #891359
+[ACK] Cumulative next Seq #891360
+[ACK] Cumulative next Seq #891361
+[ACK] Cumulative next Seq #891362
+[ACK] Cumulative next Seq #891363
+[ACK] Cumulative next Seq #891364
+[ACK] Cumulative next Seq #891365
+[ACK] Cumulative next Seq #891366
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891367
+[ACK] Cumulative next Seq #891368
+[ACK] Cumulative next Seq #891369
+[ACK] Cumulative next Seq #891370
+[ACK] Cumulative next Seq #891371
+[ACK] Cumulative next Seq #891372
+[ACK] Cumulative next Seq #891373
+[FAST_RTX] 3 dup ACKs for Seq #891373
+[RETRANSMIT] Seq #891373
+[ACK] Cumulative next Seq #891374
+[TIMEOUT] Seq #891374; resending outstanding window
+[RETRANSMIT] Seq #891374
+[RETRANSMIT] Seq #891375
+[RETRANSMIT] Seq #891376
+[RETRANSMIT] Seq #891377
+[RETRANSMIT] Seq #891378
+[RETRANSMIT] Seq #891379
+[RETRANSMIT] Seq #891380
+[ACK] Cumulative next Seq #891375
+[ACK] Cumulative next Seq #891376
+[ACK] Cumulative next Seq #891377
+[ACK] Cumulative next Seq #891378
+[ACK] Cumulative next Seq #891379
+[ACK] Cumulative next Seq #891380
+[ACK] Cumulative next Seq #891381
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891382
+[ACK] Cumulative next Seq #891383
+[ACK] Cumulative next Seq #891384
+[ACK] Cumulative next Seq #891385
+[ACK] Cumulative next Seq #891386
+[ACK] Cumulative next Seq #891387
+[ACK] Cumulative next Seq #891388
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891389
+[ACK] Cumulative next Seq #891390
+[ACK] Cumulative next Seq #891391
+[ACK] Cumulative next Seq #891392
+[ACK] Cumulative next Seq #891393
+[FAST_RTX] 3 dup ACKs for Seq #891393
+[RETRANSMIT] Seq #891393
+[ACK] Cumulative next Seq #891394
+[TIMEOUT] Seq #891394; resending outstanding window
+[RETRANSMIT] Seq #891394
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891395
+[RETRANSMIT] Seq #891396
+[RETRANSMIT] Seq #891397
+[RETRANSMIT] Seq #891398
+[ACK] Cumulative next Seq #891395
+[TIMEOUT] Seq #891395; resending outstanding window
+[RETRANSMIT] Seq #891395
+[RETRANSMIT] Seq #891396
+[RETRANSMIT] Seq #891397
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891398
+[ACK] Cumulative next Seq #891396
+[ACK] Cumulative next Seq #891397
+[ACK] Cumulative next Seq #891398
+[TIMEOUT] Seq #891398; resending outstanding window
+[RETRANSMIT] Seq #891398
+[RETRANSMIT] Seq #891399
+[ACK] Cumulative next Seq #891399
+[ACK] Cumulative next Seq #891400
+[ACK] Cumulative next Seq #891401
+[ACK] Cumulative next Seq #891402
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891403
+[ACK] Cumulative next Seq #891404
+[TIMEOUT] Seq #891404; resending outstanding window
+[RETRANSMIT] Seq #891404
+[RETRANSMIT] Seq #891405
+[RETRANSMIT] Seq #891406
+[ACK] Cumulative next Seq #891405
+[ACK] Cumulative next Seq #891406
+[ACK] Cumulative next Seq #891407
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891408
+[ACK] Cumulative next Seq #891409
+[ACK] Cumulative next Seq #891410
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891411
+[ACK] Cumulative next Seq #891412
+[ACK] Cumulative next Seq #891413
+[TIMEOUT] Seq #891413; resending outstanding window
+[RETRANSMIT] Seq #891413
+[RETRANSMIT] Seq #891414
+[RETRANSMIT] Seq #891415
+[RETRANSMIT] Seq #891416
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891414
+[ACK] Cumulative next Seq #891415
+[ACK] Cumulative next Seq #891416
+[ACK] Cumulative next Seq #891417
+[ACK] Cumulative next Seq #891418
+[ACK] Cumulative next Seq #891419
+[ACK] Cumulative next Seq #891420
+[ACK] Cumulative next Seq #891421
+[ACK] Cumulative next Seq #891422
+[ACK] Cumulative next Seq #891423
+[ACK] Cumulative next Seq #891424
+[ACK] Cumulative next Seq #891425
+[ACK] Cumulative next Seq #891426
+[ACK] Cumulative next Seq #891427
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891428
+[ACK] Cumulative next Seq #891429
+[ACK] Cumulative next Seq #891430
+[ACK] Cumulative next Seq #891431
+[ACK] Cumulative next Seq #891432
+[FAST_RTX] 3 dup ACKs for Seq #891432
+[RETRANSMIT] Seq #891432
+[ACK] Cumulative next Seq #891433
+[TIMEOUT] Seq #891433; resending outstanding window
+[RETRANSMIT] Seq #891433
+[RETRANSMIT] Seq #891434
+[RETRANSMIT] Seq #891435
+[RETRANSMIT] Seq #891436
+[RETRANSMIT] Seq #891437
+[ACK] Cumulative next Seq #891434
+[ACK] Cumulative next Seq #891435
+[ACK] Cumulative next Seq #891436
+[ACK] Cumulative next Seq #891437
+[ACK] Cumulative next Seq #891438
+[ACK] Cumulative next Seq #891439
+[ACK] Cumulative next Seq #891440
+[ACK] Cumulative next Seq #891441
+[ACK] Cumulative next Seq #891442
+[ACK] Cumulative next Seq #891443
+[ACK] Cumulative next Seq #891444
+[ACK] Cumulative next Seq #891445
+[ACK] Cumulative next Seq #891446
+[ACK] Cumulative next Seq #891447
+[ACK] Cumulative next Seq #891448
+[ACK] Cumulative next Seq #891449
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891450
+[ACK] Cumulative next Seq #891451
+[ACK] Cumulative next Seq #891452
+[ACK] Cumulative next Seq #891453
+[ACK] Cumulative next Seq #891454
+[FAST_RTX] 3 dup ACKs for Seq #891454
+[RETRANSMIT] Seq #891454
+[REORDER] DATA held for bounded reordering
+[TIMEOUT] Seq #891454; resending outstanding window
+[RETRANSMIT] Seq #891454
+[RETRANSMIT] Seq #891455
+[RETRANSMIT] Seq #891456
+[RETRANSMIT] Seq #891457
+[RETRANSMIT] Seq #891458
+[RETRANSMIT] Seq #891459
+[ACK] Cumulative next Seq #891455
+[ACK] Cumulative next Seq #891456
+[ACK] Cumulative next Seq #891457
+[ACK] Cumulative next Seq #891458
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891459
+[ACK] Cumulative next Seq #891460
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891461
+[ACK] Cumulative next Seq #891462
+[FAST_RTX] 3 dup ACKs for Seq #891462
+[RETRANSMIT] Seq #891462
+[ACK] Cumulative next Seq #891463
+[TIMEOUT] Seq #891463; resending outstanding window
+[RETRANSMIT] Seq #891463
+[RETRANSMIT] Seq #891464
+[RETRANSMIT] Seq #891465
+[RETRANSMIT] Seq #891466
+[ACK] Cumulative next Seq #891464
+[ACK] Cumulative next Seq #891465
+[ACK] Cumulative next Seq #891466
+[ACK] Cumulative next Seq #891467
+[ACK] Cumulative next Seq #891468
+[ACK] Cumulative next Seq #891469
+[ACK] Cumulative next Seq #891470
+[ACK] Cumulative next Seq #891471
+[ACK] Cumulative next Seq #891472
+[ACK] Cumulative next Seq #891473
+[ACK] Cumulative next Seq #891474
+[ACK] Cumulative next Seq #891475
+[ACK] Cumulative next Seq #891476
+[ACK] Cumulative next Seq #891477
+[ACK] Cumulative next Seq #891478
+[ACK] Cumulative next Seq #891479
+[ACK] Cumulative next Seq #891480
+[ACK] Cumulative next Seq #891481
+[ACK] Cumulative next Seq #891482
+[ACK] Cumulative next Seq #891483
+[ACK] Cumulative next Seq #891484
+[ACK] Cumulative next Seq #891485
+[ACK] Cumulative next Seq #891486
+[ACK] Cumulative next Seq #891487
+[ACK] Cumulative next Seq #891488
+[ACK] Cumulative next Seq #891489
+[ACK] Cumulative next Seq #891490
+[ACK] Cumulative next Seq #891491
+[ACK] Cumulative next Seq #891492
+[ACK] Cumulative next Seq #891493
+[ACK] Cumulative next Seq #891494
+[ACK] Cumulative next Seq #891495
+[ACK] Cumulative next Seq #891496
+[ACK] Cumulative next Seq #891497
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891498
+[ACK] Cumulative next Seq #891499
+[ACK] Cumulative next Seq #891500
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891501
+[ACK] Cumulative next Seq #891502
+[ACK] Cumulative next Seq #891503
+[ACK] Cumulative next Seq #891504
+[FAST_RTX] 3 dup ACKs for Seq #891504
+[RETRANSMIT] Seq #891504
+[ACK] Cumulative next Seq #891505
+[TIMEOUT] Seq #891505; resending outstanding window
+[RETRANSMIT] Seq #891505
+[RETRANSMIT] Seq #891506
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891507
+[RETRANSMIT] Seq #891508
+[RETRANSMIT] Seq #891509
+[RETRANSMIT] Seq #891510
+[RETRANSMIT] Seq #891511
+[RETRANSMIT] Seq #891512
+[ACK] Cumulative next Seq #891506
+[FAST_RTX] 3 dup ACKs for Seq #891506
+[RETRANSMIT] Seq #891506
+[ACK] Cumulative next Seq #891507
+[TIMEOUT] Seq #891507; resending outstanding window
+[RETRANSMIT] Seq #891507
+[RETRANSMIT] Seq #891508
+[RETRANSMIT] Seq #891509
+[RETRANSMIT] Seq #891510
+[RETRANSMIT] Seq #891511
+[RETRANSMIT] Seq #891512
+[ACK] Cumulative next Seq #891508
+[ACK] Cumulative next Seq #891509
+[ACK] Cumulative next Seq #891510
+[ACK] Cumulative next Seq #891511
+[ACK] Cumulative next Seq #891512
+[ACK] Cumulative next Seq #891513
+[ACK] Cumulative next Seq #891514
+[ACK] Cumulative next Seq #891515
+[ACK] Cumulative next Seq #891516
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891517
+[ACK] Cumulative next Seq #891518
+[ACK] Cumulative next Seq #891519
+[ACK] Cumulative next Seq #891520
+[ACK] Cumulative next Seq #891521
+[ACK] Cumulative next Seq #891522
+[ACK] Cumulative next Seq #891523
+[ACK] Cumulative next Seq #891524
+[ACK] Cumulative next Seq #891525
+[ACK] Cumulative next Seq #891526
+[ACK] Cumulative next Seq #891527
+[ACK] Cumulative next Seq #891528
+[ACK] Cumulative next Seq #891529
+[ACK] Cumulative next Seq #891530
+[ACK] Cumulative next Seq #891531
+[ACK] Cumulative next Seq #891532
+[ACK] Cumulative next Seq #891533
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891534
+[ACK] Cumulative next Seq #891535
+[ACK] Cumulative next Seq #891536
+[ACK] Cumulative next Seq #891537
+[ACK] Cumulative next Seq #891538
+[ACK] Cumulative next Seq #891539
+[FAST_RTX] 3 dup ACKs for Seq #891539
+[RETRANSMIT] Seq #891539
+[ACK] Cumulative next Seq #891540
+[FAST_RTX] 3 dup ACKs for Seq #891540
+[RETRANSMIT] Seq #891540
+[ACK] Cumulative next Seq #891541
+[TIMEOUT] Seq #891541; resending outstanding window
+[RETRANSMIT] Seq #891541
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891542
+[RETRANSMIT] Seq #891543
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891544
+[RETRANSMIT] Seq #891545
+[RETRANSMIT] Seq #891546
+[ACK] Cumulative next Seq #891542
+[TIMEOUT] Seq #891542; resending outstanding window
+[RETRANSMIT] Seq #891542
+[RETRANSMIT] Seq #891543
+[REORDER] DATA held for bounded reordering
+[RETRANSMIT] Seq #891544
+[RETRANSMIT] Seq #891545
+[RETRANSMIT] Seq #891546
+[ACK] Cumulative next Seq #891543
+[FAST_RTX] 3 dup ACKs for Seq #891543
+[RETRANSMIT] Seq #891543
+[ACK] Cumulative next Seq #891544
+[TIMEOUT] Seq #891544; resending outstanding window
+[RETRANSMIT] Seq #891544
+[RETRANSMIT] Seq #891545
+[RETRANSMIT] Seq #891546
+[ACK] Cumulative next Seq #891545
+[ACK] Cumulative next Seq #891546
+[ACK] Cumulative next Seq #891547
+[ACK] Cumulative next Seq #891548
+[ACK] Cumulative next Seq #891549
+[ACK] Cumulative next Seq #891550
+[ACK] Cumulative next Seq #891551
+[ACK] Cumulative next Seq #891552
+[ACK] Cumulative next Seq #891553
+[ACK] Cumulative next Seq #891554
+[ACK] Cumulative next Seq #891555
+[ACK] Cumulative next Seq #891556
+[ACK] Cumulative next Seq #891557
+[ACK] Cumulative next Seq #891558
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891559
+[ACK] Cumulative next Seq #891560
+[ACK] Cumulative next Seq #891561
+[ACK] Cumulative next Seq #891562
+[FAST_RTX] 3 dup ACKs for Seq #891562
+[RETRANSMIT] Seq #891562
+[ACK] Cumulative next Seq #891563
+[TIMEOUT] Seq #891563; resending outstanding window
+[RETRANSMIT] Seq #891563
+[RETRANSMIT] Seq #891564
+[RETRANSMIT] Seq #891565
+[RETRANSMIT] Seq #891566
+[RETRANSMIT] Seq #891567
+[ACK] Cumulative next Seq #891564
+[ACK] Cumulative next Seq #891565
+[ACK] Cumulative next Seq #891566
+[ACK] Cumulative next Seq #891567
+[REORDER] DATA held for bounded reordering
+[ACK] Cumulative next Seq #891568
+[ACK] Cumulative next Seq #891569
+[ACK] Cumulative next Seq #891570
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Mode: gbn
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 696 (Retransmissions: 184, FastRtx: 28, Timeouts: 34)
+Completion Time: 5.98 s
+Throughput: 113.73 KiB/s | Goodput: 83.66 KiB/s
+Final EstRTT: 23.60 ms | Final RTO: 50.00 ms
+Integrity: MATCH
+Enter command: Bye.

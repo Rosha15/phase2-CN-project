@@ -1,0 +1,268 @@
+[
+  {
+    "test": "T1",
+    "exit": 0,
+    "elapsed": 2.52,
+    "hash_match": false,
+    "received_size": 463000,
+    "counts": [
+      [
+        "512",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "summary": [
+      "Mode: raw",
+      "Status: OK",
+      "Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 1)",
+      "Completion Time: 0.97 s",
+      "Throughput: 517.67 KiB/s | Goodput: 468.13 KiB/s",
+      "Final EstRTT: - | Final RTO: -",
+      "Integrity: MISMATCH"
+    ],
+    "loss_events": 49,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 0,
+    "fast_events": 0,
+    "timeout_events": 0,
+    "bye": true
+  },
+  {
+    "test": "T2",
+    "exit": 0,
+    "elapsed": 2.85,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "512",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "summary": [
+      "Mode: gbn",
+      "Status: OK",
+      "Packets Sent: 512 (Retransmissions: 0, FastRtx: 0, Timeouts: 0)",
+      "Completion Time: 0.68 s",
+      "Throughput: 738.25 KiB/s | Goodput: 738.25 KiB/s",
+      "Final EstRTT: 14.03 ms | Final RTO: 50.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 0,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 0,
+    "fast_events": 0,
+    "timeout_events": 0,
+    "bye": true
+  },
+  {
+    "test": "T3",
+    "exit": 0,
+    "elapsed": 18.28,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "572",
+        "60",
+        "0",
+        "60"
+      ]
+    ],
+    "summary": [
+      "Mode: stop_and_wait",
+      "Status: OK",
+      "Packets Sent: 572 (Retransmissions: 60, FastRtx: 0, Timeouts: 60)",
+      "Completion Time: 15.96 s",
+      "Throughput: 35.00 KiB/s | Goodput: 31.33 KiB/s",
+      "Final EstRTT: 22.67 ms | Final RTO: 50.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 57,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 3,
+    "fast_events": 0,
+    "timeout_events": 60,
+    "bye": true
+  },
+  {
+    "test": "T4",
+    "exit": 0,
+    "elapsed": 17.23,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "566",
+        "54",
+        "0",
+        "54"
+      ]
+    ],
+    "summary": [
+      "Mode: stop_and_wait",
+      "Status: OK",
+      "Packets Sent: 566 (Retransmissions: 54, FastRtx: 0, Timeouts: 54)",
+      "Completion Time: 15.41 s",
+      "Throughput: 35.87 KiB/s | Goodput: 32.45 KiB/s",
+      "Final EstRTT: 22.49 ms | Final RTO: 50.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 0,
+    "corrupt_events": 53,
+    "receiver_checksum_errors": 53,
+    "reorder_events": 0,
+    "out_of_order": 1,
+    "fast_events": 0,
+    "timeout_events": 54,
+    "bye": true
+  },
+  {
+    "test": "T5",
+    "exit": 0,
+    "elapsed": 8.94,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "728",
+        "216",
+        "32",
+        "32"
+      ]
+    ],
+    "summary": [
+      "Mode: gbn",
+      "Status: OK",
+      "Packets Sent: 728 (Retransmissions: 216, FastRtx: 32, Timeouts: 32)",
+      "Completion Time: 7.79 s",
+      "Throughput: 91.24 KiB/s | Goodput: 64.17 KiB/s",
+      "Final EstRTT: 43.73 ms | Final RTO: 60.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 47,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 169,
+    "fast_events": 32,
+    "timeout_events": 32,
+    "bye": true
+  },
+  {
+    "test": "T6",
+    "exit": 0,
+    "elapsed": 7.4,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "696",
+        "184",
+        "28",
+        "34"
+      ]
+    ],
+    "summary": [
+      "Mode: gbn",
+      "Status: OK",
+      "Packets Sent: 696 (Retransmissions: 184, FastRtx: 28, Timeouts: 34)",
+      "Completion Time: 5.98 s",
+      "Throughput: 113.73 KiB/s | Goodput: 83.66 KiB/s",
+      "Final EstRTT: 23.60 ms | Final RTO: 50.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 0,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 59,
+    "out_of_order": 184,
+    "fast_events": 28,
+    "timeout_events": 34,
+    "bye": true
+  },
+  {
+    "test": "T7_T8",
+    "exit": 0,
+    "elapsed": 7.67,
+    "hash_match": true,
+    "received_size": 512000,
+    "counts": [
+      [
+        "723",
+        "211",
+        "29",
+        "32"
+      ]
+    ],
+    "summary": [
+      "Mode: gbn",
+      "Status: OK",
+      "Packets Sent: 723 (Retransmissions: 211, FastRtx: 29, Timeouts: 32)",
+      "Completion Time: 5.92 s",
+      "Throughput: 119.27 KiB/s | Goodput: 84.46 KiB/s",
+      "Final EstRTT: 31.92 ms | Final RTO: 50.00 ms",
+      "Integrity: MATCH"
+    ],
+    "loss_events": 47,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 164,
+    "fast_events": 29,
+    "timeout_events": 32,
+    "bye": true,
+    "plot_size": [
+      1100,
+      620
+    ]
+  },
+  {
+    "test": "T9_T10",
+    "exit": 0,
+    "elapsed": 2.99,
+    "hash_match": false,
+    "received_size": null,
+    "counts": [
+      [
+        "0",
+        "0",
+        "0",
+        "5"
+      ]
+    ],
+    "summary": [
+      "Mode: gbn",
+      "Status: CONNECTION_ERROR",
+      "Packets Sent: 0 (Retransmissions: 0, FastRtx: 0, Timeouts: 5)",
+      "Completion Time: 2.57 s",
+      "Throughput: - | Goodput: -",
+      "Final EstRTT: - | Final RTO: -",
+      "Integrity: -",
+      "Status: INVALID_INPUT",
+      "Packets Sent: -",
+      "Completion Time: -",
+      "Throughput: - | Goodput: -",
+      "Final EstRTT: - | Final RTO: -",
+      "Integrity: -"
+    ],
+    "loss_events": 0,
+    "corrupt_events": 0,
+    "receiver_checksum_errors": 0,
+    "reorder_events": 0,
+    "out_of_order": 0,
+    "fast_events": 0,
+    "timeout_events": 0,
+    "bye": true
+  }
+]

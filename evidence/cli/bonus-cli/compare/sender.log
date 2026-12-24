@@ -1,0 +1,1457 @@
+Mini-TCP Sender ready.
+Enter command: [COMPARE] Same file, channel parameters and matched fault seed 2026
+[ACK] Cumulative next Seq #275216
+[ACK] Cumulative next Seq #275217
+[ACK] Cumulative next Seq #275218
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275219
+[ACK] Cumulative next Seq #275220
+[FAST_RTX] 3 dup ACKs for Seq #275220
+[RETRANSMIT] Seq #275220
+[ACK] Cumulative next Seq #275221
+[TIMEOUT] Seq #275221; resending outstanding window
+[RETRANSMIT] Seq #275221
+[RETRANSMIT] Seq #275222
+[RETRANSMIT] Seq #275223
+[RETRANSMIT] Seq #275224
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #275225
+[ACK] Cumulative next Seq #275222
+[ACK] Cumulative next Seq #275223
+[ACK] Cumulative next Seq #275224
+[TIMEOUT] Seq #275224; resending outstanding window
+[RETRANSMIT] Seq #275224
+[RETRANSMIT] Seq #275225
+[ACK] Cumulative next Seq #275225
+[ACK] Cumulative next Seq #275226
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275227
+[TIMEOUT] Seq #275227; resending outstanding window
+[RETRANSMIT] Seq #275227
+[RETRANSMIT] Seq #275228
+[ACK] Cumulative next Seq #275228
+[ACK] Cumulative next Seq #275229
+[ACK] Cumulative next Seq #275230
+[ACK] Cumulative next Seq #275231
+[ACK] Cumulative next Seq #275232
+[ACK] Cumulative next Seq #275233
+[ACK] Cumulative next Seq #275234
+[ACK] Cumulative next Seq #275235
+[ACK] Cumulative next Seq #275236
+[ACK] Cumulative next Seq #275237
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275238
+[ACK] Cumulative next Seq #275239
+[ACK] Cumulative next Seq #275240
+[FAST_RTX] 3 dup ACKs for Seq #275240
+[RETRANSMIT] Seq #275240
+[ACK] Cumulative next Seq #275241
+[TIMEOUT] Seq #275241; resending outstanding window
+[RETRANSMIT] Seq #275241
+[RETRANSMIT] Seq #275242
+[RETRANSMIT] Seq #275243
+[RETRANSMIT] Seq #275244
+[ACK] Cumulative next Seq #275242
+[ACK] Cumulative next Seq #275243
+[ACK] Cumulative next Seq #275244
+[ACK] Cumulative next Seq #275245
+[ACK] Cumulative next Seq #275246
+[ACK] Cumulative next Seq #275247
+[ACK] Cumulative next Seq #275248
+[ACK] Cumulative next Seq #275249
+[ACK] Cumulative next Seq #275250
+[ACK] Cumulative next Seq #275251
+[ACK] Cumulative next Seq #275252
+[ACK] Cumulative next Seq #275253
+[ACK] Cumulative next Seq #275254
+[ACK] Cumulative next Seq #275255
+[ACK] Cumulative next Seq #275256
+[ACK] Cumulative next Seq #275257
+[ACK] Cumulative next Seq #275258
+[ACK] Cumulative next Seq #275259
+[ACK] Cumulative next Seq #275260
+[ACK] Cumulative next Seq #275261
+[ACK] Cumulative next Seq #275262
+[ACK] Cumulative next Seq #275263
+[ACK] Cumulative next Seq #275264
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275265
+[ACK] Cumulative next Seq #275266
+[ACK] Cumulative next Seq #275267
+[ACK] Cumulative next Seq #275268
+[ACK] Cumulative next Seq #275269
+[ACK] Cumulative next Seq #275270
+[FAST_RTX] 3 dup ACKs for Seq #275270
+[RETRANSMIT] Seq #275270
+[TIMEOUT] Seq #275270; resending outstanding window
+[RETRANSMIT] Seq #275270
+[RETRANSMIT] Seq #275271
+[RETRANSMIT] Seq #275272
+[RETRANSMIT] Seq #275273
+[RETRANSMIT] Seq #275274
+[RETRANSMIT] Seq #275275
+[RETRANSMIT] Seq #275276
+[ACK] Cumulative next Seq #275271
+[ACK] Cumulative next Seq #275272
+[ACK] Cumulative next Seq #275273
+[ACK] Cumulative next Seq #275274
+[ACK] Cumulative next Seq #275275
+[ACK] Cumulative next Seq #275276
+[ACK] Cumulative next Seq #275277
+[ACK] Cumulative next Seq #275278
+[ACK] Cumulative next Seq #275279
+[ACK] Cumulative next Seq #275280
+[ACK] Cumulative next Seq #275281
+[ACK] Cumulative next Seq #275282
+[ACK] Cumulative next Seq #275283
+[ACK] Cumulative next Seq #275284
+[ACK] Cumulative next Seq #275285
+[ACK] Cumulative next Seq #275286
+[ACK] Cumulative next Seq #275287
+[ACK] Cumulative next Seq #275288
+[ACK] Cumulative next Seq #275289
+[ACK] Cumulative next Seq #275290
+[ACK] Cumulative next Seq #275291
+[ACK] Cumulative next Seq #275292
+[ACK] Cumulative next Seq #275293
+[ACK] Cumulative next Seq #275294
+[ACK] Cumulative next Seq #275295
+[ACK] Cumulative next Seq #275296
+[ACK] Cumulative next Seq #275297
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275298
+[ACK] Cumulative next Seq #275299
+[ACK] Cumulative next Seq #275300
+[ACK] Cumulative next Seq #275301
+[ACK] Cumulative next Seq #275302
+[ACK] Cumulative next Seq #275303
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275304
+[FAST_RTX] 3 dup ACKs for Seq #275304
+[RETRANSMIT] Seq #275304
+[ACK] Cumulative next Seq #275305
+[TIMEOUT] Seq #275305; resending outstanding window
+[RETRANSMIT] Seq #275305
+[RETRANSMIT] Seq #275306
+[RETRANSMIT] Seq #275307
+[RETRANSMIT] Seq #275308
+[RETRANSMIT] Seq #275309
+[RETRANSMIT] Seq #275310
+[RETRANSMIT] Seq #275311
+[RETRANSMIT] Seq #275312
+[ACK] Cumulative next Seq #275306
+[ACK] Cumulative next Seq #275307
+[ACK] Cumulative next Seq #275308
+[ACK] Cumulative next Seq #275309
+[ACK] Cumulative next Seq #275310
+[ACK] Cumulative next Seq #275311
+[ACK] Cumulative next Seq #275312
+[ACK] Cumulative next Seq #275313
+[ACK] Cumulative next Seq #275314
+[ACK] Cumulative next Seq #275315
+[ACK] Cumulative next Seq #275316
+[ACK] Cumulative next Seq #275317
+[ACK] Cumulative next Seq #275318
+[ACK] Cumulative next Seq #275319
+[ACK] Cumulative next Seq #275320
+[ACK] Cumulative next Seq #275321
+[ACK] Cumulative next Seq #275322
+[ACK] Cumulative next Seq #275323
+[ACK] Cumulative next Seq #275324
+[ACK] Cumulative next Seq #275325
+[ACK] Cumulative next Seq #275326
+[ACK] Cumulative next Seq #275327
+[ACK] Cumulative next Seq #275328
+[ACK] Cumulative next Seq #275329
+[ACK] Cumulative next Seq #275330
+[ACK] Cumulative next Seq #275331
+[ACK] Cumulative next Seq #275332
+[ACK] Cumulative next Seq #275333
+[ACK] Cumulative next Seq #275334
+[ACK] Cumulative next Seq #275335
+[ACK] Cumulative next Seq #275336
+[ACK] Cumulative next Seq #275337
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275338
+[ACK] Cumulative next Seq #275339
+[ACK] Cumulative next Seq #275340
+[ACK] Cumulative next Seq #275341
+[ACK] Cumulative next Seq #275342
+[ACK] Cumulative next Seq #275343
+[ACK] Cumulative next Seq #275344
+[FAST_RTX] 3 dup ACKs for Seq #275344
+[RETRANSMIT] Seq #275344
+[ACK] Cumulative next Seq #275345
+[TIMEOUT] Seq #275345; resending outstanding window
+[RETRANSMIT] Seq #275345
+[RETRANSMIT] Seq #275346
+[RETRANSMIT] Seq #275347
+[RETRANSMIT] Seq #275348
+[RETRANSMIT] Seq #275349
+[RETRANSMIT] Seq #275350
+[RETRANSMIT] Seq #275351
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #275352
+[ACK] Cumulative next Seq #275346
+[ACK] Cumulative next Seq #275347
+[ACK] Cumulative next Seq #275348
+[ACK] Cumulative next Seq #275349
+[ACK] Cumulative next Seq #275350
+[ACK] Cumulative next Seq #275351
+[FAST_RTX] 3 dup ACKs for Seq #275351
+[RETRANSMIT] Seq #275351
+[TIMEOUT] Seq #275351; resending outstanding window
+[RETRANSMIT] Seq #275351
+[RETRANSMIT] Seq #275352
+[RETRANSMIT] Seq #275353
+[RETRANSMIT] Seq #275354
+[ACK] Cumulative next Seq #275352
+[ACK] Cumulative next Seq #275353
+[ACK] Cumulative next Seq #275354
+[ACK] Cumulative next Seq #275355
+[ACK] Cumulative next Seq #275356
+[ACK] Cumulative next Seq #275357
+[ACK] Cumulative next Seq #275358
+[ACK] Cumulative next Seq #275359
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275360
+[ACK] Cumulative next Seq #275361
+[ACK] Cumulative next Seq #275362
+[FAST_RTX] 3 dup ACKs for Seq #275362
+[RETRANSMIT] Seq #275362
+[TIMEOUT] Seq #275362; resending outstanding window
+[RETRANSMIT] Seq #275362
+[RETRANSMIT] Seq #275363
+[RETRANSMIT] Seq #275364
+[RETRANSMIT] Seq #275365
+[RETRANSMIT] Seq #275366
+[ACK] Cumulative next Seq #275363
+[ACK] Cumulative next Seq #275364
+[ACK] Cumulative next Seq #275365
+[ACK] Cumulative next Seq #275366
+[ACK] Cumulative next Seq #275367
+[ACK] Cumulative next Seq #275368
+[ACK] Cumulative next Seq #275369
+[ACK] Cumulative next Seq #275370
+[ACK] Cumulative next Seq #275371
+[ACK] Cumulative next Seq #275372
+[ACK] Cumulative next Seq #275373
+[ACK] Cumulative next Seq #275374
+[ACK] Cumulative next Seq #275375
+[ACK] Cumulative next Seq #275376
+[ACK] Cumulative next Seq #275377
+[ACK] Cumulative next Seq #275378
+[ACK] Cumulative next Seq #275379
+[ACK] Cumulative next Seq #275380
+[ACK] Cumulative next Seq #275381
+[ACK] Cumulative next Seq #275382
+[ACK] Cumulative next Seq #275383
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275384
+[ACK] Cumulative next Seq #275385
+[ACK] Cumulative next Seq #275386
+[ACK] Cumulative next Seq #275387
+[ACK] Cumulative next Seq #275388
+[ACK] Cumulative next Seq #275389
+[FAST_RTX] 3 dup ACKs for Seq #275389
+[RETRANSMIT] Seq #275389
+[TIMEOUT] Seq #275389; resending outstanding window
+[RETRANSMIT] Seq #275389
+[RETRANSMIT] Seq #275390
+[RETRANSMIT] Seq #275391
+[RETRANSMIT] Seq #275392
+[RETRANSMIT] Seq #275393
+[RETRANSMIT] Seq #275394
+[RETRANSMIT] Seq #275395
+[RETRANSMIT] Seq #275396
+[ACK] Cumulative next Seq #275390
+[ACK] Cumulative next Seq #275391
+[ACK] Cumulative next Seq #275392
+[ACK] Cumulative next Seq #275393
+[ACK] Cumulative next Seq #275394
+[ACK] Cumulative next Seq #275395
+[ACK] Cumulative next Seq #275396
+[ACK] Cumulative next Seq #275397
+[ACK] Cumulative next Seq #275398
+[ACK] Cumulative next Seq #275399
+[ACK] Cumulative next Seq #275400
+[ACK] Cumulative next Seq #275401
+[ACK] Cumulative next Seq #275402
+[ACK] Cumulative next Seq #275403
+[ACK] Cumulative next Seq #275404
+[ACK] Cumulative next Seq #275405
+[ACK] Cumulative next Seq #275406
+[ACK] Cumulative next Seq #275407
+[ACK] Cumulative next Seq #275408
+[ACK] Cumulative next Seq #275409
+[ACK] Cumulative next Seq #275410
+[ACK] Cumulative next Seq #275411
+[ACK] Cumulative next Seq #275412
+[ACK] Cumulative next Seq #275413
+[ACK] Cumulative next Seq #275414
+[ACK] Cumulative next Seq #275415
+[ACK] Cumulative next Seq #275416
+[ACK] Cumulative next Seq #275417
+[ACK] Cumulative next Seq #275418
+[ACK] Cumulative next Seq #275419
+[ACK] Cumulative next Seq #275420
+[ACK] Cumulative next Seq #275421
+[ACK] Cumulative next Seq #275422
+[ACK] Cumulative next Seq #275423
+[ACK] Cumulative next Seq #275424
+[ACK] Cumulative next Seq #275425
+[ACK] Cumulative next Seq #275426
+[ACK] Cumulative next Seq #275427
+[ACK] Cumulative next Seq #275428
+[ACK] Cumulative next Seq #275429
+[ACK] Cumulative next Seq #275430
+[ACK] Cumulative next Seq #275431
+[ACK] Cumulative next Seq #275432
+[ACK] Cumulative next Seq #275433
+[ACK] Cumulative next Seq #275434
+[ACK] Cumulative next Seq #275435
+[ACK] Cumulative next Seq #275436
+[ACK] Cumulative next Seq #275437
+[ACK] Cumulative next Seq #275438
+[ACK] Cumulative next Seq #275439
+[ACK] Cumulative next Seq #275440
+[ACK] Cumulative next Seq #275441
+[ACK] Cumulative next Seq #275442
+[ACK] Cumulative next Seq #275443
+[ACK] Cumulative next Seq #275444
+[ACK] Cumulative next Seq #275445
+[ACK] Cumulative next Seq #275446
+[ACK] Cumulative next Seq #275447
+[ACK] Cumulative next Seq #275448
+[ACK] Cumulative next Seq #275449
+[ACK] Cumulative next Seq #275450
+[ACK] Cumulative next Seq #275451
+[ACK] Cumulative next Seq #275452
+[ACK] Cumulative next Seq #275453
+[ACK] Cumulative next Seq #275454
+[ACK] Cumulative next Seq #275455
+[ACK] Cumulative next Seq #275456
+[ACK] Cumulative next Seq #275457
+[ACK] Cumulative next Seq #275458
+[ACK] Cumulative next Seq #275459
+[ACK] Cumulative next Seq #275460
+[ACK] Cumulative next Seq #275461
+[ACK] Cumulative next Seq #275462
+[ACK] Cumulative next Seq #275463
+[ACK] Cumulative next Seq #275464
+[ACK] Cumulative next Seq #275465
+[ACK] Cumulative next Seq #275466
+[ACK] Cumulative next Seq #275467
+[ACK] Cumulative next Seq #275468
+[ACK] Cumulative next Seq #275469
+[ACK] Cumulative next Seq #275470
+[ACK] Cumulative next Seq #275471
+[ACK] Cumulative next Seq #275472
+[ACK] Cumulative next Seq #275473
+[ACK] Cumulative next Seq #275474
+[ACK] Cumulative next Seq #275475
+[ACK] Cumulative next Seq #275476
+[ACK] Cumulative next Seq #275477
+[ACK] Cumulative next Seq #275478
+[ACK] Cumulative next Seq #275479
+[ACK] Cumulative next Seq #275480
+[ACK] Cumulative next Seq #275481
+[ACK] Cumulative next Seq #275482
+[ACK] Cumulative next Seq #275483
+[ACK] Cumulative next Seq #275484
+[ACK] Cumulative next Seq #275485
+[ACK] Cumulative next Seq #275486
+[ACK] Cumulative next Seq #275487
+[ACK] Cumulative next Seq #275488
+[ACK] Cumulative next Seq #275489
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275490
+[ACK] Cumulative next Seq #275491
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275492
+[ACK] Cumulative next Seq #275493
+[ACK] Cumulative next Seq #275494
+[ACK] Cumulative next Seq #275495
+[ACK] Cumulative next Seq #275496
+[ACK] Cumulative next Seq #275497
+[ACK] Cumulative next Seq #275498
+[ACK] Cumulative next Seq #275499
+[ACK] Cumulative next Seq #275500
+[ACK] Cumulative next Seq #275501
+[ACK] Cumulative next Seq #275502
+[FAST_RTX] 3 dup ACKs for Seq #275502
+[RETRANSMIT] Seq #275502
+[ACK] Cumulative next Seq #275503
+[TIMEOUT] Seq #275503; resending outstanding window
+[RETRANSMIT] Seq #275503
+[RETRANSMIT] Seq #275504
+[RETRANSMIT] Seq #275505
+[RETRANSMIT] Seq #275506
+[RETRANSMIT] Seq #275507
+[RETRANSMIT] Seq #275508
+[RETRANSMIT] Seq #275509
+[RETRANSMIT] Seq #275510
+[RETRANSMIT] Seq #275511
+[RETRANSMIT] Seq #275512
+[RETRANSMIT] Seq #275513
+[RETRANSMIT] Seq #275514
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #275515
+[RETRANSMIT] Seq #275516
+[ACK] Cumulative next Seq #275504
+[ACK] Cumulative next Seq #275505
+[ACK] Cumulative next Seq #275506
+[ACK] Cumulative next Seq #275507
+[ACK] Cumulative next Seq #275508
+[ACK] Cumulative next Seq #275509
+[ACK] Cumulative next Seq #275510
+[ACK] Cumulative next Seq #275511
+[ACK] Cumulative next Seq #275512
+[ACK] Cumulative next Seq #275513
+[ACK] Cumulative next Seq #275514
+[FAST_RTX] 3 dup ACKs for Seq #275514
+[RETRANSMIT] Seq #275514
+[TIMEOUT] Seq #275514; resending outstanding window
+[RETRANSMIT] Seq #275514
+[RETRANSMIT] Seq #275515
+[RETRANSMIT] Seq #275516
+[RETRANSMIT] Seq #275517
+[RETRANSMIT] Seq #275518
+[ACK] Cumulative next Seq #275515
+[ACK] Cumulative next Seq #275516
+[ACK] Cumulative next Seq #275517
+[ACK] Cumulative next Seq #275518
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275519
+[ACK] Cumulative next Seq #275520
+[ACK] Cumulative next Seq #275521
+[FAST_RTX] 3 dup ACKs for Seq #275521
+[RETRANSMIT] Seq #275521
+[TIMEOUT] Seq #275521; resending outstanding window
+[RETRANSMIT] Seq #275521
+[RETRANSMIT] Seq #275522
+[RETRANSMIT] Seq #275523
+[RETRANSMIT] Seq #275524
+[ACK] Cumulative next Seq #275522
+[ACK] Cumulative next Seq #275523
+[ACK] Cumulative next Seq #275524
+[ACK] Cumulative next Seq #275525
+[ACK] Cumulative next Seq #275526
+[ACK] Cumulative next Seq #275527
+[ACK] Cumulative next Seq #275528
+[ACK] Cumulative next Seq #275529
+[ACK] Cumulative next Seq #275530
+[ACK] Cumulative next Seq #275531
+[ACK] Cumulative next Seq #275532
+[ACK] Cumulative next Seq #275533
+[ACK] Cumulative next Seq #275534
+[ACK] Cumulative next Seq #275535
+[ACK] Cumulative next Seq #275536
+[ACK] Cumulative next Seq #275537
+[ACK] Cumulative next Seq #275538
+[ACK] Cumulative next Seq #275539
+[ACK] Cumulative next Seq #275540
+[ACK] Cumulative next Seq #275541
+[ACK] Cumulative next Seq #275542
+[ACK] Cumulative next Seq #275543
+[ACK] Cumulative next Seq #275544
+[ACK] Cumulative next Seq #275545
+[ACK] Cumulative next Seq #275546
+[ACK] Cumulative next Seq #275547
+[ACK] Cumulative next Seq #275548
+[ACK] Cumulative next Seq #275549
+[ACK] Cumulative next Seq #275550
+[ACK] Cumulative next Seq #275551
+[ACK] Cumulative next Seq #275552
+[ACK] Cumulative next Seq #275553
+[ACK] Cumulative next Seq #275554
+[ACK] Cumulative next Seq #275555
+[ACK] Cumulative next Seq #275556
+[ACK] Cumulative next Seq #275557
+[ACK] Cumulative next Seq #275558
+[ACK] Cumulative next Seq #275559
+[ACK] Cumulative next Seq #275560
+[ACK] Cumulative next Seq #275561
+[ACK] Cumulative next Seq #275562
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275563
+[ACK] Cumulative next Seq #275564
+[ACK] Cumulative next Seq #275565
+[ACK] Cumulative next Seq #275566
+[ACK] Cumulative next Seq #275567
+[ACK] Cumulative next Seq #275568
+[ACK] Cumulative next Seq #275569
+[ACK] Cumulative next Seq #275570
+[FAST_RTX] 3 dup ACKs for Seq #275570
+[RETRANSMIT] Seq #275570
+[ACK] Cumulative next Seq #275571
+[TIMEOUT] Seq #275571; resending outstanding window
+[RETRANSMIT] Seq #275571
+[RETRANSMIT] Seq #275572
+[RETRANSMIT] Seq #275573
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #275574
+[RETRANSMIT] Seq #275575
+[RETRANSMIT] Seq #275576
+[RETRANSMIT] Seq #275577
+[RETRANSMIT] Seq #275578
+[RETRANSMIT] Seq #275579
+[ACK] Cumulative next Seq #275572
+[ACK] Cumulative next Seq #275573
+[FAST_RTX] 3 dup ACKs for Seq #275573
+[RETRANSMIT] Seq #275573
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #275573; resending outstanding window
+[RETRANSMIT] Seq #275573
+[RETRANSMIT] Seq #275574
+[RETRANSMIT] Seq #275575
+[RETRANSMIT] Seq #275576
+[RETRANSMIT] Seq #275577
+[RETRANSMIT] Seq #275578
+[RETRANSMIT] Seq #275579
+[ACK] Cumulative next Seq #275574
+[ACK] Cumulative next Seq #275575
+[ACK] Cumulative next Seq #275576
+[ACK] Cumulative next Seq #275577
+[ACK] Cumulative next Seq #275578
+[ACK] Cumulative next Seq #275579
+[ACK] Cumulative next Seq #275580
+[ACK] Cumulative next Seq #275581
+[ACK] Cumulative next Seq #275582
+[ACK] Cumulative next Seq #275583
+[ACK] Cumulative next Seq #275584
+[ACK] Cumulative next Seq #275585
+[ACK] Cumulative next Seq #275586
+[ACK] Cumulative next Seq #275587
+[ACK] Cumulative next Seq #275588
+[ACK] Cumulative next Seq #275589
+[ACK] Cumulative next Seq #275590
+[ACK] Cumulative next Seq #275591
+[ACK] Cumulative next Seq #275592
+[ACK] Cumulative next Seq #275593
+[ACK] Cumulative next Seq #275594
+[ACK] Cumulative next Seq #275595
+[ACK] Cumulative next Seq #275596
+[ACK] Cumulative next Seq #275597
+[ACK] Cumulative next Seq #275598
+[ACK] Cumulative next Seq #275599
+[ACK] Cumulative next Seq #275600
+[ACK] Cumulative next Seq #275601
+[ACK] Cumulative next Seq #275602
+[ACK] Cumulative next Seq #275603
+[ACK] Cumulative next Seq #275604
+[ACK] Cumulative next Seq #275605
+[ACK] Cumulative next Seq #275606
+[ACK] Cumulative next Seq #275607
+[ACK] Cumulative next Seq #275608
+[ACK] Cumulative next Seq #275609
+[ACK] Cumulative next Seq #275610
+[ACK] Cumulative next Seq #275611
+[ACK] Cumulative next Seq #275612
+[ACK] Cumulative next Seq #275613
+[ACK] Cumulative next Seq #275614
+[ACK] Cumulative next Seq #275615
+[ACK] Cumulative next Seq #275616
+[ACK] Cumulative next Seq #275617
+[ACK] Cumulative next Seq #275618
+[ACK] Cumulative next Seq #275619
+[ACK] Cumulative next Seq #275620
+[ACK] Cumulative next Seq #275621
+[ACK] Cumulative next Seq #275622
+[ACK] Cumulative next Seq #275623
+[ACK] Cumulative next Seq #275624
+[ACK] Cumulative next Seq #275625
+[ACK] Cumulative next Seq #275626
+[ACK] Cumulative next Seq #275627
+[ACK] Cumulative next Seq #275628
+[ACK] Cumulative next Seq #275629
+[ACK] Cumulative next Seq #275630
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275631
+[ACK] Cumulative next Seq #275632
+[ACK] Cumulative next Seq #275633
+[ACK] Cumulative next Seq #275634
+[ACK] Cumulative next Seq #275635
+[ACK] Cumulative next Seq #275636
+[ACK] Cumulative next Seq #275637
+[ACK] Cumulative next Seq #275638
+[ACK] Cumulative next Seq #275639
+[ACK] Cumulative next Seq #275640
+[FAST_RTX] 3 dup ACKs for Seq #275640
+[RETRANSMIT] Seq #275640
+[TIMEOUT] Seq #275640; resending outstanding window
+[RETRANSMIT] Seq #275640
+[RETRANSMIT] Seq #275641
+[RETRANSMIT] Seq #275642
+[RETRANSMIT] Seq #275643
+[RETRANSMIT] Seq #275644
+[RETRANSMIT] Seq #275645
+[RETRANSMIT] Seq #275646
+[RETRANSMIT] Seq #275647
+[RETRANSMIT] Seq #275648
+[RETRANSMIT] Seq #275649
+[RETRANSMIT] Seq #275650
+[RETRANSMIT] Seq #275651
+[ACK] Cumulative next Seq #275641
+[ACK] Cumulative next Seq #275642
+[ACK] Cumulative next Seq #275643
+[ACK] Cumulative next Seq #275644
+[ACK] Cumulative next Seq #275645
+[ACK] Cumulative next Seq #275646
+[ACK] Cumulative next Seq #275647
+[ACK] Cumulative next Seq #275648
+[ACK] Cumulative next Seq #275649
+[ACK] Cumulative next Seq #275650
+[ACK] Cumulative next Seq #275651
+[ACK] Cumulative next Seq #275652
+[ACK] Cumulative next Seq #275653
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275654
+[ACK] Cumulative next Seq #275655
+[ACK] Cumulative next Seq #275656
+[ACK] Cumulative next Seq #275657
+[ACK] Cumulative next Seq #275658
+[ACK] Cumulative next Seq #275659
+[ACK] Cumulative next Seq #275660
+[ACK] Cumulative next Seq #275661
+[FAST_RTX] 3 dup ACKs for Seq #275661
+[RETRANSMIT] Seq #275661
+[TIMEOUT] Seq #275661; resending outstanding window
+[RETRANSMIT] Seq #275661
+[RETRANSMIT] Seq #275662
+[RETRANSMIT] Seq #275663
+[RETRANSMIT] Seq #275664
+[RETRANSMIT] Seq #275665
+[RETRANSMIT] Seq #275666
+[RETRANSMIT] Seq #275667
+[RETRANSMIT] Seq #275668
+[RETRANSMIT] Seq #275669
+[RETRANSMIT] Seq #275670
+[ACK] Cumulative next Seq #275662
+[ACK] Cumulative next Seq #275663
+[ACK] Cumulative next Seq #275664
+[ACK] Cumulative next Seq #275665
+[ACK] Cumulative next Seq #275666
+[ACK] Cumulative next Seq #275667
+[ACK] Cumulative next Seq #275668
+[ACK] Cumulative next Seq #275669
+[ACK] Cumulative next Seq #275670
+[ACK] Cumulative next Seq #275671
+[ACK] Cumulative next Seq #275672
+[ACK] Cumulative next Seq #275673
+[ACK] Cumulative next Seq #275674
+[ACK] Cumulative next Seq #275675
+[ACK] Cumulative next Seq #275676
+[ACK] Cumulative next Seq #275677
+[ACK] Cumulative next Seq #275678
+[ACK] Cumulative next Seq #275679
+[ACK] Cumulative next Seq #275680
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275681
+[ACK] Cumulative next Seq #275682
+[ACK] Cumulative next Seq #275683
+[ACK] Cumulative next Seq #275684
+[ACK] Cumulative next Seq #275685
+[ACK] Cumulative next Seq #275686
+[ACK] Cumulative next Seq #275687
+[ACK] Cumulative next Seq #275688
+[FAST_RTX] 3 dup ACKs for Seq #275688
+[RETRANSMIT] Seq #275688
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #275688; resending outstanding window
+[RETRANSMIT] Seq #275688
+[RETRANSMIT] Seq #275689
+[RETRANSMIT] Seq #275690
+[RETRANSMIT] Seq #275691
+[RETRANSMIT] Seq #275692
+[RETRANSMIT] Seq #275693
+[RETRANSMIT] Seq #275694
+[RETRANSMIT] Seq #275695
+[RETRANSMIT] Seq #275696
+[RETRANSMIT] Seq #275697
+[ACK] Cumulative next Seq #275689
+[ACK] Cumulative next Seq #275690
+[ACK] Cumulative next Seq #275691
+[ACK] Cumulative next Seq #275692
+[ACK] Cumulative next Seq #275693
+[ACK] Cumulative next Seq #275694
+[ACK] Cumulative next Seq #275695
+[ACK] Cumulative next Seq #275696
+[ACK] Cumulative next Seq #275697
+[ACK] Cumulative next Seq #275698
+[ACK] Cumulative next Seq #275699
+[ACK] Cumulative next Seq #275700
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #275701
+[ACK] Cumulative next Seq #275702
+[ACK] Cumulative next Seq #275703
+[ACK] Cumulative next Seq #275704
+[ACK] Cumulative next Seq #275705
+[ACK] Cumulative next Seq #275706
+[ACK] Cumulative next Seq #275707
+[FAST_RTX] 3 dup ACKs for Seq #275707
+[RETRANSMIT] Seq #275707
+[ACK] Cumulative next Seq #275708
+[TIMEOUT] Seq #275708; resending outstanding window
+[RETRANSMIT] Seq #275708
+[RETRANSMIT] Seq #275709
+[RETRANSMIT] Seq #275710
+[RETRANSMIT] Seq #275711
+[RETRANSMIT] Seq #275712
+[RETRANSMIT] Seq #275713
+[RETRANSMIT] Seq #275714
+[RETRANSMIT] Seq #275715
+[ACK] Cumulative next Seq #275709
+[ACK] Cumulative next Seq #275710
+[ACK] Cumulative next Seq #275711
+[ACK] Cumulative next Seq #275712
+[ACK] Cumulative next Seq #275713
+[ACK] Cumulative next Seq #275714
+[ACK] Cumulative next Seq #275715
+[ACK] Cumulative next Seq #275716
+[ACK] Cumulative next Seq #275717
+[ACK] Cumulative next Seq #275718
+[ACK] Cumulative next Seq #275719
+[ACK] Cumulative next Seq #275720
+[ACK] Cumulative next Seq #275721
+[ACK] Cumulative next Seq #275722
+[ACK] Cumulative next Seq #275723
+[ACK] Cumulative next Seq #275724
+[ACK] Cumulative next Seq #275725
+[ACK] Cumulative next Seq #275726
+[ACK] Cumulative next Seq #275727
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+[ACK] Cumulative next Seq #358986
+[ACK] Cumulative next Seq #358987
+[ACK] Cumulative next Seq #358988
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #358989
+[ACK] Cumulative next Seq #358990
+[FAST_RTX] 3 dup ACKs for Seq #358990
+[RETRANSMIT] Seq #358990
+[TIMEOUT] Seq #358990; resending outstanding window
+[RETRANSMIT] Seq #358990
+[RETRANSMIT] Seq #358991
+[RETRANSMIT] Seq #358992
+[RETRANSMIT] Seq #358993
+[RETRANSMIT] Seq #358994
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #358995
+[ACK] Cumulative next Seq #358991
+[ACK] Cumulative next Seq #358992
+[ACK] Cumulative next Seq #358993
+[ACK] Cumulative next Seq #358994
+[TIMEOUT] Seq #358994; resending outstanding window
+[RETRANSMIT] Seq #358994
+[RETRANSMIT] Seq #358995
+[RETRANSMIT] Seq #358996
+[ACK] Cumulative next Seq #358995
+[ACK] Cumulative next Seq #358996
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #358997
+[TIMEOUT] Seq #358997; resending outstanding window
+[RETRANSMIT] Seq #358997
+[RETRANSMIT] Seq #358998
+[ACK] Cumulative next Seq #358998
+[ACK] Cumulative next Seq #358999
+[ACK] Cumulative next Seq #359000
+[ACK] Cumulative next Seq #359001
+[ACK] Cumulative next Seq #359002
+[ACK] Cumulative next Seq #359003
+[ACK] Cumulative next Seq #359004
+[ACK] Cumulative next Seq #359005
+[ACK] Cumulative next Seq #359006
+[ACK] Cumulative next Seq #359007
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359008
+[ACK] Cumulative next Seq #359009
+[ACK] Cumulative next Seq #359010
+[FAST_RTX] 3 dup ACKs for Seq #359010
+[RETRANSMIT] Seq #359010
+[TIMEOUT] Seq #359010; resending outstanding window
+[RETRANSMIT] Seq #359010
+[RETRANSMIT] Seq #359011
+[RETRANSMIT] Seq #359012
+[RETRANSMIT] Seq #359013
+[RETRANSMIT] Seq #359014
+[ACK] Cumulative next Seq #359011
+[ACK] Cumulative next Seq #359012
+[ACK] Cumulative next Seq #359013
+[ACK] Cumulative next Seq #359014
+[ACK] Cumulative next Seq #359015
+[ACK] Cumulative next Seq #359016
+[ACK] Cumulative next Seq #359017
+[ACK] Cumulative next Seq #359018
+[ACK] Cumulative next Seq #359019
+[ACK] Cumulative next Seq #359020
+[ACK] Cumulative next Seq #359021
+[ACK] Cumulative next Seq #359022
+[ACK] Cumulative next Seq #359023
+[ACK] Cumulative next Seq #359024
+[ACK] Cumulative next Seq #359025
+[ACK] Cumulative next Seq #359026
+[ACK] Cumulative next Seq #359027
+[ACK] Cumulative next Seq #359028
+[ACK] Cumulative next Seq #359029
+[ACK] Cumulative next Seq #359030
+[ACK] Cumulative next Seq #359031
+[ACK] Cumulative next Seq #359032
+[ACK] Cumulative next Seq #359033
+[ACK] Cumulative next Seq #359034
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359035
+[ACK] Cumulative next Seq #359036
+[ACK] Cumulative next Seq #359037
+[ACK] Cumulative next Seq #359038
+[ACK] Cumulative next Seq #359039
+[ACK] Cumulative next Seq #359040
+[FAST_RTX] 3 dup ACKs for Seq #359040
+[RETRANSMIT] Seq #359040
+[TIMEOUT] Seq #359040; resending outstanding window
+[RETRANSMIT] Seq #359040
+[RETRANSMIT] Seq #359041
+[RETRANSMIT] Seq #359042
+[RETRANSMIT] Seq #359043
+[RETRANSMIT] Seq #359044
+[RETRANSMIT] Seq #359045
+[RETRANSMIT] Seq #359046
+[ACK] Cumulative next Seq #359041
+[ACK] Cumulative next Seq #359042
+[ACK] Cumulative next Seq #359043
+[ACK] Cumulative next Seq #359044
+[ACK] Cumulative next Seq #359045
+[ACK] Cumulative next Seq #359046
+[ACK] Cumulative next Seq #359047
+[ACK] Cumulative next Seq #359048
+[ACK] Cumulative next Seq #359049
+[ACK] Cumulative next Seq #359050
+[ACK] Cumulative next Seq #359051
+[ACK] Cumulative next Seq #359052
+[ACK] Cumulative next Seq #359053
+[ACK] Cumulative next Seq #359054
+[ACK] Cumulative next Seq #359055
+[ACK] Cumulative next Seq #359056
+[ACK] Cumulative next Seq #359057
+[ACK] Cumulative next Seq #359058
+[ACK] Cumulative next Seq #359059
+[ACK] Cumulative next Seq #359060
+[ACK] Cumulative next Seq #359061
+[ACK] Cumulative next Seq #359062
+[ACK] Cumulative next Seq #359063
+[ACK] Cumulative next Seq #359064
+[ACK] Cumulative next Seq #359065
+[ACK] Cumulative next Seq #359066
+[ACK] Cumulative next Seq #359067
+[ACK] Cumulative next Seq #359068
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359069
+[ACK] Cumulative next Seq #359070
+[ACK] Cumulative next Seq #359071
+[ACK] Cumulative next Seq #359072
+[ACK] Cumulative next Seq #359073
+[ACK] Cumulative next Seq #359074
+[LOSS] DATA datagram dropped by channel
+[FAST_RTX] 3 dup ACKs for Seq #359074
+[RETRANSMIT] Seq #359074
+[ACK] Cumulative next Seq #359075
+[TIMEOUT] Seq #359075; resending outstanding window
+[RETRANSMIT] Seq #359075
+[RETRANSMIT] Seq #359076
+[RETRANSMIT] Seq #359077
+[RETRANSMIT] Seq #359078
+[RETRANSMIT] Seq #359079
+[RETRANSMIT] Seq #359080
+[RETRANSMIT] Seq #359081
+[ACK] Cumulative next Seq #359076
+[ACK] Cumulative next Seq #359077
+[ACK] Cumulative next Seq #359078
+[ACK] Cumulative next Seq #359079
+[ACK] Cumulative next Seq #359080
+[ACK] Cumulative next Seq #359081
+[ACK] Cumulative next Seq #359082
+[ACK] Cumulative next Seq #359083
+[ACK] Cumulative next Seq #359084
+[ACK] Cumulative next Seq #359085
+[ACK] Cumulative next Seq #359086
+[ACK] Cumulative next Seq #359087
+[ACK] Cumulative next Seq #359088
+[ACK] Cumulative next Seq #359089
+[ACK] Cumulative next Seq #359090
+[ACK] Cumulative next Seq #359091
+[ACK] Cumulative next Seq #359092
+[ACK] Cumulative next Seq #359093
+[ACK] Cumulative next Seq #359094
+[ACK] Cumulative next Seq #359095
+[ACK] Cumulative next Seq #359096
+[ACK] Cumulative next Seq #359097
+[ACK] Cumulative next Seq #359098
+[ACK] Cumulative next Seq #359099
+[ACK] Cumulative next Seq #359100
+[ACK] Cumulative next Seq #359101
+[ACK] Cumulative next Seq #359102
+[ACK] Cumulative next Seq #359103
+[ACK] Cumulative next Seq #359104
+[ACK] Cumulative next Seq #359105
+[ACK] Cumulative next Seq #359106
+[ACK] Cumulative next Seq #359107
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359108
+[ACK] Cumulative next Seq #359109
+[ACK] Cumulative next Seq #359110
+[ACK] Cumulative next Seq #359111
+[ACK] Cumulative next Seq #359112
+[ACK] Cumulative next Seq #359113
+[ACK] Cumulative next Seq #359114
+[FAST_RTX] 3 dup ACKs for Seq #359114
+[RETRANSMIT] Seq #359114
+[TIMEOUT] Seq #359114; resending outstanding window
+[RETRANSMIT] Seq #359114
+[RETRANSMIT] Seq #359115
+[RETRANSMIT] Seq #359116
+[RETRANSMIT] Seq #359117
+[RETRANSMIT] Seq #359118
+[RETRANSMIT] Seq #359119
+[RETRANSMIT] Seq #359120
+[RETRANSMIT] Seq #359121
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #359122
+[ACK] Cumulative next Seq #359115
+[ACK] Cumulative next Seq #359116
+[ACK] Cumulative next Seq #359117
+[ACK] Cumulative next Seq #359118
+[ACK] Cumulative next Seq #359119
+[ACK] Cumulative next Seq #359120
+[ACK] Cumulative next Seq #359121
+[FAST_RTX] 3 dup ACKs for Seq #359121
+[RETRANSMIT] Seq #359121
+[TIMEOUT] Seq #359121; resending outstanding window
+[RETRANSMIT] Seq #359121
+[RETRANSMIT] Seq #359122
+[RETRANSMIT] Seq #359123
+[RETRANSMIT] Seq #359124
+[ACK] Cumulative next Seq #359122
+[ACK] Cumulative next Seq #359123
+[ACK] Cumulative next Seq #359124
+[ACK] Cumulative next Seq #359125
+[ACK] Cumulative next Seq #359126
+[ACK] Cumulative next Seq #359127
+[ACK] Cumulative next Seq #359128
+[ACK] Cumulative next Seq #359129
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359130
+[ACK] Cumulative next Seq #359131
+[ACK] Cumulative next Seq #359132
+[FAST_RTX] 3 dup ACKs for Seq #359132
+[RETRANSMIT] Seq #359132
+[TIMEOUT] Seq #359132; resending outstanding window
+[RETRANSMIT] Seq #359132
+[RETRANSMIT] Seq #359133
+[RETRANSMIT] Seq #359134
+[RETRANSMIT] Seq #359135
+[ACK] Cumulative next Seq #359133
+[ACK] Cumulative next Seq #359134
+[ACK] Cumulative next Seq #359135
+[ACK] Cumulative next Seq #359136
+[ACK] Cumulative next Seq #359137
+[ACK] Cumulative next Seq #359138
+[ACK] Cumulative next Seq #359139
+[ACK] Cumulative next Seq #359140
+[ACK] Cumulative next Seq #359141
+[ACK] Cumulative next Seq #359142
+[ACK] Cumulative next Seq #359143
+[ACK] Cumulative next Seq #359144
+[ACK] Cumulative next Seq #359145
+[ACK] Cumulative next Seq #359146
+[ACK] Cumulative next Seq #359147
+[ACK] Cumulative next Seq #359148
+[ACK] Cumulative next Seq #359149
+[ACK] Cumulative next Seq #359150
+[ACK] Cumulative next Seq #359151
+[ACK] Cumulative next Seq #359152
+[ACK] Cumulative next Seq #359153
+[ACK] Cumulative next Seq #359154
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359155
+[ACK] Cumulative next Seq #359156
+[ACK] Cumulative next Seq #359157
+[ACK] Cumulative next Seq #359158
+[ACK] Cumulative next Seq #359159
+[FAST_RTX] 3 dup ACKs for Seq #359159
+[RETRANSMIT] Seq #359159
+[ACK] Cumulative next Seq #359160
+[TIMEOUT] Seq #359160; resending outstanding window
+[RETRANSMIT] Seq #359160
+[RETRANSMIT] Seq #359161
+[RETRANSMIT] Seq #359162
+[RETRANSMIT] Seq #359163
+[RETRANSMIT] Seq #359164
+[RETRANSMIT] Seq #359165
+[ACK] Cumulative next Seq #359161
+[ACK] Cumulative next Seq #359162
+[ACK] Cumulative next Seq #359163
+[ACK] Cumulative next Seq #359164
+[ACK] Cumulative next Seq #359165
+[ACK] Cumulative next Seq #359166
+[ACK] Cumulative next Seq #359167
+[ACK] Cumulative next Seq #359168
+[ACK] Cumulative next Seq #359169
+[ACK] Cumulative next Seq #359170
+[ACK] Cumulative next Seq #359171
+[ACK] Cumulative next Seq #359172
+[ACK] Cumulative next Seq #359173
+[ACK] Cumulative next Seq #359174
+[ACK] Cumulative next Seq #359175
+[ACK] Cumulative next Seq #359176
+[ACK] Cumulative next Seq #359177
+[ACK] Cumulative next Seq #359178
+[ACK] Cumulative next Seq #359179
+[ACK] Cumulative next Seq #359180
+[ACK] Cumulative next Seq #359181
+[ACK] Cumulative next Seq #359182
+[ACK] Cumulative next Seq #359183
+[ACK] Cumulative next Seq #359184
+[ACK] Cumulative next Seq #359185
+[ACK] Cumulative next Seq #359186
+[ACK] Cumulative next Seq #359187
+[ACK] Cumulative next Seq #359188
+[ACK] Cumulative next Seq #359189
+[ACK] Cumulative next Seq #359190
+[ACK] Cumulative next Seq #359191
+[ACK] Cumulative next Seq #359192
+[ACK] Cumulative next Seq #359193
+[ACK] Cumulative next Seq #359194
+[ACK] Cumulative next Seq #359195
+[ACK] Cumulative next Seq #359196
+[ACK] Cumulative next Seq #359197
+[ACK] Cumulative next Seq #359198
+[ACK] Cumulative next Seq #359199
+[ACK] Cumulative next Seq #359200
+[ACK] Cumulative next Seq #359201
+[ACK] Cumulative next Seq #359202
+[ACK] Cumulative next Seq #359203
+[ACK] Cumulative next Seq #359204
+[ACK] Cumulative next Seq #359205
+[ACK] Cumulative next Seq #359206
+[ACK] Cumulative next Seq #359207
+[ACK] Cumulative next Seq #359208
+[ACK] Cumulative next Seq #359209
+[ACK] Cumulative next Seq #359210
+[ACK] Cumulative next Seq #359211
+[ACK] Cumulative next Seq #359212
+[ACK] Cumulative next Seq #359213
+[ACK] Cumulative next Seq #359214
+[ACK] Cumulative next Seq #359215
+[ACK] Cumulative next Seq #359216
+[ACK] Cumulative next Seq #359217
+[ACK] Cumulative next Seq #359218
+[ACK] Cumulative next Seq #359219
+[ACK] Cumulative next Seq #359220
+[ACK] Cumulative next Seq #359221
+[ACK] Cumulative next Seq #359222
+[ACK] Cumulative next Seq #359223
+[ACK] Cumulative next Seq #359224
+[ACK] Cumulative next Seq #359225
+[ACK] Cumulative next Seq #359226
+[ACK] Cumulative next Seq #359227
+[ACK] Cumulative next Seq #359228
+[ACK] Cumulative next Seq #359229
+[ACK] Cumulative next Seq #359230
+[ACK] Cumulative next Seq #359231
+[ACK] Cumulative next Seq #359232
+[ACK] Cumulative next Seq #359233
+[ACK] Cumulative next Seq #359234
+[ACK] Cumulative next Seq #359235
+[ACK] Cumulative next Seq #359236
+[ACK] Cumulative next Seq #359237
+[ACK] Cumulative next Seq #359238
+[ACK] Cumulative next Seq #359239
+[ACK] Cumulative next Seq #359240
+[ACK] Cumulative next Seq #359241
+[ACK] Cumulative next Seq #359242
+[ACK] Cumulative next Seq #359243
+[ACK] Cumulative next Seq #359244
+[ACK] Cumulative next Seq #359245
+[ACK] Cumulative next Seq #359246
+[ACK] Cumulative next Seq #359247
+[ACK] Cumulative next Seq #359248
+[ACK] Cumulative next Seq #359249
+[ACK] Cumulative next Seq #359250
+[ACK] Cumulative next Seq #359251
+[ACK] Cumulative next Seq #359252
+[ACK] Cumulative next Seq #359253
+[ACK] Cumulative next Seq #359254
+[ACK] Cumulative next Seq #359255
+[ACK] Cumulative next Seq #359256
+[ACK] Cumulative next Seq #359257
+[ACK] Cumulative next Seq #359258
+[ACK] Cumulative next Seq #359259
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359260
+[ACK] Cumulative next Seq #359261
+[ACK] Cumulative next Seq #359262
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359263
+[ACK] Cumulative next Seq #359264
+[ACK] Cumulative next Seq #359265
+[ACK] Cumulative next Seq #359266
+[ACK] Cumulative next Seq #359267
+[ACK] Cumulative next Seq #359268
+[ACK] Cumulative next Seq #359269
+[ACK] Cumulative next Seq #359270
+[ACK] Cumulative next Seq #359271
+[ACK] Cumulative next Seq #359272
+[FAST_RTX] 3 dup ACKs for Seq #359272
+[RETRANSMIT] Seq #359272
+[ACK] Cumulative next Seq #359273
+[TIMEOUT] Seq #359273; resending outstanding window
+[RETRANSMIT] Seq #359273
+[RETRANSMIT] Seq #359274
+[RETRANSMIT] Seq #359275
+[RETRANSMIT] Seq #359276
+[RETRANSMIT] Seq #359277
+[RETRANSMIT] Seq #359278
+[RETRANSMIT] Seq #359279
+[RETRANSMIT] Seq #359280
+[RETRANSMIT] Seq #359281
+[RETRANSMIT] Seq #359282
+[RETRANSMIT] Seq #359283
+[RETRANSMIT] Seq #359284
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #359285
+[RETRANSMIT] Seq #359286
+[ACK] Cumulative next Seq #359274
+[ACK] Cumulative next Seq #359275
+[ACK] Cumulative next Seq #359276
+[ACK] Cumulative next Seq #359277
+[ACK] Cumulative next Seq #359278
+[ACK] Cumulative next Seq #359279
+[ACK] Cumulative next Seq #359280
+[ACK] Cumulative next Seq #359281
+[ACK] Cumulative next Seq #359282
+[ACK] Cumulative next Seq #359283
+[ACK] Cumulative next Seq #359284
+[FAST_RTX] 3 dup ACKs for Seq #359284
+[RETRANSMIT] Seq #359284
+[TIMEOUT] Seq #359284; resending outstanding window
+[RETRANSMIT] Seq #359284
+[RETRANSMIT] Seq #359285
+[RETRANSMIT] Seq #359286
+[RETRANSMIT] Seq #359287
+[ACK] Cumulative next Seq #359285
+[ACK] Cumulative next Seq #359286
+[ACK] Cumulative next Seq #359287
+[ACK] Cumulative next Seq #359288
+[ACK] Cumulative next Seq #359289
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359290
+[ACK] Cumulative next Seq #359291
+[FAST_RTX] 3 dup ACKs for Seq #359291
+[RETRANSMIT] Seq #359291
+[TIMEOUT] Seq #359291; resending outstanding window
+[RETRANSMIT] Seq #359291
+[RETRANSMIT] Seq #359292
+[RETRANSMIT] Seq #359293
+[RETRANSMIT] Seq #359294
+[ACK] Cumulative next Seq #359292
+[ACK] Cumulative next Seq #359293
+[ACK] Cumulative next Seq #359294
+[ACK] Cumulative next Seq #359295
+[ACK] Cumulative next Seq #359296
+[ACK] Cumulative next Seq #359297
+[ACK] Cumulative next Seq #359298
+[ACK] Cumulative next Seq #359299
+[ACK] Cumulative next Seq #359300
+[ACK] Cumulative next Seq #359301
+[ACK] Cumulative next Seq #359302
+[ACK] Cumulative next Seq #359303
+[ACK] Cumulative next Seq #359304
+[ACK] Cumulative next Seq #359305
+[ACK] Cumulative next Seq #359306
+[ACK] Cumulative next Seq #359307
+[ACK] Cumulative next Seq #359308
+[ACK] Cumulative next Seq #359309
+[ACK] Cumulative next Seq #359310
+[ACK] Cumulative next Seq #359311
+[ACK] Cumulative next Seq #359312
+[ACK] Cumulative next Seq #359313
+[ACK] Cumulative next Seq #359314
+[ACK] Cumulative next Seq #359315
+[ACK] Cumulative next Seq #359316
+[ACK] Cumulative next Seq #359317
+[ACK] Cumulative next Seq #359318
+[ACK] Cumulative next Seq #359319
+[ACK] Cumulative next Seq #359320
+[ACK] Cumulative next Seq #359321
+[ACK] Cumulative next Seq #359322
+[ACK] Cumulative next Seq #359323
+[ACK] Cumulative next Seq #359324
+[ACK] Cumulative next Seq #359325
+[ACK] Cumulative next Seq #359326
+[ACK] Cumulative next Seq #359327
+[ACK] Cumulative next Seq #359328
+[ACK] Cumulative next Seq #359329
+[ACK] Cumulative next Seq #359330
+[ACK] Cumulative next Seq #359331
+[ACK] Cumulative next Seq #359332
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359333
+[ACK] Cumulative next Seq #359334
+[ACK] Cumulative next Seq #359335
+[ACK] Cumulative next Seq #359336
+[ACK] Cumulative next Seq #359337
+[ACK] Cumulative next Seq #359338
+[ACK] Cumulative next Seq #359339
+[ACK] Cumulative next Seq #359340
+[FAST_RTX] 3 dup ACKs for Seq #359340
+[RETRANSMIT] Seq #359340
+[TIMEOUT] Seq #359340; resending outstanding window
+[RETRANSMIT] Seq #359340
+[RETRANSMIT] Seq #359341
+[RETRANSMIT] Seq #359342
+[RETRANSMIT] Seq #359343
+[LOSS] DATA datagram dropped by channel
+[RETRANSMIT] Seq #359344
+[RETRANSMIT] Seq #359345
+[RETRANSMIT] Seq #359346
+[RETRANSMIT] Seq #359347
+[RETRANSMIT] Seq #359348
+[RETRANSMIT] Seq #359349
+[ACK] Cumulative next Seq #359341
+[ACK] Cumulative next Seq #359342
+[ACK] Cumulative next Seq #359343
+[FAST_RTX] 3 dup ACKs for Seq #359343
+[RETRANSMIT] Seq #359343
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #359343; resending outstanding window
+[RETRANSMIT] Seq #359343
+[RETRANSMIT] Seq #359344
+[RETRANSMIT] Seq #359345
+[RETRANSMIT] Seq #359346
+[RETRANSMIT] Seq #359347
+[RETRANSMIT] Seq #359348
+[RETRANSMIT] Seq #359349
+[ACK] Cumulative next Seq #359344
+[ACK] Cumulative next Seq #359345
+[ACK] Cumulative next Seq #359346
+[ACK] Cumulative next Seq #359347
+[ACK] Cumulative next Seq #359348
+[ACK] Cumulative next Seq #359349
+[ACK] Cumulative next Seq #359350
+[ACK] Cumulative next Seq #359351
+[ACK] Cumulative next Seq #359352
+[ACK] Cumulative next Seq #359353
+[ACK] Cumulative next Seq #359354
+[ACK] Cumulative next Seq #359355
+[ACK] Cumulative next Seq #359356
+[ACK] Cumulative next Seq #359357
+[ACK] Cumulative next Seq #359358
+[ACK] Cumulative next Seq #359359
+[ACK] Cumulative next Seq #359360
+[ACK] Cumulative next Seq #359361
+[ACK] Cumulative next Seq #359362
+[ACK] Cumulative next Seq #359363
+[ACK] Cumulative next Seq #359364
+[ACK] Cumulative next Seq #359365
+[ACK] Cumulative next Seq #359366
+[ACK] Cumulative next Seq #359367
+[ACK] Cumulative next Seq #359368
+[ACK] Cumulative next Seq #359369
+[ACK] Cumulative next Seq #359370
+[ACK] Cumulative next Seq #359371
+[ACK] Cumulative next Seq #359372
+[ACK] Cumulative next Seq #359373
+[ACK] Cumulative next Seq #359374
+[ACK] Cumulative next Seq #359375
+[ACK] Cumulative next Seq #359376
+[ACK] Cumulative next Seq #359377
+[ACK] Cumulative next Seq #359378
+[ACK] Cumulative next Seq #359379
+[ACK] Cumulative next Seq #359380
+[ACK] Cumulative next Seq #359381
+[ACK] Cumulative next Seq #359382
+[ACK] Cumulative next Seq #359383
+[ACK] Cumulative next Seq #359384
+[ACK] Cumulative next Seq #359385
+[ACK] Cumulative next Seq #359386
+[ACK] Cumulative next Seq #359387
+[ACK] Cumulative next Seq #359388
+[ACK] Cumulative next Seq #359389
+[ACK] Cumulative next Seq #359390
+[ACK] Cumulative next Seq #359391
+[ACK] Cumulative next Seq #359392
+[ACK] Cumulative next Seq #359393
+[ACK] Cumulative next Seq #359394
+[ACK] Cumulative next Seq #359395
+[ACK] Cumulative next Seq #359396
+[ACK] Cumulative next Seq #359397
+[ACK] Cumulative next Seq #359398
+[ACK] Cumulative next Seq #359399
+[ACK] Cumulative next Seq #359400
+[ACK] Cumulative next Seq #359401
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359402
+[ACK] Cumulative next Seq #359403
+[ACK] Cumulative next Seq #359404
+[ACK] Cumulative next Seq #359405
+[ACK] Cumulative next Seq #359406
+[ACK] Cumulative next Seq #359407
+[ACK] Cumulative next Seq #359408
+[ACK] Cumulative next Seq #359409
+[ACK] Cumulative next Seq #359410
+[FAST_RTX] 3 dup ACKs for Seq #359410
+[RETRANSMIT] Seq #359410
+[ACK] Cumulative next Seq #359411
+[TIMEOUT] Seq #359411; resending outstanding window
+[RETRANSMIT] Seq #359411
+[RETRANSMIT] Seq #359412
+[RETRANSMIT] Seq #359413
+[RETRANSMIT] Seq #359414
+[RETRANSMIT] Seq #359415
+[RETRANSMIT] Seq #359416
+[RETRANSMIT] Seq #359417
+[RETRANSMIT] Seq #359418
+[RETRANSMIT] Seq #359419
+[RETRANSMIT] Seq #359420
+[ACK] Cumulative next Seq #359412
+[ACK] Cumulative next Seq #359413
+[ACK] Cumulative next Seq #359414
+[ACK] Cumulative next Seq #359415
+[ACK] Cumulative next Seq #359416
+[ACK] Cumulative next Seq #359417
+[ACK] Cumulative next Seq #359418
+[ACK] Cumulative next Seq #359419
+[ACK] Cumulative next Seq #359420
+[ACK] Cumulative next Seq #359421
+[ACK] Cumulative next Seq #359422
+[ACK] Cumulative next Seq #359423
+[ACK] Cumulative next Seq #359424
+[ACK] Cumulative next Seq #359425
+[ACK] Cumulative next Seq #359426
+[ACK] Cumulative next Seq #359427
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359428
+[ACK] Cumulative next Seq #359429
+[ACK] Cumulative next Seq #359430
+[ACK] Cumulative next Seq #359431
+[FAST_RTX] 3 dup ACKs for Seq #359431
+[RETRANSMIT] Seq #359431
+[ACK] Cumulative next Seq #359432
+[TIMEOUT] Seq #359432; resending outstanding window
+[RETRANSMIT] Seq #359432
+[RETRANSMIT] Seq #359433
+[RETRANSMIT] Seq #359434
+[RETRANSMIT] Seq #359435
+[RETRANSMIT] Seq #359436
+[ACK] Cumulative next Seq #359433
+[ACK] Cumulative next Seq #359434
+[ACK] Cumulative next Seq #359435
+[ACK] Cumulative next Seq #359436
+[ACK] Cumulative next Seq #359437
+[ACK] Cumulative next Seq #359438
+[ACK] Cumulative next Seq #359439
+[ACK] Cumulative next Seq #359440
+[ACK] Cumulative next Seq #359441
+[ACK] Cumulative next Seq #359442
+[ACK] Cumulative next Seq #359443
+[ACK] Cumulative next Seq #359444
+[ACK] Cumulative next Seq #359445
+[ACK] Cumulative next Seq #359446
+[ACK] Cumulative next Seq #359447
+[ACK] Cumulative next Seq #359448
+[ACK] Cumulative next Seq #359449
+[ACK] Cumulative next Seq #359450
+[ACK] Cumulative next Seq #359451
+[ACK] Cumulative next Seq #359452
+[ACK] Cumulative next Seq #359453
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359454
+[ACK] Cumulative next Seq #359455
+[ACK] Cumulative next Seq #359456
+[ACK] Cumulative next Seq #359457
+[ACK] Cumulative next Seq #359458
+[FAST_RTX] 3 dup ACKs for Seq #359458
+[RETRANSMIT] Seq #359458
+[LOSS] DATA datagram dropped by channel
+[TIMEOUT] Seq #359458; resending outstanding window
+[RETRANSMIT] Seq #359458
+[RETRANSMIT] Seq #359459
+[RETRANSMIT] Seq #359460
+[RETRANSMIT] Seq #359461
+[RETRANSMIT] Seq #359462
+[RETRANSMIT] Seq #359463
+[RETRANSMIT] Seq #359464
+[ACK] Cumulative next Seq #359459
+[ACK] Cumulative next Seq #359460
+[ACK] Cumulative next Seq #359461
+[ACK] Cumulative next Seq #359462
+[ACK] Cumulative next Seq #359463
+[ACK] Cumulative next Seq #359464
+[ACK] Cumulative next Seq #359465
+[ACK] Cumulative next Seq #359466
+[ACK] Cumulative next Seq #359467
+[ACK] Cumulative next Seq #359468
+[ACK] Cumulative next Seq #359469
+[ACK] Cumulative next Seq #359470
+[ACK] Cumulative next Seq #359471
+[ACK] Cumulative next Seq #359472
+[ACK] Cumulative next Seq #359473
+[LOSS] DATA datagram dropped by channel
+[ACK] Cumulative next Seq #359474
+[ACK] Cumulative next Seq #359475
+[ACK] Cumulative next Seq #359476
+[ACK] Cumulative next Seq #359477
+[FAST_RTX] 3 dup ACKs for Seq #359477
+[RETRANSMIT] Seq #359477
+[TIMEOUT] Seq #359477; resending outstanding window
+[RETRANSMIT] Seq #359477
+[RETRANSMIT] Seq #359478
+[RETRANSMIT] Seq #359479
+[RETRANSMIT] Seq #359480
+[RETRANSMIT] Seq #359481
+[RETRANSMIT] Seq #359482
+[ACK] Cumulative next Seq #359478
+[ACK] Cumulative next Seq #359479
+[ACK] Cumulative next Seq #359480
+[ACK] Cumulative next Seq #359481
+[ACK] Cumulative next Seq #359482
+[ACK] Cumulative next Seq #359483
+[ACK] Cumulative next Seq #359484
+[ACK] Cumulative next Seq #359485
+[ACK] Cumulative next Seq #359486
+[ACK] Cumulative next Seq #359487
+[ACK] Cumulative next Seq #359488
+[ACK] Cumulative next Seq #359489
+[ACK] Cumulative next Seq #359490
+[ACK] Cumulative next Seq #359491
+[ACK] Cumulative next Seq #359492
+[ACK] Cumulative next Seq #359493
+[ACK] Cumulative next Seq #359494
+[ACK] Cumulative next Seq #359495
+[ACK] Cumulative next Seq #359496
+[ACK] Cumulative next Seq #359497
+[CONN] FIN sent (attempt 1/5)
+[CONN] Final ACK sent; TIME_WAIT
+[CONN] CLOSED
+Reno -> Completion Time: 6.20 s | Goodput: 80.62 KiB/s | Retransmissions: 149 | Integrity: MATCH
+Mode: gbn
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 661 (Retransmissions: 149, FastRtx: 17, Timeouts: 19)
+Completion Time: 6.20 s
+Throughput: 104.08 KiB/s | Goodput: 80.62 KiB/s
+Final EstRTT: 41.98 ms | Final RTO: 60.00 ms
+Integrity: MATCH
+Tahoe -> Completion Time: 5.65 s | Goodput: 88.50 KiB/s | Retransmissions: 137 | Integrity: MATCH
+Mode: gbn
+Status: OK
+File: sample.bin (512000 bytes)
+Packets Sent: 649 (Retransmissions: 137, FastRtx: 17, Timeouts: 19)
+Completion Time: 5.65 s
+Throughput: 112.18 KiB/s | Goodput: 88.50 KiB/s
+Final EstRTT: 42.21 ms | Final RTO: 60.00 ms
+Integrity: MATCH
+Comparison chart saved to tahoe_vs_reno.png
+Status: OK
+Enter command: Bye.
